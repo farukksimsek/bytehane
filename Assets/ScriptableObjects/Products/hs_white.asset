@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: hs_white
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: hs_white
+  displayName: "Yank\u0131 Beyaz"
+  brand: "Yank\u0131"
+  category: 14
+  buyPrice: 890
+  marketPrice: 1349
+  quality: 3
+  demand: 0.5
+  unlockLevel: 2
+  supplierTier: 1
+  description: 
+  tone: 1
+  rgb: 0
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.49803922, g: 0.78039217, b: 0.8509804, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 2709932701228647278, guid: 16b841b3810273f46acfd4bbd699f7f9, type: 3}
+  icon: {fileID: 2800000, guid: 83a2b31f85eb9144cabfddf763af6969, type: 3}
+  genre: 0
+  releaseDay: 0

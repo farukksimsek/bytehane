@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_09
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_09
+  displayName: "G\xF6k Filosu"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 480
+  marketPrice: 719
+  quality: 5
+  demand: 0.7
+  unlockLevel: 1
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.11764706, g: 0.43529412, b: 0.6901961, a: 1}
+  print: 8
+  variant: 0
+  prefab: {fileID: 3742787491297966457, guid: 716058828574044419acba4782267e84, type: 3}
+  icon: {fileID: 2800000, guid: 4d5a0b0f4e8b0bb439b90a1ce0405e78, type: 3}
+  genre: 1
+  releaseDay: 4

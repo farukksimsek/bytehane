@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_07
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_07
+  displayName: Ejder Yemini
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 560
+  marketPrice: 839
+  quality: 3
+  demand: 0.8
+  unlockLevel: 2
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.47843137, g: 0.30980393, b: 0.6901961, a: 1}
+  print: 6
+  variant: 0
+  prefab: {fileID: 7161245679187280798, guid: a4628afafe0e68d479f8d6814027790f, type: 3}
+  icon: {fileID: 2800000, guid: 3c0cc69a992dde64e97d7113c57b588c, type: 3}
+  genre: 7
+  releaseDay: 0

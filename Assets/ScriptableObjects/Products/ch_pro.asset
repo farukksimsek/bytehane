@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: ch_pro
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: ch_pro
+  displayName: "Taht \u015Eampiyon"
+  brand: Taht
+  category: 19
+  buyPrice: 6900
+  marketPrice: 10349
+  quality: 5
+  demand: 0.3
+  unlockLevel: 6
+  supplierTier: 2
+  description: 
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.9490196, g: 0.75686276, b: 0.30588236, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 4114240895524790987, guid: 4bc6d99ee7eaf6449b05b03de6a2f134, type: 3}
+  icon: {fileID: 2800000, guid: cf9be2e630bdd074bb330c18a2f7f12d, type: 3}
+  genre: 0
+  releaseDay: 0

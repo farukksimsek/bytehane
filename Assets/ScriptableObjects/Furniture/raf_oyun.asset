@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: raf_oyun
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: raf_oyun
+  displayName: "Oyun Raf\u0131"
+  kind: 0
+  size: {x: 4, y: 1}
+  height: 1.74
+  price: 2800
+  prestige: 3
+  unlockLevel: 1
+  slots: 15
+  slotPositions:
+  - {x: -0.75, y: 1.32, z: -0.02}
+  - {x: -0.375, y: 1.32, z: -0.02}
+  - {x: 0, y: 1.32, z: -0.02}
+  - {x: 0.375, y: 1.32, z: -0.02}
+  - {x: 0.75, y: 1.32, z: -0.02}
+  - {x: -0.75, y: 0.84, z: -0.02}
+  - {x: -0.375, y: 0.84, z: -0.02}
+  - {x: 0, y: 0.84, z: -0.02}
+  - {x: 0.375, y: 0.84, z: -0.02}
+  - {x: 0.75, y: 0.84, z: -0.02}
+  - {x: -0.75, y: 0.36, z: -0.02}
+  - {x: -0.375, y: 0.36, z: -0.02}
+  - {x: 0, y: 0.36, z: -0.02}
+  - {x: 0.375, y: 0.36, z: -0.02}
+  - {x: 0.75, y: 0.36, z: -0.02}
+  accepts: 03000000i
+  depotCapacity: 0
+  needsFront: 1
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 7535899223426187210, guid: 593d044cf95c7fc43949d7eb5bb8707f, type: 3}
+  icon: {fileID: 2800000, guid: 40979502a582ddb48bf20eecb7c1fc2b, type: 3}

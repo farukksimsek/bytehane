@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: weakpsu
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: weakpsu
+  kind: 1
+  diagnosisName: "Yetersiz g\xFC\xE7 kayna\u011F\u0131"
+  complaintTitle: "Oyunda aniden kapan\u0131yor"
+  complaints:
+  - "Yeni ekran kart\u0131 takt\u0131m, oyuna girince kapan\u0131yor."
+  - "A\u011F\u0131r oyunlarda pat diye yeniden ba\u015Fl\u0131yor."
+  hint: "Sistemin y\xFCk de\u011Ferini PSU g\xFCc\xFCyle kar\u015F\u0131la\u015Ft\u0131r; en az y\xFCzde 15 pay b\u0131rak."
+  laborFee: 950
+  needsPart: 1
+  partCategory: 6
+  unlockLevel: 3
+  difficulty: 3

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: gpu_p_30w
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: gpu_p_30w
+  displayName: Pixelon P30 Kar
+  brand: Pixelon
+  category: 1
+  buyPrice: 14200
+  marketPrice: 18749
+  quality: 4
+  demand: 0.5
+  unlockLevel: 3
+  supplierTier: 2
+  description: "Bellek ve so\u011Futmas\u0131 s\u0131n\u0131f\u0131na g\xF6re dengeli."
+  tone: 1
+  rgb: 1
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.4627451, g: 0.81960785, b: 0.23529412, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 8126923378723786003, guid: a07cc66e69c88d14491f7274e9ebf803, type: 3}
+  icon: {fileID: 2800000, guid: 1759f05a35f15144e86889e893095171, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 75
+  watts: 200
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 265
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

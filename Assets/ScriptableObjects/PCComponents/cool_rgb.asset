@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: cool_rgb
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: cool_rgb
+  displayName: Esinti Kule RGB
+  brand: Esinti
+  category: 8
+  buyPrice: 1350
+  marketPrice: 1799
+  quality: 3
+  demand: 0.5
+  unlockLevel: 2
+  supplierTier: 1
+  description: "155W'a kadar \xB7 154 mm"
+  tone: 0
+  rgb: 1
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 1, g: 0.30980393, b: 0.627451, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 2142129064061929736, guid: cc58c61f964a901458387c923c5bd183, type: 3}
+  icon: {fileID: 2800000, guid: 992884af98583e84a80589fcd738034f, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 155
+  socket: 
+  supportedSockets:
+  - AS4
+  - VX1
+  - AS5
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 154
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

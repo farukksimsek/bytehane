@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: badram
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: badram
+  kind: 2
+  diagnosisName: "Ar\u0131zal\u0131 RAM"
+  complaintTitle: "RAM kaynakl\u0131 sorun"
+  complaints:
+  - "Bilgisayar bip bip \xF6t\xFCyor, s\xFCrekli mavi ekran veriyor."
+  - "A\xE7\u0131l\u0131yor ama hep mavi ekran, ne yapsam d\xFCzelmedi."
+  hint: "Bip sesini dinle. RAM'i mandallar\u0131 a\xE7arak \xE7\u0131kar, sa\u011Flam mod\xFCl\xFC ayn\u0131 yuvaya tak."
+  laborFee: 700
+  needsPart: 1
+  partCategory: 3
+  unlockLevel: 1
+  difficulty: 1

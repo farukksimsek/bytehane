@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: ada_raf
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: ada_raf
+  displayName: "Ada Raf\u0131"
+  kind: 0
+  size: {x: 3, y: 2}
+  height: 1.05
+  price: 3200
+  prestige: 3
+  unlockLevel: 2
+  slots: 6
+  slotPositions:
+  - {x: -0.46, y: 0.74, z: -0.12}
+  - {x: 0, y: 0.74, z: -0.12}
+  - {x: 0.46, y: 0.74, z: -0.12}
+  - {x: -0.46, y: 0.3, z: -0.12}
+  - {x: 0, y: 0.3, z: -0.12}
+  - {x: 0.46, y: 0.3, z: -0.12}
+  accepts: 
+  depotCapacity: 0
+  needsFront: 1
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 6982895994621130394, guid: 0e210cbf4aa70774bb8aea99be0a5131, type: 3}
+  icon: {fileID: 2800000, guid: a5fbd19933467e8458683610588be11e, type: 3}

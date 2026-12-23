@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: ram_d4_8
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: ram_d4_8
+  displayName: "\xC7evik 8 GB DDR4"
+  brand: "\xC7evik"
+  category: 3
+  buyPrice: 620
+  marketPrice: 819
+  quality: 2
+  demand: 0.7
+  unlockLevel: 1
+  supplierTier: 1
+  description: "8 GB \xB7 DDR4 \xB7 3200 MHz"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.16862746, g: 0.7019608, b: 0.6392157, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 2778581088381045948, guid: dab80e8e799f35a4fab120d7d9b089f5, type: 3}
+  icon: {fileID: 2800000, guid: ab171ac9e6eb35f4a88fbcc9bf27dc4e, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 8
+  speed: 3200
+  integratedGraphics: 0

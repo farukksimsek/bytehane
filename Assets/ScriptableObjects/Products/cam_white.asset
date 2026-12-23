@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: cam_white
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: cam_white
+  displayName: "G\xF6z 1080p Beyaz"
+  brand: "G\xF6z"
+  category: 18
+  buyPrice: 980
+  marketPrice: 1449
+  quality: 3
+  demand: 0.3
+  unlockLevel: 3
+  supplierTier: 1
+  description: 
+  tone: 1
+  rgb: 0
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.49803922, g: 0.9490196, b: 1, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 1232835182568720965, guid: c1dfc402cc9478a4bbb5c163f7d2f4df, type: 3}
+  icon: {fileID: 2800000, guid: 1cba1b0709e2c6e47bcd8e9e1934f714, type: 3}
+  genre: 0
+  releaseDay: 0

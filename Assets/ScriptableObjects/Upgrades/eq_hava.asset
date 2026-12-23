@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03c0af4bce5d9294b86e0cc0752aae68, type: 3}
+  m_Name: eq_hava
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.EquipmentDef
+  id: eq_hava
+  displayName: "Bas\u0131n\xE7l\u0131 Hava Makinesi"
+  description: "Hava arac\u0131 daha geni\u015F alan\u0131, daha h\u0131zl\u0131 temizler."
+  effect: 3
+  price: 4600
+  shopLevel: 2
+  iconGlyph: air

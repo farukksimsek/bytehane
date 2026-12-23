@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: case_kar
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: case_kar
+  displayName: Kar Tanesi RGB
+  brand: Fener
+  category: 7
+  buyPrice: 3400
+  marketPrice: 4499
+  quality: 4
+  demand: 0.55
+  unlockLevel: 4
+  supplierTier: 2
+  description: "ATX'e kadar \xB7 GPU 350 mm \xB7 So\u011Futucu 172 mm"
+  tone: 1
+  rgb: 1
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.49803922, g: 0.9490196, b: 1, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 7701340173300761676, guid: 58ab60e46d17604449b07cb224fa4928, type: 3}
+  icon: {fileID: 2800000, guid: ab5364caffb290e4296f2f26f9180bb7, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 1
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 2
+  sizeMm: 0
+  maxGpuMm: 350
+  maxCoolerMm: 172
+  fanSlots: 2
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

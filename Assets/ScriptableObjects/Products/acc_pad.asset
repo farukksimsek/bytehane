@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: acc_pad
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: acc_pad
+  displayName: Kavrama Oyun Kolu
+  brand: Kavrama
+  category: 22
+  buyPrice: 780
+  marketPrice: 1149
+  quality: 3
+  demand: 0.6
+  unlockLevel: 1
+  supplierTier: 1
+  description: 
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.16862746, g: 0.7019608, b: 0.6392157, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 8435929647435211346, guid: c19f08e087c2fa54a9acdc74017df768, type: 3}
+  icon: {fileID: 2800000, guid: f791a3c00e3ac2e4597f1e9135868e4e, type: 3}
+  genre: 0
+  releaseDay: 0

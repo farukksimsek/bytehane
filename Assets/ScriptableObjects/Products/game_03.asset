@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_03
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_03
+  displayName: "Asfalt R\xFCzg\xE2r\u0131"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 390
+  marketPrice: 579
+  quality: 5
+  demand: 0.7
+  unlockLevel: 1
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.47843137, g: 0.30980393, b: 0.6901961, a: 1}
+  print: 2
+  variant: 0
+  prefab: {fileID: 1823845968550354914, guid: fbae17b11f9e913428addf3c1daad56a, type: 3}
+  icon: {fileID: 2800000, guid: 492e9359d86a7c2419d6b1f32fec4431, type: 3}
+  genre: 3
+  releaseDay: 0

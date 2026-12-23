@@ -1,0 +1,1 @@
+{ "name": "Bytehane.Editor", "rootNamespace": "Bytehane.EditorTools", "references": ["Bytehane.Runtime", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_05
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_05
+  displayName: "Kale ve Ta\xE7"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 330
+  marketPrice: 499
+  quality: 4
+  demand: 0.5
+  unlockLevel: 1
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.65882355, g: 0.39215687, b: 0.16470589, a: 1}
+  print: 4
+  variant: 0
+  prefab: {fileID: 7453001425673335045, guid: 6b635e7b391ee8441ac77ab5bb2ad029, type: 3}
+  icon: {fileID: 2800000, guid: edf9f534537b05e4b9d27d9ca0826039, type: 3}
+  genre: 5
+  releaseDay: 0

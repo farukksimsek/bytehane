@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: desk_dev
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: desk_dev
+  displayName: "Komuta Masas\u0131 180"
+  brand: Marangoz
+  category: 24
+  buyPrice: 6200
+  marketPrice: 9299
+  quality: 5
+  demand: 0.2
+  unlockLevel: 5
+  supplierTier: 2
+  description: 
+  tone: 0
+  rgb: 1
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 1, g: 0.30980393, b: 0.627451, a: 1}
+  print: 0
+  variant: 3
+  prefab: {fileID: 5700078690546945682, guid: d6501cf37c134d748b425dc30d58840e, type: 3}
+  icon: {fileID: 2800000, guid: 779e97374cb2d8c4fa94ee5db02aaa78, type: 3}
+  genre: 0
+  releaseDay: 0

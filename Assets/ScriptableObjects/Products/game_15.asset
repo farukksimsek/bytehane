@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_15
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_15
+  displayName: "Orman B\xFCy\xFCc\xFCs\xFC"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 610
+  marketPrice: 919
+  quality: 5
+  demand: 0.85
+  unlockLevel: 3
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.12156863, g: 0.41960785, b: 0.32156864, a: 1}
+  print: 14
+  variant: 0
+  prefab: {fileID: 6841150096212328867, guid: e6ea9087316fb2948a90c0cbe70d9729, type: 3}
+  icon: {fileID: 2800000, guid: 40973cee9fcf7dc4fb574617cb7ac995, type: 3}
+  genre: 7
+  releaseDay: 27

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
+  m_Name: ogrenci
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  id: ogrenci
+  displayName: "\xD6\u011Frenci"
+  minBudget: 600
+  maxBudget: 5000
+  priceSensitivity: 1.35
+  qualityFocus: 0.2
+  patienceSeconds: 100
+  spawnWeight: 1.3
+  unlockLevel: 1
+  repairChance: 0.24
+  buildChance: 0.13
+  setupChance: 0.04
+  interests:
+  - category: 20
+    weight: 2
+  - category: 13
+    weight: 1.6
+  - category: 12
+    weight: 1.4
+  - category: 14
+    weight: 1.4
+  - category: 4
+    weight: 1
+  - category: 3
+    weight: 1
+  - category: 17
+    weight: 1
+  - category: 21
+    weight: 1.2
+  - category: 29
+    weight: 0.8
+  - category: 18
+    weight: 0.5
+  - category: 11
+    weight: 0.5
+  buildPurposes: 0700000000000000i
+  greetings:
+  - "Merhaba! Uygun fiyatl\u0131 bir \u015Feyler bak\u0131yorum."
+  - "Selam, \xF6\u011Frenciye indirim var m\u0131?"
+  - "Har\xE7l\u0131\u011F\u0131mla ne alabilirim acaba?"
+  shelfQuestions:
+  - "Bunun daha uygunu var m\u0131?"
+  - "\u015Eu kulakl\u0131\u011F\u0131n ba\u015Fka rengi var m\u0131?"
+  - "Bu \xF6dev yaparken de i\u015Fime yarar m\u0131?"
+  outfitColors:
+  - {r: 0.29803923, g: 0.5529412, b: 0.8509804, a: 1}
+  - {r: 0.9490196, g: 0.75686276, b: 0.30588236, a: 1}
+  - {r: 0.41960785, g: 0.7490196, b: 0.47843137, a: 1}

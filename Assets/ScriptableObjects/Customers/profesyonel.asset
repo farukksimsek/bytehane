@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
+  m_Name: profesyonel
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  id: profesyonel
+  displayName: Profesyonel
+  minBudget: 6000
+  maxBudget: 60000
+  priceSensitivity: 0.65
+  qualityFocus: 0.95
+  patienceSeconds: 100
+  spawnWeight: 0.6
+  unlockLevel: 3
+  repairChance: 0.16
+  buildChance: 0.3
+  setupChance: 0.12
+  interests:
+  - category: 0
+    weight: 1.4
+  - category: 1
+    weight: 1.4
+  - category: 3
+    weight: 1.4
+  - category: 4
+    weight: 1.5
+  - category: 11
+    weight: 1.5
+  - category: 10
+    weight: 1.2
+  - category: 6
+    weight: 0.7
+  - category: 12
+    weight: 0.7
+  - category: 18
+    weight: 0.6
+  - category: 5
+    weight: 0.8
+  - category: 24
+    weight: 0.7
+  buildPurposes: 050000000600000002000000i
+  greetings:
+  - "\u0130yi g\xFCnler, i\u015F istasyonum i\xE7in geldim."
+  - "Merhaba. Kalite \xF6nceli\u011Fim."
+  - "Projeye yeti\u015Fmem laz\u0131m, g\xFC\xE7l\xFC bir \u015Fey ar\u0131yorum."
+  shelfQuestions:
+  - "Bu uzun s\xFCre tam y\xFCkte \xE7al\u0131\u015F\u0131r m\u0131?"
+  - "Bu render s\xFCremi k\u0131salt\u0131r m\u0131?"
+  - "Bunun daha \xFCst modeli var m\u0131?"
+  outfitColors:
+  - {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  - {r: 0.43137255, g: 0.18431373, b: 0.23529412, a: 1}
+  - {r: 0.92941177, g: 0.9019608, b: 0.85490197, a: 1}

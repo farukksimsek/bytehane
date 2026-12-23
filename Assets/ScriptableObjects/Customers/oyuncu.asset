@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
+  m_Name: oyuncu
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  id: oyuncu
+  displayName: Oyuncu
+  minBudget: 1200
+  maxBudget: 22000
+  priceSensitivity: 0.95
+  qualityFocus: 0.55
+  patienceSeconds: 100
+  spawnWeight: 1.35
+  unlockLevel: 1
+  repairChance: 0.18
+  buildChance: 0.18
+  setupChance: 0.12
+  interests:
+  - category: 20
+    weight: 2.4
+  - category: 1
+    weight: 1.3
+  - category: 13
+    weight: 1.6
+  - category: 12
+    weight: 1.6
+  - category: 14
+    weight: 1.5
+  - category: 11
+    weight: 1
+  - category: 19
+    weight: 0.7
+  - category: 22
+    weight: 1.3
+  - category: 17
+    weight: 1
+  - category: 27
+    weight: 0.8
+  - category: 3
+    weight: 0.7
+  - category: 10
+    weight: 0.6
+  - category: 9
+    weight: 0.6
+  - category: 21
+    weight: 1
+  buildPurposes: 000000000100000002000000i
+  greetings:
+  - "Selam! Yeni oyun var m\u0131?"
+  - "Merhaba, FPS artt\u0131rmaya geldim."
+  - "Ak\u015Fam turnuva var, eksiklerimi tamamlayay\u0131m."
+  shelfQuestions:
+  - "Bu oyun yeni \xE7\u0131kt\u0131 m\u0131?"
+  - "Bu ekran kart\u0131 oyunlar\u0131 ak\u0131c\u0131 oynat\u0131r m\u0131?"
+  - "Bunun RGB'lisi var m\u0131?"
+  outfitColors:
+  - {r: 0.16862746, g: 0.18039216, b: 0.21176471, a: 1}
+  - {r: 0.9098039, g: 0.21568628, b: 0.2901961, a: 1}
+  - {r: 0.47843137, g: 0.30980393, b: 0.6901961, a: 1}

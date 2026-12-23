@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: ssd_2000p
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: ssd_2000p
+  displayName: "\u015Eim\u015Fek Pro 2 TB"
+  brand: "\u015Eim\u015Fek"
+  category: 4
+  buyPrice: 4600
+  marketPrice: 6049
+  quality: 5
+  demand: 0.45
+  unlockLevel: 5
+  supplierTier: 2
+  description: "2 TB \xB7 7300 MB/s"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.23921569, g: 0.54509807, b: 1, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 4180584744203914872, guid: 0629b19282c4a034696f94914bc1c46b, type: 3}
+  icon: {fileID: 2800000, guid: b39c5f762eff1054cbbdde910f215440, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 104
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 2000
+  speed: 7300
+  integratedGraphics: 0

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: ram_d5_16
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: ram_d5_16
+  displayName: "H\u0131zar 16 GB DDR5"
+  brand: "H\u0131zar"
+  category: 3
+  buyPrice: 1900
+  marketPrice: 2499
+  quality: 4
+  demand: 0.65
+  unlockLevel: 2
+  supplierTier: 1
+  description: "16 GB \xB7 DDR5 \xB7 6000 MHz"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.9098039, g: 0.21568628, b: 0.2901961, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 1980527449494702564, guid: 1883e1b2aa0f70f49a3258d37b7ec7b3, type: 3}
+  icon: {fileID: 2800000, guid: 221494b0982c7214a932ba331213adf5, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 1
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 16
+  speed: 6000
+  integratedGraphics: 0

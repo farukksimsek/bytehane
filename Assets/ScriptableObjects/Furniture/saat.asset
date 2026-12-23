@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: saat
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: saat
+  displayName: Duvar Saati
+  kind: 8
+  size: {x: 1, y: 1}
+  height: 2
+  price: 300
+  prestige: 1
+  unlockLevel: 1
+  slots: 0
+  slotPositions: []
+  accepts: 
+  depotCapacity: 0
+  needsFront: 0
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 2182694578347823969, guid: 7f060f37769d4c745978de28066212bd, type: 3}
+  icon: {fileID: 2800000, guid: 0729f88e2dce6cc40bd489502750a769, type: 3}

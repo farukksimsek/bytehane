@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: deadpsu
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: deadpsu
+  kind: 0
+  diagnosisName: "Ar\u0131zal\u0131 g\xFC\xE7 kayna\u011F\u0131"
+  complaintTitle: "Bilgisayar a\xE7\u0131lm\u0131yor"
+  complaints:
+  - "G\xFC\xE7 d\xFC\u011Fmesine bas\u0131yorum, hi\xE7bir \u015Fey olmuyor."
+  - "D\xFCn ak\u015Fam pat diye kapand\u0131, bir daha a\xE7\u0131lmad\u0131."
+  hint: "Hi\xE7 tepki yoksa \xF6nce g\xFC\xE7 kayna\u011F\u0131n\u0131 \xF6l\xE7. Eski PSU'nun kablolar\u0131n\u0131 s\xF6k\xFCp yenisini ba\u011Fla."
+  laborFee: 900
+  needsPart: 1
+  partCategory: 6
+  unlockLevel: 1
+  difficulty: 2

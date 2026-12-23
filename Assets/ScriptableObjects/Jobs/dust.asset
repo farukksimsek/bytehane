@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: dust
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: dust
+  kind: 8
+  diagnosisName: "A\u015F\u0131r\u0131 tozlanma"
+  complaintTitle: "Bilgisayar \xE7ok tozlanm\u0131\u015F"
+  complaints:
+  - "Bilgisayar\u0131m u\xE7ak gibi ses \xE7\u0131kar\u0131yor, galiba tozdan."
+  - "Y\u0131llard\u0131r i\xE7ini a\xE7mad\u0131m, \xE7ok \u0131s\u0131n\u0131yor."
+  hint: "Kapa\u011F\u0131 a\xE7; tozu f\u0131r\xE7a ve havayla temizle. So\u011Futucu, fan, anakart ve ekran kart\u0131na ayr\u0131 ayr\u0131 bak."
+  laborFee: 650
+  needsPart: 0
+  partCategory: 9
+  unlockLevel: 1
+  difficulty: 1

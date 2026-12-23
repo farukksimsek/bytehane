@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: gpu_p_30
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: gpu_p_30
+  displayName: Pixelon P30
+  brand: Pixelon
+  category: 1
+  buyPrice: 13200
+  marketPrice: 17399
+  quality: 4
+  demand: 0.7
+  unlockLevel: 3
+  supplierTier: 2
+  description: "Bellek ve so\u011Futmas\u0131 s\u0131n\u0131f\u0131na g\xF6re dengeli."
+  tone: 0
+  rgb: 1
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.4627451, g: 0.81960785, b: 0.23529412, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 9055490753249108556, guid: 8cd3387a79d34b9458fd4b502f9fe1a7, type: 3}
+  icon: {fileID: 2800000, guid: 150f33a1e2c43e44aa1d2c7a1a593dd7, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 74
+  watts: 200
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 265
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

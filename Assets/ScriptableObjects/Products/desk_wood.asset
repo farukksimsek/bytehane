@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: desk_wood
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: desk_wood
+  displayName: "Me\u015Fe Masa 140"
+  brand: Marangoz
+  category: 24
+  buyPrice: 2600
+  marketPrice: 3899
+  quality: 3
+  demand: 0.3
+  unlockLevel: 2
+  supplierTier: 1
+  description: 
+  tone: 3
+  rgb: 0
+  mainColor: {r: 0.6627451, g: 0.45882353, b: 0.29411766, a: 1}
+  accentColor: {r: 0.9098039, g: 0.827451, b: 0.6901961, a: 1}
+  print: 0
+  variant: 1
+  prefab: {fileID: 7775401506691293718, guid: 5b513ea8a2d1b2146aa5c3298d98b914, type: 3}
+  icon: {fileID: 2800000, guid: 1e71d3b7c08dada43a90f5a9daa252d5, type: 3}
+  genre: 0
+  releaseDay: 0

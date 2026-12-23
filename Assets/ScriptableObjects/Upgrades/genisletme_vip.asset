@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
+  m_Name: vip
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  id: vip
+  displayName: "\xD6zel M\xFC\u015Fteri Odas\u0131"
+  description: "\xD6zel m\xFC\u015Fterilerle rahat\xE7a g\xF6r\xFC\u015Febilece\u011Fin oda."
+  order: 8
+  price: 160000
+  shopLevel: 8
+  reputation: 60
+  area:
+    x: -7
+    y: 8
+    width: 7
+    height: 6
+  elevation: 0
+  openPlan: 0
+  floorTint: {r: 0.8862745, g: 0.827451, b: 0.7764706, a: 1}
+  depotCapacity: 0
+  prestige: 24
+  dailyRent: 280
+  customerBonus: 0.12

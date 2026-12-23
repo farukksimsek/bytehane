@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: lambader
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: lambader
+  displayName: Lambader
+  kind: 6
+  size: {x: 1, y: 1}
+  height: 1.75
+  price: 1100
+  prestige: 4
+  unlockLevel: 1
+  slots: 0
+  slotPositions: []
+  accepts: 
+  depotCapacity: 0
+  needsFront: 0
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 8891537230415933636, guid: 3d391faaf36da574297e9cdc2b15660c, type: 3}
+  icon: {fileID: 2800000, guid: 4bbaed1d632bbf0408286b1165a36158, type: 3}

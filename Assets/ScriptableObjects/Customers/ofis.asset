@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
+  m_Name: ofis
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  id: ofis
+  displayName: "Ofis \xE7al\u0131\u015Fan\u0131"
+  minBudget: 800
+  maxBudget: 14000
+  priceSensitivity: 1.05
+  qualityFocus: 0.45
+  patienceSeconds: 100
+  spawnWeight: 1
+  unlockLevel: 1
+  repairChance: 0.26
+  buildChance: 0.13
+  setupChance: 0.06
+  interests:
+  - category: 12
+    weight: 1.4
+  - category: 13
+    weight: 1.4
+  - category: 11
+    weight: 1.2
+  - category: 18
+    weight: 1.2
+  - category: 4
+    weight: 1.1
+  - category: 5
+    weight: 0.8
+  - category: 16
+    weight: 0.6
+  - category: 30
+    weight: 0.7
+  - category: 10
+    weight: 0.7
+  - category: 14
+    weight: 0.8
+  - category: 6
+    weight: 0.4
+  buildPurposes: 04000000i
+  greetings:
+  - "\u0130yi g\xFCnler, ofis i\xE7in bir \u015Feyler laz\u0131m."
+  - "Merhaba, sessiz \xE7al\u0131\u015Fan bir \u015Fey ar\u0131yorum."
+  - "Kolay gelsin, h\u0131zl\u0131ca bak\u0131p \xE7\u0131kaca\u011F\u0131m."
+  shelfQuestions:
+  - "Bu ger\xE7ekten sessiz \xE7al\u0131\u015F\u0131r m\u0131?"
+  - "Garantisi ka\xE7 y\u0131l?"
+  - "Bunun kurulumu kolay m\u0131?"
+  outfitColors:
+  - {r: 0.23137255, g: 0.2901961, b: 0.3882353, a: 1}
+  - {r: 0.5568628, g: 0.5803922, b: 0.6156863, a: 1}
+  - {r: 0.92941177, g: 0.9019608, b: 0.85490197, a: 1}

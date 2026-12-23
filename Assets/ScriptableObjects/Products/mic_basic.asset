@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: mic_basic
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: mic_basic
+  displayName: "F\u0131s\u0131lt\u0131 USB"
+  brand: "F\u0131s\u0131lt\u0131"
+  category: 15
+  buyPrice: 850
+  marketPrice: 1299
+  quality: 3
+  demand: 0.35
+  unlockLevel: 2
+  supplierTier: 1
+  description: 
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.9098039, g: 0.21568628, b: 0.2901961, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 8779166766679211993, guid: 9fe1b021607b6074987aa8a8884d7464, type: 3}
+  icon: {fileID: 2800000, guid: e915f9508f9f0fb438e85e035cb7e0e0, type: 3}
+  genre: 0
+  releaseDay: 0

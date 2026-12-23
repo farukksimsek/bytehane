@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: kb_pink
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: kb_pink
+  displayName: "T\u0131k\u0131r \u015Eeker"
+  brand: "T\u0131k\u0131r"
+  category: 12
+  buyPrice: 990
+  marketPrice: 1499
+  quality: 3
+  demand: 0.45
+  unlockLevel: 3
+  supplierTier: 1
+  description: 
+  tone: 4
+  rgb: 0
+  mainColor: {r: 0.9490196, g: 0.6627451, b: 0.76862746, a: 1}
+  accentColor: {r: 1, g: 1, b: 1, a: 1}
+  print: 0
+  variant: 1
+  prefab: {fileID: 2965423365596316421, guid: bfe9e032eb5e4064b9c1c5d424546f41, type: 3}
+  icon: {fileID: 2800000, guid: d188fbe8e0fdc914c9fb5ec94ed451e6, type: 3}
+  genre: 0
+  releaseDay: 0

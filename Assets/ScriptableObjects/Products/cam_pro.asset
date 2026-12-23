@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: cam_pro
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: cam_pro
+  displayName: "G\xF6z 4K Pro"
+  brand: "G\xF6z"
+  category: 18
+  buyPrice: 1900
+  marketPrice: 2849
+  quality: 5
+  demand: 0.35
+  unlockLevel: 4
+  supplierTier: 2
+  description: 
+  tone: 2
+  rgb: 0
+  mainColor: {r: 0.5568628, g: 0.5803922, b: 0.6156863, a: 1}
+  accentColor: {r: 0.23921569, g: 0.54509807, b: 1, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 3425430820730005155, guid: 88bf7c70078c2374cafc33141d1399af, type: 3}
+  icon: {fileID: 2800000, guid: ff067cb7027b09442bcdc4d92cc44066, type: 3}
+  genre: 0
+  releaseDay: 0

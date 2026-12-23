@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
+  m_Name: premium
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  id: premium
+  displayName: "Premium Bilgisayar B\xF6l\xFCm\xFC"
+  description: "\xDCst d\xFCzey m\xFC\u015Fterileri a\u011F\u0131rlayan \u015F\u0131k b\xF6l\xFCm."
+  order: 6
+  price: 130000
+  shopLevel: 6
+  reputation: 40
+  area:
+    x: 20
+    y: 8
+    width: 6
+    height: 6
+  elevation: 0
+  openPlan: 1
+  floorTint: {r: 0.9372549, g: 0.8901961, b: 0.8117647, a: 1}
+  depotCapacity: 0
+  prestige: 18
+  dailyRent: 260
+  customerBonus: 0.15

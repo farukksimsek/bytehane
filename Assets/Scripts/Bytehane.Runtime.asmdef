@@ -1,0 +1,1 @@
+{ "name": "Bytehane.Runtime", "rootNamespace": "Bytehane", "references": ["Unity.InputSystem"], "autoReferenced": true }

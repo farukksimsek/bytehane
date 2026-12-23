@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: loosegpu
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: loosegpu
+  kind: 6
+  diagnosisName: "Yerinden \xE7\u0131km\u0131\u015F ekran kart\u0131"
+  complaintTitle: "Ekrana g\xF6r\xFCnt\xFC gelmiyor"
+  complaints:
+  - "Ta\u015F\u0131nd\u0131ktan sonra ekrana g\xF6r\xFCnt\xFC gelmiyor."
+  - "Fanlar d\xF6n\xFCyor ama ekran simsiyah."
+  hint: "Ekran kart\u0131n\u0131 \xE7\u0131kar\u0131p yuvas\u0131na tam oturt, vidas\u0131n\u0131 ve g\xFC\xE7 kablosunu tak."
+  laborFee: 550
+  needsPart: 0
+  partCategory: 9
+  unlockLevel: 2
+  difficulty: 1

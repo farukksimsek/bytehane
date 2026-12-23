@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: bitki_kucuk
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: bitki_kucuk
+  displayName: "Sehpal\u0131 Bitki"
+  kind: 6
+  size: {x: 1, y: 1}
+  height: 1
+  price: 450
+  prestige: 2
+  unlockLevel: 1
+  slots: 0
+  slotPositions: []
+  accepts: 
+  depotCapacity: 0
+  needsFront: 0
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 1100004106100848771, guid: 7e9448a18ef116d45a820f04637e60fd, type: 3}
+  icon: {fileID: 2800000, guid: fccaae9f63d39424d8db0bc03e166870, type: 3}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: mon_27w
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: mon_27w
+  displayName: Berrak 27" Kar
+  brand: Berrak
+  category: 11
+  buyPrice: 5900
+  marketPrice: 8849
+  quality: 4
+  demand: 0.45
+  unlockLevel: 4
+  supplierTier: 2
+  description: "27 in\xE7, 1440p, 180 Hz"
+  tone: 1
+  rgb: 1
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.49803922, g: 0.9490196, b: 1, a: 1}
+  print: 0
+  variant: 1
+  prefab: {fileID: 5169006964976817075, guid: 7a56c854064f5ab49aa42aa3c7a59be1, type: 3}
+  icon: {fileID: 2800000, guid: 776cda42f0f6c9747b25baf331f9e728, type: 3}
+  genre: 0
+  releaseDay: 0

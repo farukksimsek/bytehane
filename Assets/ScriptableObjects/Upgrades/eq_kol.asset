@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03c0af4bce5d9294b86e0cc0752aae68, type: 3}
+  m_Name: eq_kol
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.EquipmentDef
+  id: eq_kol
+  displayName: Hassas Montaj Kolu
+  description: "Takt\u0131\u011F\u0131n par\xE7an\u0131n vidalar\u0131n\u0131 kendili\u011Finden s\u0131kar."
+  effect: 8
+  price: 7200
+  shopLevel: 5
+  iconGlyph: hand

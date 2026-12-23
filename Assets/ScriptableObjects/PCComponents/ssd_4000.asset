@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: ssd_4000
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: ssd_4000
+  displayName: "\u015Eim\u015Fek Ar\u015Fiv 4 TB"
+  brand: "\u015Eim\u015Fek"
+  category: 4
+  buyPrice: 8900
+  marketPrice: 11749
+  quality: 5
+  demand: 0.2
+  unlockLevel: 7
+  supplierTier: 3
+  description: "4 TB \xB7 7000 MB/s"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.9490196, g: 0.75686276, b: 0.30588236, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 890370957295466991, guid: 32de48ce4eb7e1e42a3dbd69d376df7d, type: 3}
+  icon: {fileID: 2800000, guid: 107ff388a3de3854fb6e81b45b5b822e, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 100
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 4000
+  speed: 7000
+  integratedGraphics: 0

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: poster_1
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: poster_1
+  displayName: 'Poster: Topla'
+  kind: 8
+  size: {x: 2, y: 1}
+  height: 2
+  price: 350
+  prestige: 2
+  unlockLevel: 1
+  slots: 0
+  slotPositions: []
+  accepts: 
+  depotCapacity: 0
+  needsFront: 0
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 993965787317207551, guid: 954b28c79b4dffb49bcaf2c6734ea4de, type: 3}
+  icon: {fileID: 2800000, guid: 243f76ab8577f3f46ae9f467f4f41c48, type: 3}

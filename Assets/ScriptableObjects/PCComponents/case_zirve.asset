@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: case_zirve
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: case_zirve
+  displayName: Zirve Akvaryum
+  brand: Fener
+  category: 7
+  buyPrice: 5600
+  marketPrice: 7399
+  quality: 5
+  demand: 0.35
+  unlockLevel: 6
+  supplierTier: 2
+  description: "ATX'e kadar \xB7 GPU 400 mm \xB7 So\u011Futucu 185 mm"
+  tone: 0
+  rgb: 1
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 1, g: 0.30980393, b: 0.627451, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 6059900759645856143, guid: 494ba271923d599499b574d910ce4d37, type: 3}
+  icon: {fileID: 2800000, guid: 93cc367b7e81cea47b0f6eceb73ca700, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 1
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 2
+  sizeMm: 0
+  maxGpuMm: 400
+  maxCoolerMm: 185
+  fanSlots: 2
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

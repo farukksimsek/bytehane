@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: badfan
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: badfan
+  kind: 9
+  diagnosisName: "Ar\u0131zal\u0131 kasa fan\u0131"
+  complaintTitle: "Fan t\u0131k\u0131rd\u0131yor"
+  complaints:
+  - "\u0130\xE7inden t\u0131k\u0131r t\u0131k\u0131r ses geliyor."
+  - "Fan bazen d\xF6n\xFCyor bazen d\xF6nm\xFCyor."
+  hint: "Arka fan\u0131n kablosunu \xE7ek, d\xF6rt vidas\u0131n\u0131 s\xF6k ve yenisiyle de\u011Fi\u015Ftir."
+  laborFee: 550
+  needsPart: 1
+  partCategory: 9
+  unlockLevel: 1
+  difficulty: 1

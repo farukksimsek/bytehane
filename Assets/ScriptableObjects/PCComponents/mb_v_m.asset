@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: mb_v_m
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: mb_v_m
+  displayName: Temel V610M
+  brand: Devrel
+  category: 2
+  buyPrice: 2700
+  marketPrice: 3549
+  quality: 2
+  demand: 0.35
+  unlockLevel: 1
+  supplierTier: 1
+  description: "VX1 \xB7 DDR5 \xB7 mATX \xB7 2 RAM yuvas\u0131"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.1254902, g: 0.2509804, b: 0.36862746, a: 1}
+  accentColor: {r: 0.23921569, g: 0.54509807, b: 1, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 6129378790693929959, guid: 86709b343f67d544195086134daf21cd, type: 3}
+  icon: {fileID: 2800000, guid: 6ad76f4a58cead347b49a79dfa705503, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: VX1
+  supportedSockets: []
+  ramType: 1
+  ramSlots: 2
+  maxRamGb: 96
+  formFactor: 1
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

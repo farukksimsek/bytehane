@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: poster_3
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: poster_3
+  displayName: "Poster: Daha H\u0131zl\u0131"
+  kind: 8
+  size: {x: 2, y: 1}
+  height: 2
+  price: 350
+  prestige: 2
+  unlockLevel: 1
+  slots: 0
+  slotPositions: []
+  accepts: 
+  depotCapacity: 0
+  needsFront: 0
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 999052326840369961, guid: 35f809e0e6d75da4a9ff7a8234c93b6e, type: 3}
+  icon: {fileID: 2800000, guid: 0718ace79b2dae5459e803201e3d0340, type: 3}

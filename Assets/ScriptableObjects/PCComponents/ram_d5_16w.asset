@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: ram_d5_16w
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: ram_d5_16w
+  displayName: "H\u0131zar RGB Kar 16 GB"
+  brand: "H\u0131zar"
+  category: 3
+  buyPrice: 2350
+  marketPrice: 3099
+  quality: 4
+  demand: 0.55
+  unlockLevel: 4
+  supplierTier: 2
+  description: "16 GB \xB7 DDR5 \xB7 6400 MHz"
+  tone: 1
+  rgb: 1
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.49803922, g: 0.9490196, b: 1, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 7124458655096234361, guid: b4187367e747cca4b88e88ba837081a1, type: 3}
+  icon: {fileID: 2800000, guid: 921267fea6a12804a9a7349642c0d1fe, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 1
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 16
+  speed: 6400
+  integratedGraphics: 0

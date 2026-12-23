@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: gpu_p_50
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: gpu_p_50
+  displayName: Pixelon P50 Zirve
+  brand: Pixelon
+  category: 1
+  buyPrice: 52000
+  marketPrice: 68649
+  quality: 5
+  demand: 0.35
+  unlockLevel: 8
+  supplierTier: 3
+  description: "Bellek ve so\u011Futmas\u0131 s\u0131n\u0131f\u0131na g\xF6re dengeli."
+  tone: 0
+  rgb: 1
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.4627451, g: 0.81960785, b: 0.23529412, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 6096016527501841252, guid: c6876039c2db1f34190e48f2d8ccf637, type: 3}
+  icon: {fileID: 2800000, guid: 6f2d3bdf29367ba489bf92f06c78be62, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 130
+  watts: 420
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 340
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

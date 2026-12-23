@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
+  m_Name: yayinci
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  id: yayinci
+  displayName: "Yay\u0131nc\u0131"
+  minBudget: 2500
+  maxBudget: 32000
+  priceSensitivity: 0.8
+  qualityFocus: 0.75
+  patienceSeconds: 100
+  spawnWeight: 0.7
+  unlockLevel: 2
+  repairChance: 0.14
+  buildChance: 0.22
+  setupChance: 0.26
+  interests:
+  - category: 15
+    weight: 2
+  - category: 18
+    weight: 2
+  - category: 26
+    weight: 1.3
+  - category: 27
+    weight: 1.6
+  - category: 28
+    weight: 1.3
+  - category: 11
+    weight: 1.2
+  - category: 14
+    weight: 1
+  - category: 19
+    weight: 0.8
+  - category: 1
+    weight: 0.8
+  - category: 23
+    weight: 0.8
+  - category: 25
+    weight: 0.8
+  buildPurposes: 0300000001000000i
+  greetings:
+  - "Selam! Yay\u0131n k\xF6\u015Femi yeniliyorum."
+  - "Merhaba, ses kalitem i\xE7in geldim."
+  - "Takip\xE7ilere yeni ekipman s\xF6z\xFCm var!"
+  shelfQuestions:
+  - Bu mikrofon arka plan sesini keser mi?
+  - "Bu kamera karanl\u0131kta iyi mi?"
+  - "Bu \u0131\u015F\u0131k yay\u0131nda g\xFCzel g\xF6r\xFCn\xFCr m\xFC?"
+  outfitColors:
+  - {r: 0.6901961, g: 0.21176471, b: 0.5411765, a: 1}
+  - {r: 0.16862746, g: 0.7019608, b: 0.6392157, a: 1}
+  - {r: 0.16862746, g: 0.18039216, b: 0.21176471, a: 1}

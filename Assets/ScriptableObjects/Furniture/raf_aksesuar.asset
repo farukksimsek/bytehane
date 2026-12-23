@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
+  m_Name: raf_aksesuar
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  id: raf_aksesuar
+  displayName: "Aksesuar Raf\u0131"
+  kind: 0
+  size: {x: 4, y: 1}
+  height: 1.78
+  price: 2600
+  prestige: 2
+  unlockLevel: 1
+  slots: 9
+  slotPositions:
+  - {x: -0.62, y: 1.38, z: -0.02}
+  - {x: 0, y: 1.38, z: -0.02}
+  - {x: 0.62, y: 1.38, z: -0.02}
+  - {x: -0.62, y: 0.86, z: -0.02}
+  - {x: 0, y: 0.86, z: -0.02}
+  - {x: 0.62, y: 0.86, z: -0.02}
+  - {x: -0.62, y: 0.34, z: -0.02}
+  - {x: 0, y: 0.34, z: -0.02}
+  - {x: 0.62, y: 0.34, z: -0.02}
+  accepts: 0200000000000000i
+  depotCapacity: 0
+  needsFront: 1
+  essential: 0
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  prefab: {fileID: 5681198448095486353, guid: d786c1e6c50ab5e4daa3b0e896891331, type: 3}
+  icon: {fileID: 2800000, guid: 577474a65b8f2dd4c8836ba9e8cb5dc1, type: 3}

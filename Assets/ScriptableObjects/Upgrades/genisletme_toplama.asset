@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
+  m_Name: toplama
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  id: toplama
+  displayName: "\xD6zel PC Toplama B\xF6l\xFCm\xFC"
+  description: "Sipari\u015F bilgisayarlar\u0131 burada hayat bulur."
+  order: 3
+  price: 55000
+  shopLevel: 4
+  reputation: 20
+  area:
+    x: 8
+    y: 8
+    width: 6
+    height: 6
+  elevation: 0
+  openPlan: 0
+  floorTint: {r: 0.8509804, g: 0.8784314, b: 0.9411765, a: 1}
+  depotCapacity: 0
+  prestige: 6
+  dailyRent: 150
+  customerBonus: 0.08

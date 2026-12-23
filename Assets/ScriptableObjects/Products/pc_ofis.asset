@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: pc_ofis
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: pc_ofis
+  displayName: Bytehane Ofis
+  brand: Bytehane
+  category: 10
+  buyPrice: 12800
+  marketPrice: 15849
+  quality: 2
+  demand: 0.35
+  unlockLevel: 2
+  supplierTier: 1
+  description: "A3 i\u015Flemci, 16 GB RAM, 500 GB SSD"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.5568628, g: 0.5803922, b: 0.6156863, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 7079710021190315918, guid: 9c690ef22991e9e46afc3b486d8d9f3f, type: 3}
+  icon: {fileID: 2800000, guid: 8aecdf020b9582a4fb3ec4bf7146c9f8, type: 3}
+  genre: 0
+  releaseDay: 0

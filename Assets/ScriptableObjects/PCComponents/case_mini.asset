@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: case_mini
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: case_mini
+  displayName: "Mini K\xFCp"
+  brand: Kutu
+  category: 7
+  buyPrice: 1900
+  marketPrice: 2499
+  quality: 3
+  demand: 0.4
+  unlockLevel: 2
+  supplierTier: 1
+  description: "mATX'e kadar \xB7 GPU 285 mm \xB7 So\u011Futucu 158 mm"
+  tone: 1
+  rgb: 0
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.9490196, g: 0.6627451, b: 0.76862746, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 7049535254677266469, guid: 3efe82ec76b0c29449791f5fa0e03517, type: 3}
+  icon: {fileID: 2800000, guid: ef3d76cdfa219a04cb81cea7bd4f294c, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 1
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 1
+  sizeMm: 0
+  maxGpuMm: 285
+  maxCoolerMm: 158
+  fanSlots: 2
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
+  m_Name: merakli
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  id: merakli
+  displayName: "Teknoloji merakl\u0131s\u0131"
+  minBudget: 2000
+  maxBudget: 38000
+  priceSensitivity: 0.85
+  qualityFocus: 0.8
+  patienceSeconds: 100
+  spawnWeight: 0.8
+  unlockLevel: 2
+  repairChance: 0.1
+  buildChance: 0.18
+  setupChance: 0.08
+  interests:
+  - category: 1
+    weight: 1.8
+  - category: 0
+    weight: 1.5
+  - category: 4
+    weight: 1.4
+  - category: 2
+    weight: 1
+  - category: 3
+    weight: 1.2
+  - category: 8
+    weight: 1.1
+  - category: 7
+    weight: 0.9
+  - category: 22
+    weight: 1.1
+  - category: 23
+    weight: 1.2
+  - category: 9
+    weight: 0.8
+  - category: 6
+    weight: 0.7
+  - category: 11
+    weight: 0.8
+  buildPurposes: 010000000200000005000000i
+  greetings:
+  - Merhaba! Yeni neler geldi?
+  - "\u015Eu yeni nesil par\xE7alar\u0131 g\xF6rmeye geldim."
+  - "Vitrine bakmadan ge\xE7emedim."
+  shelfQuestions:
+  - Bu yeni nesil mi?
+  - "Bunun saat h\u0131z\u0131 ka\xE7?"
+  - "Eskisine g\xF6re fark\u0131 ne?"
+  outfitColors:
+  - {r: 0.16862746, g: 0.7019608, b: 0.6392157, a: 1}
+  - {r: 0.9098039, g: 0.5137255, b: 0.22745098, a: 1}
+  - {r: 0.23137255, g: 0.2901961, b: 0.3882353, a: 1}

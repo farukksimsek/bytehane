@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed16f372f3f87934db9da67781d48054, type: 3}
+  m_Name: ArtLibrary
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ArtLibrary
+  main: {fileID: 2100000, guid: 0489d204aded6344888abd7985c2f10f, type: 2}
+  glass: {fileID: 2100000, guid: ce6c226fe8d35224dbdd95900e785a96, type: 2}
+  ghost: {fileID: 2100000, guid: 109bd85a7dba9db4ca411e375fcce06e, type: 2}
+  dust: {fileID: 2100000, guid: 8d0eafea9ea72fa448479139dcbfc61d, type: 2}
+  screen: {fileID: 2100000, guid: 7fba4b3629ecd264a80fc7b3d3af9ab4, type: 2}
+  floorWood: {fileID: 2100000, guid: 4d6237f9ad49e3b45a151dc18ceb0a02, type: 2}
+  floorTile: {fileID: 2100000, guid: 94abd50b7f3935242bcda81c1adb4a8e, type: 2}
+  floorCarpet: {fileID: 2100000, guid: 7cb2abb660cc6cc4da613a9d3f77da50, type: 2}
+  floorConcrete: {fileID: 2100000, guid: a8460712841ee1747b60e588382acb87, type: 2}
+  wall: {fileID: 2100000, guid: 96c5e688b1941194caee91b4d65a363c, type: 2}
+  prints: {fileID: 2100000, guid: f2697b7643585e04d8462fdfe7eebf82, type: 2}

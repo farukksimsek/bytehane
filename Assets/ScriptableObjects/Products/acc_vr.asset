@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: acc_vr
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: acc_vr
+  displayName: "Ufuk VR Ba\u015Fl\u0131\u011F\u0131"
+  brand: Ufuk
+  category: 22
+  buyPrice: 8900
+  marketPrice: 13349
+  quality: 5
+  demand: 0.3
+  unlockLevel: 6
+  supplierTier: 2
+  description: 
+  tone: 1
+  rgb: 1
+  mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
+  accentColor: {r: 0.25882354, g: 0.8392157, b: 0.9607843, a: 1}
+  print: 0
+  variant: 2
+  prefab: {fileID: 7142609500231197709, guid: 697f647072976b84db4086e411c7bc16, type: 3}
+  icon: {fileID: 2800000, guid: f499de6aa5dd70148be355541189a50a, type: 3}
+  genre: 0
+  releaseDay: 0

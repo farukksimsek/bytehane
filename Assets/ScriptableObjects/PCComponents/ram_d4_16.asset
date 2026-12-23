@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: ram_d4_16
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: ram_d4_16
+  displayName: "\xC7evik 16 GB DDR4"
+  brand: "\xC7evik"
+  category: 3
+  buyPrice: 1250
+  marketPrice: 1649
+  quality: 3
+  demand: 0.7
+  unlockLevel: 1
+  supplierTier: 1
+  description: "16 GB \xB7 DDR4 \xB7 3600 MHz"
+  tone: 2
+  rgb: 0
+  mainColor: {r: 0.5568628, g: 0.5803922, b: 0.6156863, a: 1}
+  accentColor: {r: 0.9490196, g: 0.75686276, b: 0.30588236, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 500323277059691266, guid: 3cca8c834140e584cbb7c144631e8a89, type: 3}
+  icon: {fileID: 2800000, guid: 523348feda8a21a45aa079acfd0240ce, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 0
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 16
+  speed: 3600
+  integratedGraphics: 0

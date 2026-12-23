@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_01
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_01
+  displayName: "Neon Avc\u0131s\u0131"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 420
+  marketPrice: 629
+  quality: 3
+  demand: 0.8
+  unlockLevel: 1
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 1, g: 0.47843137, b: 0.23921569, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 6334389744754259755, guid: 0d95a023e73f3f74aa71aff2084728c0, type: 3}
+  icon: {fileID: 2800000, guid: 63d26f4692cdebc489d2d9edc344ad69, type: 3}
+  genre: 1
+  releaseDay: 0

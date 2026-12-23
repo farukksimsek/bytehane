@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: case_ofis
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: case_ofis
+  displayName: "Sade Ofis Kasas\u0131"
+  brand: Kutu
+  category: 7
+  buyPrice: 950
+  marketPrice: 1249
+  quality: 2
+  demand: 0.35
+  unlockLevel: 1
+  supplierTier: 1
+  description: "mATX'e kadar \xB7 GPU 260 mm \xB7 So\u011Futucu 150 mm"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.5568628, g: 0.5803922, b: 0.6156863, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 5818837387005444344, guid: 3fd3983419b59d74997f651f5228681d, type: 3}
+  icon: {fileID: 2800000, guid: f5760e67eef9eb546b338c1fe49247e2, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: 
+  supportedSockets: []
+  ramType: 0
+  ramSlots: 0
+  maxRamGb: 0
+  formFactor: 1
+  sizeMm: 0
+  maxGpuMm: 260
+  maxCoolerMm: 150
+  fanSlots: 1
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

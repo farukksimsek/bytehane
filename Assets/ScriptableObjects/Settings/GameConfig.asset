@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477b8f2669cae744bd0216ccf5b0923, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameConfig
+  cameraPitch: 42
+  cameraYaw: 32
+  cameraFov: 26
+  minDistance: 7
+  maxDistance: 38
+  startDistance: 21
+  zoomStep: 2.6
+  zoomSmooth: 7
+  followSmooth: 6
+  minutesPerSecond: 1.4
+  startMoney: 45000
+  baseRent: 350
+  baseElectricity: 90
+  expressMarkup: 0.12
+  baseDepotCapacity: 70
+  supportThreshold: 1500
+  supportAmount: 6000
+  baseSpawnInterval: 15
+  baseMaxCustomers: 4
+  walkSpeed: 3.6
+  acceleration: 14

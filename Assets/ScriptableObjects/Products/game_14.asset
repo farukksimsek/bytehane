@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_14
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_14
+  displayName: "Tatl\u0131 D\xFCkk\xE2n"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 290
+  marketPrice: 439
+  quality: 4
+  demand: 0.7
+  unlockLevel: 2
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.8862745, g: 0.40784314, b: 0.36078432, a: 1}
+  print: 13
+  variant: 0
+  prefab: {fileID: 2306390294897966905, guid: 2588d9d90564a624ab74c7e2cc98097f, type: 3}
+  icon: {fileID: 2800000, guid: 9300c286f353d654c97af697fd9ed769, type: 3}
+  genre: 6
+  releaseDay: 22

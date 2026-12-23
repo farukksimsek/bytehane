@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
+  m_Name: servis
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  id: servis
+  displayName: "Geli\u015Fmi\u015F Teknik Servis Odas\u0131"
+  description: "Tamir masalar\u0131 i\xE7in ayr\u0131 oda. Ma\u011Faza vitrini rahatlar."
+  order: 2
+  price: 42000
+  shopLevel: 3
+  reputation: 14
+  area:
+    x: 0
+    y: 8
+    width: 8
+    height: 6
+  elevation: 0
+  openPlan: 0
+  floorTint: {r: 0.84705883, g: 0.9019608, b: 0.89411765, a: 1}
+  depotCapacity: 0
+  prestige: 5
+  dailyRent: 140
+  customerBonus: 0.08

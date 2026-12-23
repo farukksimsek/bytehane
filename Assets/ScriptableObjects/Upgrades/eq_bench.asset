@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03c0af4bce5d9294b86e0cc0752aae68, type: 3}
+  m_Name: eq_bench
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.EquipmentDef
+  id: eq_bench
+  displayName: "Geli\u015Fmi\u015F Benchmark Sistemi"
+  description: "Test ekran\u0131nda s\u0131cakl\u0131k, g\xFC\xE7 ve kare h\u0131z\u0131n\u0131 ayr\u0131nt\u0131l\u0131 g\xF6sterir."
+  effect: 6
+  price: 9800
+  shopLevel: 4
+  iconGlyph: chart

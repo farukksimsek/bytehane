@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
+  m_Name: mb_a5_m
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  id: mb_a5_m
+  displayName: Devrel A650M
+  brand: Devrel
+  category: 2
+  buyPrice: 4100
+  marketPrice: 5399
+  quality: 3
+  demand: 0.35
+  unlockLevel: 3
+  supplierTier: 1
+  description: "AS5 \xB7 DDR5 \xB7 mATX \xB7 4 RAM yuvas\u0131"
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13333334, g: 0.14901961, b: 0.18039216, a: 1}
+  accentColor: {r: 0.16862746, g: 0.7019608, b: 0.6392157, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 7009005273606311599, guid: b6d9ab32febb07142a0c1d624db4d804, type: 3}
+  icon: {fileID: 2800000, guid: 1f6b7608825abaf4bbcf9023e5a84ab6, type: 3}
+  genre: 0
+  releaseDay: 0
+  score: 0
+  watts: 0
+  socket: AS5
+  supportedSockets: []
+  ramType: 1
+  ramSlots: 4
+  maxRamGb: 192
+  formFactor: 1
+  sizeMm: 0
+  maxGpuMm: 0
+  maxCoolerMm: 0
+  fanSlots: 0
+  capacityGb: 0
+  speed: 0
+  integratedGraphics: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: ch_grey
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: ch_grey
+  displayName: Taht Ofis Ergo
+  brand: Taht
+  category: 19
+  buyPrice: 3900
+  marketPrice: 5849
+  quality: 4
+  demand: 0.35
+  unlockLevel: 3
+  supplierTier: 2
+  description: 
+  tone: 2
+  rgb: 0
+  mainColor: {r: 0.5568628, g: 0.5803922, b: 0.6156863, a: 1}
+  accentColor: {r: 0.16862746, g: 0.7019608, b: 0.6392157, a: 1}
+  print: 0
+  variant: 0
+  prefab: {fileID: 27106527874592669, guid: 158942289bb74b44ca3cacb0eb87d351, type: 3}
+  icon: {fileID: 2800000, guid: 9bec34cd297cadc48a6f10fb08b507df, type: 3}
+  genre: 0
+  releaseDay: 0

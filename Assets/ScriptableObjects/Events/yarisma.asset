@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fe663c3d77440e4c9830107acd5b7b5, type: 3}
+  m_Name: yarisma
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameEventDef
+  id: yarisma
+  displayName: "B\xF6lgenin En \u0130yi Ma\u011Fazas\u0131"
+  description: "J\xFCri gizlice ma\u011Fazalar\u0131 geziyor. \u0130tibar\u0131n\u0131 ve m\xFC\u015Fterilerini mutlu tut."
+  minDay: 14
+  minLevel: 4
+  durationDays: 5
+  customerMultiplier: 1.3
+  boosted: 
+  demandMultiplier: 1.2
+  special: 3
+  rewardMoney: 15000
+  rewardProduct: {fileID: 11400000, guid: 3bf8d6ce09e83514eb869b3e45815f14, type: 2}

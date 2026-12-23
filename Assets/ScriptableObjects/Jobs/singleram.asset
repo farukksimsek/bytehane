@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
+  m_Name: singleram
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  id: singleram
+  kind: 3
+  diagnosisName: Yetersiz RAM
+  complaintTitle: "Bilgisayar \xE7ok yava\u015F"
+  complaints:
+  - "\u0130ki sekme a\xE7\u0131nca donuyor."
+  - "Bilgisayar \xE7ok yava\u015F, sabr\u0131m kalmad\u0131."
+  hint: "Toplam RAM 16 GB alt\u0131ndaysa bo\u015F yuvaya bir mod\xFCl daha ekle."
+  laborFee: 600
+  needsPart: 1
+  partCategory: 3
+  unlockLevel: 1
+  difficulty: 2

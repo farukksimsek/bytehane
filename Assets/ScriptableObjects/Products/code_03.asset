@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: code_03
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: code_03
+  displayName: 'Dijital Kod: Saha 27'
+  brand: ByteStore
+  category: 21
+  buyPrice: 430
+  marketPrice: 639
+  quality: 3
+  demand: 0.6
+  unlockLevel: 1
+  supplierTier: 1
+  description: 
+  tone: 0
+  rgb: 0
+  mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
+  accentColor: {r: 0.18431373, g: 0.6392157, b: 0.35686275, a: 1}
+  print: 3
+  variant: 0
+  prefab: {fileID: 1901026917858051284, guid: 7d60a79ab6d9e124a80b9b740282694d, type: 3}
+  icon: {fileID: 2800000, guid: 8a7ea9c874f58ac498f480d6a552d794, type: 3}
+  genre: 4
+  releaseDay: 0

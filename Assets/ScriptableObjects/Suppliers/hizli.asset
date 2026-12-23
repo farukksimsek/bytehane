@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b75f70544db0dee4b8df523147b0bea8, type: 3}
+  m_Name: hizli
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.SupplierDef
+  id: hizli
+  displayName: "Kap\u0131da Kurye"
+  description: "Biraz pahal\u0131, bir saate kalmadan kap\u0131nda."
+  tier: 1
+  shopLevel: 1
+  priceMultiplier: 1.08
+  deliveryMinutes: 45
+  shippingFee: 220
+  defectRate: 0.01

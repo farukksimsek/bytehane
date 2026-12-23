@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
+  m_Name: game_13
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  id: game_13
+  displayName: "Y\u0131ld\u0131z Kolonisi"
+  brand: PC Oyunu
+  category: 20
+  buyPrice: 510
+  marketPrice: 759
+  quality: 3
+  demand: 0.7
+  unlockLevel: 2
+  supplierTier: 1
+  description: 
+  tone: 5
+  rgb: 0
+  mainColor: {r: 0.29803923, g: 0.47058824, b: 0.7529412, a: 1}
+  accentColor: {r: 0.16862746, g: 0.36078432, b: 0.54901963, a: 1}
+  print: 12
+  variant: 0
+  prefab: {fileID: 2803746779145093419, guid: 1e48fb7da382cc146b8e2d342219b64a, type: 3}
+  icon: {fileID: 2800000, guid: cc6f8c98d4ade844c8c37bcafeb452de, type: 3}
+  genre: 5
+  releaseDay: 18

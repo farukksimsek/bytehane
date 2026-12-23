@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 220b95f789cd295468844da4784286a6, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.AudioLibrary
+  entries:
+  - id: ambiyans
+    clip: {fileID: 8300000, guid: f5d1cb2f1928cb446a54046dcbb9b823, type: 3}
+    volume: 0.5
+  - id: bip
+    clip: {fileID: 8300000, guid: 727eb0f5bfeb9ed4e8af2749cd6113d8, type: 3}
+    volume: 1
+  - id: birak
+    clip: {fileID: 8300000, guid: e65dfdb7f061a914e8bdb25b360c31d8, type: 3}
+    volume: 1
+  - id: cikar
+    clip: {fileID: 8300000, guid: c6ea7d78043ab044290aa936258d7941, type: 3}
+    volume: 1
+  - id: fan_dongu
+    clip: {fileID: 8300000, guid: 17339ba3b7e79c34bb3d8f79a29a2896, type: 3}
+    volume: 0.35
+  - id: firca
+    clip: {fileID: 8300000, guid: 59b4f1a0583c23048a928f6d774e88e0, type: 3}
+    volume: 1
+  - id: fis
+    clip: {fileID: 8300000, guid: a37bd33bd1f8dd540981d520d735ca2f, type: 3}
+    volume: 1
+  - id: hata
+    clip: {fileID: 8300000, guid: f3539bd8995d06f45b318fc0bcd606d5, type: 3}
+    volume: 1
+  - id: hava
+    clip: {fileID: 8300000, guid: 411437189f1061b499ed2abe74719021, type: 3}
+    volume: 1
+  - id: kapak_ac
+    clip: {fileID: 8300000, guid: b514e2f4b30b51e449b679db3e0f9bdc, type: 3}
+    volume: 1
+  - id: kapak_kapat
+    clip: {fileID: 8300000, guid: 9b68fe538b9a9ce4a80a0ce3bf7eb28d, type: 3}
+    volume: 1
+  - id: kapi
+    clip: {fileID: 8300000, guid: 44d6ac1e700614040acd1f9a3d8dec7a, type: 3}
+    volume: 1
+  - id: kasa
+    clip: {fileID: 8300000, guid: a95d8c703a2036e4db57e79a664f30a5, type: 3}
+    volume: 1
+  - id: koli
+    clip: {fileID: 8300000, guid: 0a2de51a4132e754786a8bc9b166e2df, type: 3}
+    volume: 1
+  - id: macun
+    clip: {fileID: 8300000, guid: c9ee09d92e939c345a201d100061651b, type: 3}
+    volume: 1
+  - id: muzik
+    clip: {fileID: 8300000, guid: a460c57f56f964b438c076d52726da58, type: 3}
+    volume: 1
+  - id: olcum
+    clip: {fileID: 8300000, guid: 5ec7eb93dcd7cc142b9d41e6373e8ce6, type: 3}
+    volume: 1
+  - id: para
+    clip: {fileID: 8300000, guid: 220a8d22e4d59e24a8eb2b1e3432d5f7, type: 3}
+    volume: 1
+  - id: pc_acilis
+    clip: {fileID: 8300000, guid: 630de4f9c64ac774f91974b398f80eff, type: 3}
+    volume: 1
+  - id: pencere
+    clip: {fileID: 8300000, guid: 1784bcf619e8d4442a0cb942bbb0cb6f, type: 3}
+    volume: 1
+  - id: seviye
+    clip: {fileID: 8300000, guid: 3eea74537407fdf44bf2147b4609c73d, type: 3}
+    volume: 1
+  - id: soru
+    clip: {fileID: 8300000, guid: 84f4b9fec9816c644b6dc656c1870449, type: 3}
+    volume: 1
+  - id: tak
+    clip: {fileID: 8300000, guid: 3a888026c622c20408f9b24e18436167, type: 3}
+    volume: 1
+  - id: temiz
+    clip: {fileID: 8300000, guid: 44ffdf62830240d46b005d9ca7af8a13, type: 3}
+    volume: 1
+  - id: tik
+    clip: {fileID: 8300000, guid: daea3a782e503bb4ab5cf62a1db5fd80, type: 3}
+    volume: 1
+  - id: tus
+    clip: {fileID: 8300000, guid: c3ff4e6f56c8b7547b9bd3db733d9bc6, type: 3}
+    volume: 1
+  - id: vida
+    clip: {fileID: 8300000, guid: 8d2246e593d580245819cff0b1642d07, type: 3}
+    volume: 1
+  - id: yerlestir
+    clip: {fileID: 8300000, guid: 6fc80c34625a19c4e9cb71da1ca8e943, type: 3}
+    volume: 1
+  - id: zil
+    clip: {fileID: 8300000, guid: e0de5ac2be900db41bd8a2ce103e5fea, type: 3}
+    volume: 1
