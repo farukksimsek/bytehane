@@ -2,7 +2,7 @@
 
 Küçük bir bilgisayar dükkânını şehrin en büyük teknoloji mağazasına dönüştürdüğün, Türkçe 3D simülasyon oyunu. Bilgisayar tamir et, sıfırdan PC topla, gaming setup tasarla, ürün sat ve mağazanı büyüt.
 
-### [⬇ Windows için indir](https://github.com/farukksimsek/bytehane/releases/latest/download/Bytehane-Windows.zip)
+[![Windows için indir](docs/indir.svg)](https://github.com/farukksimsek/bytehane/releases/latest/download/Bytehane-Windows.zip)
 
 1. Zip dosyasını indir ve **tamamını** bir klasöre çıkar.
 2. `Bytehane` klasöründeki `Bytehane.exe` dosyasını aç.
