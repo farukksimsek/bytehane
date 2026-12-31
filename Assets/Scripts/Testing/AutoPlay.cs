@@ -24,12 +24,22 @@ namespace RigRepair
         static void Boot()
         {
             var a = Environment.GetCommandLineArgs(); int i = Array.IndexOf(a, "-rigrepair-test"); if (i < 0 || i + 1 >= a.Length) return;
-            var g = new GameObject("OtomatikOyun"); DontDestroyOnLoad(g); var p = g.AddComponent<AutoPlay>(); p.dir = a[i + 1]; int k = Array.IndexOf(a, "-rigrepair-part"); if (k > 0 && k + 1 < a.Length) p.only = a[k + 1]; int l = Array.IndexOf(a, "-rigrepair-lang"); if (l > 0 && l + 1 < a.Length) Loc.Set(Array.IndexOf(Loc.Codes, a[l + 1]), false); Loc.Mark = a.Contains("-rigrepair-mark"); Directory.CreateDirectory(p.dir); SaveManager.Folder = Path.Combine(p.dir, "saves"); Application.runInBackground = true;
+            var g = new GameObject("OtomatikOyun"); DontDestroyOnLoad(g); var p = g.AddComponent<AutoPlay>(); p.dir = a[i + 1]; int k = Array.IndexOf(a, "-rigrepair-part"); if (k > 0 && k + 1 < a.Length) p.only = a[k + 1]; int l = Array.IndexOf(a, "-rigrepair-lang"); if (l > 0 && l + 1 < a.Length) Loc.Set(Array.IndexOf(Loc.Codes, a[l + 1]), false); Loc.Mark = a.Contains("-rigrepair-mark"); if (a.Contains("-rigrepair-video")) p.StartCoroutine(p.Film()); Directory.CreateDirectory(p.dir); SaveManager.Folder = Path.Combine(p.dir, "saves"); Application.runInBackground = true;
         }
 
         // ---------------- Araçlar ----------------
         void Note(string s) { log.Add($"[{Time.realtimeSinceStartup:000.0}] {s}"); File.WriteAllLines(Path.Combine(dir, "sonuc.txt"), log); }
         void Check(string name, bool ok, string extra = "") { if (!ok) fails++; Note((ok ? "GEÇTİ  " : "KALDI  ") + name + (extra == "" ? "" : "  → " + extra)); }
+        /// <summary>Tanıtım videosu için saniyede 30 kare kaydeder; kareler.txt ffmpeg'in concat listesidir.</summary>
+        IEnumerator Film()
+        {
+            yield return null; var d = Path.Combine(dir, "kare"); Directory.CreateDirectory(d); float last = -1; int n = 0; using var w = new StreamWriter(Path.Combine(d, "kareler.txt")) { AutoFlush = true };
+            while (true)
+            {
+                yield return new WaitForEndOfFrame(); float now = Time.realtimeSinceStartup; if (last >= 0 && now - last < .031f) continue; if (n > 0) w.WriteLine(FormattableString.Invariant($"duration {now - last:0.0000}")); last = now;
+                var t = ScreenCapture.CaptureScreenshotAsTexture(); var name = $"{n++:00000}.jpg"; var raw = t.EncodeToJPG(92); Destroy(t); _ = System.Threading.Tasks.Task.Run(() => File.WriteAllBytes(Path.Combine(d, name), raw)); w.WriteLine($"file '{name}'");
+            }
+        }
         IEnumerator Shot(string n) { yield return new WaitForEndOfFrame(); Audit(n); ScreenCapture.CaptureScreenshot(Path.Combine(dir, $"{++shot:00}_{n}.png")); yield return null; yield return null; }
         // ---- Yazı denetimi: her görünen yazı ölçülür, harfleri yazı tipinde aranır ve ekrandaki pikselleri denetlenir ----
         int texts; readonly HashSet<string> told = new();
