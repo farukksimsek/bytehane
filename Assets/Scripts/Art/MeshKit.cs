@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// Yuvarlatılmış kutu, torna, boru ve halka gibi biçimlerden tek mesh üretir.

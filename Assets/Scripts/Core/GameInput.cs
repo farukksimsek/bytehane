@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Input System eylemleri. Tek yerde tanımlı olduğundan tuş ataması kolayca değiştirilir.</summary>
     public static class GameInput

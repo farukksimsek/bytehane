@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: tabela_ayakli
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: tabela_ayakli
   displayName: "Ayakl\u0131 Tabela"
   kind: 6
@@ -29,3 +29,7 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 7875944468707014211, guid: 8326d228dea77974184e8dc192b9a9e0, type: 3}
   icon: {fileID: 2800000, guid: 688c6db319afa8b43ade2b453e849d1b, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 913a0f31f0a366c49bceb29393afbb1a, type: 3}
+  - {fileID: 2800000, guid: 6d1b5336c7113534dbf38000c8aaaa66, type: 3}

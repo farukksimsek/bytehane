@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     public class AudioLibrary : ScriptableObject
     {

@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane.EditorTools
+namespace RigRepair.EditorTools
 {
     /// <summary>
-    /// Oyunun başlangıç içeriği. Menüden "Bytehane > İçeriği Üret" bu tabloyu ScriptableObject dosyalarına yazar;
+    /// Oyunun başlangıç içeriği. Menüden "RigRepair > İçeriği Üret" bu tabloyu ScriptableObject dosyalarına yazar;
     /// sonrasında değerler Inspector'dan değiştirilebilir. Bütün marka ve oyun adları hayalîdir.
     /// </summary>
     public static class Catalog
@@ -79,8 +79,8 @@ namespace Bytehane.EditorTools
             ProductDef P(string id, string name, string brand, Category cat, int buy, int q, float d, int lv, Tone t, string acc, int variant = 0, bool rgb = false, string desc = "") { var p = Base<ProductDef>(id, name, brand, cat, buy, cat == Category.Prebuilt ? 1.24f : 1.5f, q, d, lv, t, acc, rgb); p.variant = variant; p.description = desc; l.Add(p); return p; }
 
             // Hazır bilgisayarlar
-            P("pc_ofis", "Bytehane Ofis", "Bytehane", Category.Prebuilt, 12800, 2, .35f, 2, Tone.Black, "8E949D", 0, false, "A3 işlemci, 16 GB RAM, 500 GB SSD"); P("pc_oyun1", "Bytehane Çırak", "Bytehane", Category.Prebuilt, 23500, 3, .45f, 2, Tone.Black, "2BB3A3", 0, true, "A5 işlemci, P20 ekran kartı, 16 GB RAM"); P("pc_oyun2", "Bytehane Kalfa", "Bytehane", Category.Prebuilt, 36500, 4, .45f, 4, Tone.White, "7FF2FF", 0, true, "V5 işlemci, P30 ekran kartı, 32 GB RAM");
-            P("pc_oyun3", "Bytehane Usta", "Bytehane", Category.Prebuilt, 68000, 5, .3f, 6, Tone.Black, "FF4FA0", 0, true, "A7 Neo 3D, P40 Pro, 32 GB RAM"); P("pc_is", "Bytehane İstasyon", "Bytehane", Category.Prebuilt, 79000, 5, .25f, 7, Tone.Grey, "3D8BFF", 0, false, "V9 Titan, 64 GB RAM, 4 TB SSD");
+            P("pc_ofis", "Rig Ofis", "Rig", Category.Prebuilt, 12800, 2, .35f, 2, Tone.Black, "8E949D", 0, false, "A3 işlemci, 16 GB RAM, 500 GB SSD"); P("pc_oyun1", "Rig Çırak", "Rig", Category.Prebuilt, 23500, 3, .45f, 2, Tone.Black, "2BB3A3", 0, true, "A5 işlemci, P20 ekran kartı, 16 GB RAM"); P("pc_oyun2", "Rig Kalfa", "Rig", Category.Prebuilt, 36500, 4, .45f, 4, Tone.White, "7FF2FF", 0, true, "V5 işlemci, P30 ekran kartı, 32 GB RAM");
+            P("pc_oyun3", "Rig Usta", "Rig", Category.Prebuilt, 68000, 5, .3f, 6, Tone.Black, "FF4FA0", 0, true, "A7 Neo 3D, P40 Pro, 32 GB RAM"); P("pc_is", "Rig İstasyon", "Rig", Category.Prebuilt, 79000, 5, .25f, 7, Tone.Grey, "3D8BFF", 0, false, "V9 Titan, 64 GB RAM, 4 TB SSD");
 
             // Monitörler (0 = 24", 1 = 27", 2 = ultra geniş)
             P("mon_24", "Berrak 24\" 75 Hz", "Berrak", Category.Monitor, 2900, 2, .5f, 1, Tone.Black, "2BB3A3", 0, false, "24 inç, Full HD"); P("mon_24w", "Berrak 24\" Beyaz", "Berrak", Category.Monitor, 3300, 3, .4f, 2, Tone.White, "7FC7D9", 0, false, "24 inç, Full HD, 100 Hz"); P("mon_24g", "Berrak Ofis 24\"", "Berrak", Category.Monitor, 3500, 3, .35f, 2, Tone.Grey, "8E949D", 0, false, "24 inç, göz koruma"); P("mon_27", "Berrak 27\" 165 Hz", "Berrak", Category.Monitor, 5400, 4, .6f, 3, Tone.Black, "E8374A", 1, true, "27 inç, 1440p, 165 Hz"); P("mon_27w", "Berrak 27\" Kar", "Berrak", Category.Monitor, 5900, 4, .45f, 4, Tone.White, "7FF2FF", 1, true, "27 inç, 1440p, 180 Hz"); P("mon_uw", "Ufuk Ultra Geniş 34\"", "Ufuk", Category.Monitor, 11800, 5, .35f, 6, Tone.Black, "B58CFF", 2, true, "34 inç, 3440x1440");
@@ -111,7 +111,6 @@ namespace Bytehane.EditorTools
             P("arm_mon", "Monitör Kolu", "Kolay", Category.MonitorArm, 950, 3, .3f, 2, Tone.Black, "2BB3A3"); P("arm_monw", "Monitör Kolu Beyaz", "Kolay", Category.MonitorArm, 1050, 3, .25f, 3, Tone.White, "7FC7D9"); P("arm_mic", "Mikrofon Kolu", "Kolay", Category.MicArm, 520, 3, .3f, 2, Tone.Black, "E8833A");
             P("rgb_bar", "Işık Çubuğu", "Fener", Category.RgbLight, 480, 3, .45f, 1, Tone.Black, "42D6F5", 0, true); P("rgb_hex", "Altıgen Duvar Işığı", "Fener", Category.RgbLight, 1500, 4, .4f, 2, Tone.Black, "FF4FA0", 1, true); P("led_rgb", "RGB LED Şerit", "Fener", Category.LedStrip, 260, 3, .5f, 1, Tone.White, "42D6F5", 0, true); P("led_warm", "Sıcak LED Şerit", "Fener", Category.LedStrip, 220, 3, .3f, 1, Tone.White, "FFC56B");
             P("dec_bitki", "Masa Bitkisi", "Yeşil", Category.DeskDecor, 160, 3, .4f, 1, Tone.White, "3F8F54"); P("dec_lamba", "Masa Lambası", "Fener", Category.DeskDecor, 540, 3, .35f, 2, Tone.Wood, "FFC56B", 1); P("dec_kupa", "Kupa ve Kitaplar", "Raf Dostu", Category.DeskDecor, 190, 2, .3f, 1, Tone.White, "5C7FB8", 2); P("dec_robot", "Mini Robot", "Raf Dostu", Category.DeskDecor, 260, 3, .35f, 2, Tone.Colorful, "42D6F5", 3); P("cable_kit", "Kablo Düzenleme Seti", "Kolay", Category.CableKit, 190, 3, .4f, 1, Tone.Black, "E8833A");
-            foreach (var p in l) if (p.IsPart && string.IsNullOrEmpty(p.description)) p.description = p.SpecLine;
             return l;
         }
 

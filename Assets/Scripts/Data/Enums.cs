@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace Bytehane
+namespace RigRepair
 {
     public enum Category
     {
@@ -46,7 +46,7 @@ namespace Bytehane
             { Category.LedStrip, "LED Şerit" }, { Category.DeskDecor, "Masa Dekoru" }, { Category.CableKit, "Kablo Düzeni" },
         };
 
-        public static string Name(Category c) => Names[c];
+        public static string Name(Category c) => Loc.T(Names[c]);
 
         public static CategoryGroup Group(Category c)
         {
@@ -59,11 +59,11 @@ namespace Bytehane
 
         public static string GroupName(CategoryGroup g) => g switch
         {
-            CategoryGroup.Components => "Bilgisayar Parçaları",
-            CategoryGroup.Computers => "Hazır Bilgisayarlar",
-            CategoryGroup.Peripherals => "Çevre Birimleri",
-            CategoryGroup.Games => "Oyun Ürünleri",
-            _ => "Setup Eşyaları"
+            CategoryGroup.Components => Loc.T("Bilgisayar Parçaları"),
+            CategoryGroup.Computers => Loc.T("Hazır Bilgisayarlar"),
+            CategoryGroup.Peripherals => Loc.T("Çevre Birimleri"),
+            CategoryGroup.Games => Loc.T("Oyun Ürünleri"),
+            _ => Loc.T("Setup Eşyaları")
         };
 
         /// <summary>Bir raf gözüne sığan en fazla adet.</summary>
@@ -86,25 +86,25 @@ namespace Bytehane
 
         public static string GenreName(Genre g) => g switch
         {
-            Genre.Yaris => "Yarış", Genre.Simulasyon => "Simülasyon", Genre.Rpg => "RPG", Genre.None => "", _ => g.ToString()
+            Genre.Yaris => Loc.T("Yarış"), Genre.Simulasyon => Loc.T("Simülasyon"), Genre.Rpg => Loc.T("RPG"), Genre.None => "", Genre.Aksiyon => Loc.T("Aksiyon"), Genre.Macera => Loc.T("Macera"), Genre.Spor => Loc.T("Spor"), Genre.Strateji => Loc.T("Strateji"), _ => Loc.T("Korku")
         };
 
         public static string PurposeName(Purpose p) => p switch
         {
-            Purpose.Gaming1080 => "1080p Oyun", Purpose.Gaming1440 => "1440p Oyun", Purpose.Gaming4K => "4K Oyun",
-            Purpose.Stream => "Yayın", Purpose.Office => "Ofis", Purpose.VideoEdit => "Video Düzenleme",
-            Purpose.Design => "Tasarım", _ => "Öğrenci"
+            Purpose.Gaming1080 => Loc.T("1080p Oyun"), Purpose.Gaming1440 => Loc.T("1440p Oyun"), Purpose.Gaming4K => Loc.T("4K Oyun"),
+            Purpose.Stream => Loc.T("Yayın"), Purpose.Office => Loc.T("Ofis"), Purpose.VideoEdit => Loc.T("Video Düzenleme"),
+            Purpose.Design => Loc.T("Tasarım"), _ => Loc.T("Öğrenci")
         };
 
         public static string ToneName(Tone t) => t switch
         {
-            Tone.Black => "Siyah", Tone.White => "Beyaz", Tone.Grey => "Gri", Tone.Wood => "Ahşap", Tone.Pink => "Pembe", _ => "Renkli"
+            Tone.Black => Loc.T("Siyah"), Tone.White => Loc.T("Beyaz"), Tone.Grey => Loc.T("Gri"), Tone.Wood => Loc.T("Ahşap"), Tone.Pink => Loc.T("Pembe"), _ => Loc.T("Renkli")
         };
 
         public static string RoleName(EmployeeRole r) => r switch
         {
-            EmployeeRole.Cashier => "Kasiyer", EmployeeRole.Sales => "Satış Danışmanı",
-            EmployeeRole.Technician => "Teknik Servis Uzmanı", EmployeeRole.Stocker => "Depo Görevlisi", _ => "Mağaza Yöneticisi"
+            EmployeeRole.Cashier => Loc.T("Kasiyer"), EmployeeRole.Sales => Loc.T("Satış Danışmanı"),
+            EmployeeRole.Technician => Loc.T("Teknik Servis Uzmanı"), EmployeeRole.Stocker => Loc.T("Depo Görevlisi"), _ => Loc.T("Mağaza Yöneticisi")
         };
     }
 }

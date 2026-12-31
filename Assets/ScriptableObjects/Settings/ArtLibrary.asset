@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ed16f372f3f87934db9da67781d48054, type: 3}
   m_Name: ArtLibrary
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ArtLibrary
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ArtLibrary
   main: {fileID: 2100000, guid: 0489d204aded6344888abd7985c2f10f, type: 2}
   glass: {fileID: 2100000, guid: ce6c226fe8d35224dbdd95900e785a96, type: 2}
   ghost: {fileID: 2100000, guid: 109bd85a7dba9db4ca411e375fcce06e, type: 2}
@@ -23,3 +23,7 @@ MonoBehaviour:
   floorConcrete: {fileID: 2100000, guid: a8460712841ee1747b60e588382acb87, type: 2}
   wall: {fileID: 2100000, guid: 96c5e688b1941194caee91b4d65a363c, type: 2}
   prints: {fileID: 2100000, guid: f2697b7643585e04d8462fdfe7eebf82, type: 2}
+  printsByLang:
+  - {fileID: 2800000, guid: 8116a2353c80c3a4aabda0a854c970c5, type: 3}
+  - {fileID: 2800000, guid: 90b6dd3dcf2c13f4eb24c7b6d6afc644, type: 3}
+  - {fileID: 2800000, guid: 6b686b969f085d0488867455b3f3456c, type: 3}

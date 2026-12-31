@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: gpu_r_90
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: gpu_r_90
   displayName: Radiant R90 XT
   brand: Radiant
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 8281606561735280857, guid: d077a68200e264246b01f11817402d57, type: 3}
   icon: {fileID: 2800000, guid: f626e99d6f1f129459825e97e954e41c, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 110

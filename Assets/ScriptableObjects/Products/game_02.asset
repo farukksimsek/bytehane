@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_02
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_02
   displayName: "Kay\u0131p Vadi"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 5326686172186264686, guid: ea2f016d0ed544d4697c347459f3c220, type: 3}
   icon: {fileID: 2800000, guid: c42ffc15abf835e4abbab860e012d542, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: b8b400a5ff5bc4e4aa34039aaeda90d0, type: 3}
+  - {fileID: 2800000, guid: 710f54e72bdddda4a820715eedc4e28a, type: 3}
   genre: 2
   releaseDay: 0

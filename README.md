@@ -1,86 +1,93 @@
-# BYTEHANE – PC Store & Tech Simulator
+# RIG & REPAIR – PC Store & Tech Simulator
 
-Küçük bir bilgisayar dükkânını şehrin en büyük teknoloji mağazasına dönüştürdüğün, Türkçe 3D simülasyon oyunu. Bilgisayar tamir et, sıfırdan PC topla, gaming setup tasarla, ürün sat ve mağazanı büyüt.
+**English** · [Türkçe](README.tr.md) · [Español](README.es.md)
 
-[![Windows için indir](docs/indir.svg)](https://github.com/farukksimsek/bytehane/releases/latest/download/Bytehane-Windows.zip)
+A cozy 3D simulation game where you turn a small computer shop into the biggest tech store in town. Repair computers, build PCs from scratch, design gaming setups, sell products and grow your shop.
 
-1. Zip dosyasını indir ve **tamamını** bir klasöre çıkar.
-2. `Bytehane` klasöründeki `Bytehane.exe` dosyasını aç.
+[![Download for Windows](docs/download.svg)](https://github.com/farukksimsek/rig-and-repair/releases/latest/download/RigAndRepair-Windows.zip)
 
-Oyun imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı gösterebilir. İnternet gerekmez, kayıtlar kendi bilgisayarında durur. 64 bit Windows 10 veya 11 gerekir.
+1. Download the zip and extract **all of it** into a folder.
+2. Open `RigRepair.exe` inside the `RigAndRepair` folder.
 
-![Mağaza](docs/magaza.jpg)
+The game isn't code-signed, so Windows may show an "unknown publisher" warning. No internet connection is needed, and your saves stay on your own computer. Requires 64-bit Windows 10 or 11.
+
+**Languages:** English, Turkish, Spanish. Switch any time on the main menu or in **Settings > Language**.
+
+![Shop](docs/magaza.jpg)
 
 | | |
 |---|---|
-| ![Bilgisayar tamiri](docs/tamir.jpg) | ![PC toplama](docs/montaj.jpg) |
+| ![Computer repair](docs/tamir.jpg) | ![PC building](docs/montaj.jpg) |
 | ![Benchmark](docs/benchmark.jpg) | ![Gaming setup](docs/setup.jpg) |
-| ![Ürün kataloğu](docs/katalog.jpg) | ![Büyüyen mağaza](docs/buyuk.jpg) |
+| ![Product catalog](docs/katalog.jpg) | ![Expanded shop](docs/buyuk.jpg) |
 
-## Oyunda neler var
+## What's in the game
 
-- **Mağaza:** 156 ürün, raf ve stok yönetimi, fiyat belirleme, tedarikçiler, kasa ve altı müşteri tipi.
-- **Bilgisayar tamiri:** 12 farklı arıza. Vidaları sök, tozu temizle, parçayı değiştir, termal macun sür, son testi yap.
-- **PC toplama:** soket, RAM, kasa ve güç uyumluluğu; parçaları elle takma, kablolama ve benchmark.
-- **Gaming setup:** müşterinin bütçesine ve zevkine göre masa tasarımı.
-- **Gelişim:** 9 mağaza genişletmesi, ekipmanlar, yetenekler, çalışanlar, etkinlikler ve dekorasyon.
+- **Shop:** 156 products, shelves and stock, your own prices, suppliers, a till and six customer types.
+- **Computer repair:** 12 different faults. Undo the screws, clean the dust, replace parts, apply thermal paste and run the final test.
+- **PC building:** socket, RAM, case and power compatibility; fit the parts by hand, connect the cables and run a benchmark.
+- **Gaming setups:** design a desk that suits the customer's budget and taste.
+- **Progress:** 9 shop expansions, equipment, skills, staff, events and decoration.
 
-Oyundaki bütün marka ve oyun adları hayalîdir.
+All brands and game titles in the game are fictional.
 
 ---
 
-# Geliştiriciler için
+# For developers
 
-Unity **6000.7.1f1 LTS** (x64), URP, Input System, UI Toolkit. Ücretli eklenti kullanılmaz.
+Unity **6000.7.1f1 LTS** (x64), URP, Input System, UI Toolkit. No paid plugins. Code comments, editor menus and test output are in Turkish.
 
-## Kurulum ve çalıştırma
+## Setup
 
-1. Unity Hub'da oturum aç ve ücretsiz **Personal** lisansı etkinleştir.
-2. Hub > *Add project from disk* ile bu klasörü ekle ve **6000.7.1f1** ile aç.
-3. Veriler, prefablar, ikonlar ve beş sahne hazır gelir. Kod tablosunu değiştirirsen **Bytehane** menüsünden yeniden üretebilirsin.
-4. `Assets/Scenes/MainMenu/MainMenu.unity` sahnesini aç ve Play'e bas.
-5. Windows sürümü için **Bytehane > 3. Windows Build Al**. Çıktı: `Build/Bytehane/Bytehane.exe`.
+1. Sign in to Unity Hub and activate a free **Personal** license.
+2. In the Hub, choose *Add project from disk*, pick this folder and open it with **6000.7.1f1**.
+3. Data, prefabs, icons and all five scenes are included. If you change the catalog code, regenerate them from the **RigRepair** menu.
+4. Open `Assets/Scenes/MainMenu/MainMenu.unity` and press Play.
+5. For a Windows build, use **RigRepair > 3. Windows Build Al**. Output: `Build/RigRepair/RigRepair.exe`.
 
-## Kontroller
+## Controls
 
-| Tuş | İş |
+| Key | Action |
 |---|---|
-| WASD / ok tuşları | Yürüme |
-| Fare sol tuş | Seçme, etkileşim, parça sürükleme |
-| Fare sağ tuş | İş tezgâhında kamerayı çevirme |
-| Tekerlek | Yumuşak yakınlaşma ve uzaklaşma |
-| E | En yakın nesneyle etkileşim |
-| TAB / J | Yönetim / işler |
-| R / X | Döndür / kaldır (dekorasyon ve setup) |
-| ESC | Geri, duraklatma |
+| WASD / arrow keys | Walk |
+| Left mouse button | Select, interact, drag parts |
+| Right mouse button | Turn the camera at a workbench |
+| Mouse wheel | Smooth zoom |
+| E | Interact with the nearest object |
+| TAB / J | Management / jobs |
+| R / X | Rotate / remove (decoration and setups) |
+| ESC | Back, pause |
 
-## Klasörler
+## Folders
 
-- `Assets/Scripts`: oyun kodu, her sistem kendi klasöründe (Core, Store, Customers, Repairs, PCBuilding, SetupDesign, Progression, Employees, UI, Save ...)
-- `Assets/ScriptableObjects`: ürünler, PC parçaları, müşteriler, arızalar, genişletmeler, etkinlikler. Inspector'dan değiştirilebilir.
-- `Assets/Prefabs`, `Assets/Art`: modeller. Bir ürünün modelini değiştirmek için `prefab` alanına kendi prefabını koy.
-- `Assets/Editor`: içerik ve sahne üreticileri, build aracı. **Uyarı:** "İçeriği Üret" veri dosyalarını `Catalog.cs` tablosuna göre yeniden yazar (GameConfig korunur).
-- `Assets/Tests`: kural testleri (Window > General > Test Runner).
-- `Tools`: kapak, doku ve ses üreten Python betikleri.
+- `Assets/Scripts`: game code, one folder per system (Core, Store, Customers, Repairs, PCBuilding, SetupDesign, Progression, Employees, UI, Save ...)
+- `Assets/Resources/Lang`: translations. The Turkish text in the code is the key; `en.json` and `es.json` hold the translations.
+- `Assets/ScriptableObjects`: products, PC parts, customers, faults, expansions and events, editable in the Inspector.
+- `Assets/Prefabs`, `Assets/Art`: models. To replace a product's model, assign your own prefab to its `prefab` field.
+- `Assets/Editor`: content and scene generators, build tool. **Warning:** regenerating content rewrites the data files from `Catalog.cs` (GameConfig is kept).
+- `Assets/Tests`: rule tests (Window > General > Test Runner).
+- `Tools`: Python scripts that generate covers, textures and sounds.
 
-## Kayıtlar
+## Adding a language
 
-`%USERPROFILE%\AppData\LocalLow\Bytehane\Bytehane\saves`. Üç yuva vardır; her kaydın bir yedeği tutulur ve bozuk dosyada yedeğe dönülür.
+Add the language to `Codes` and `LangNames` in `Assets/Scripts/Core/Loc.cs`, copy `en.json` under the new code, translate the `v` values, add the printed words to `Tools/make_prints.py` and regenerate the content. Write `{0:|day|days}` where the wording depends on the number.
 
-Kayıtlar her bilgisayarda o Windows hesabının kendi klasöründe durur; internete veya oyun klasörüne yazılmaz. Klasör oyundan **Ayarlar > Kayıtlar > Klasörü aç** ile açılır.
+## Saves
 
-## Oyunu başka bilgisayara taşıma
+`%USERPROFILE%\AppData\LocalLow\farukksimsek\Rig & Repair\saves`. There are three slots; each save has a backup that is used if the file is damaged. Open the folder from the game with **Settings > Saves > Open folder**. Saves from the first version, released as "Bytehane", are copied over on first launch.
 
-`Build/Bytehane` klasörünün tamamını kopyala; yalnız `Bytehane.exe` yetmez. `..._ButDontShipItWithYourGame` klasörü gerekmez.
+## Copying the game to another computer
 
-Yazı tipi (Inter, SIL Open Font License) oyunun içine gömülüdür, bilgisayarda kurulu yazı tiplerine ihtiyaç duyulmaz. Metinlere yeni bir özel karakter eklersen **Bytehane > Yazı Tipini Göm** ile yeniden üret.
+Copy the whole `Build/RigRepair` folder; `RigRepair.exe` alone is not enough. The `..._DontShipItWithYourGame` folders are not needed.
 
-## Otomatik oyun testi
+The font (Inter, SIL Open Font License) is embedded in the game.
 
-Build alındıktan sonra aşağıdaki komut oyunu sanal fare ve klavyeyle baştan sona oynar. Sonuç ve ekran görüntüleri verilen klasöre yazılır, kendi kayıtlarına dokunmaz.
+## Automated play test
+
+After building, this command plays the game from start to finish with a virtual mouse and keyboard. Results and screenshots are written to the given folder, and your own saves are not touched.
 
 ```powershell
-.\Build\Bytehane\Bytehane.exe -bytehane-test .\TestSonucu -screen-width 1920 -screen-height 1080 -screen-fullscreen 0
+.\Build\RigRepair\RigRepair.exe -rigrepair-test .\TestSonucu -screen-width 1920 -screen-height 1080 -screen-fullscreen 0
 ```
 
-Tek bölüm için sonuna `-bytehane-part` ekle: `gez, satis, tamir1, tamir2, tamir3, topla, setup, dekor, personel, yazi, kayit` (virgülle birden fazla).
+Add `-rigrepair-part` to run some parts only: `gez, satis, tamir1, tamir2, tamir3, topla, setup, dekor, personel, yazi, kayit` (comma-separated), and `-rigrepair-lang en|tr|es` to choose the language.

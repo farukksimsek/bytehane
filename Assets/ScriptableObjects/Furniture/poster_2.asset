@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: poster_2
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: poster_2
   displayName: 'Poster: Oyun Gecesi'
   kind: 8
@@ -29,3 +29,7 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 5029570181273196233, guid: f2a64c1bd0857764386985700c38341e, type: 3}
   icon: {fileID: 2800000, guid: 659aea29daf243c4c80be9a400079064, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 2d68691fbd682954c81bd03646b7f0fa, type: 3}
+  - {fileID: 2800000, guid: 9546253a65aac614b9bc05bfb2428ed4, type: 3}

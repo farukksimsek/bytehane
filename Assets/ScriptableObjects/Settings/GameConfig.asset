@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6477b8f2669cae744bd0216ccf5b0923, type: 3}
   m_Name: GameConfig
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameConfig
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.GameConfig
   cameraPitch: 42
   cameraYaw: 32
   cameraFov: 26

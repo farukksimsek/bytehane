@@ -1,6 +1,6 @@
 using System;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Sistemlerin birbirini doğrudan tanımadan haberleştiği olaylar.</summary>
     public static class GameEvents

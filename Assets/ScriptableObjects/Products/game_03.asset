@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_03
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_03
   displayName: "Asfalt R\xFCzg\xE2r\u0131"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 1823845968550354914, guid: fbae17b11f9e913428addf3c1daad56a, type: 3}
   icon: {fileID: 2800000, guid: 492e9359d86a7c2419d6b1f32fec4431, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 7d8dcaec3216bfd4bacf20a766aa3037, type: 3}
+  - {fileID: 2800000, guid: 5386efb448e9c324cb8382457ec7c711, type: 3}
   genre: 3
   releaseDay: 0

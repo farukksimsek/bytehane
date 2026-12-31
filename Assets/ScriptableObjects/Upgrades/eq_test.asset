@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 03c0af4bce5d9294b86e0cc0752aae68, type: 3}
   m_Name: eq_test
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.EquipmentDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.EquipmentDef
   id: eq_test
   displayName: "Elektronik Test Cihaz\u0131"
   description: "Her par\xE7ay\u0131 \xF6l\xE7\xFCp ar\u0131zal\u0131 olan\u0131 kesin g\xF6sterir."

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
   m_Name: vip
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ExpansionDef
   id: vip
   displayName: "\xD6zel M\xFC\u015Fteri Odas\u0131"
   description: "\xD6zel m\xFC\u015Fterilerle rahat\xE7a g\xF6r\xFC\u015Febilece\u011Fin oda."

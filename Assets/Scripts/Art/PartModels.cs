@@ -1,7 +1,7 @@
 using UnityEngine;
-using static Bytehane.ModelUtil;
+using static RigRepair.ModelUtil;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// PC iç parçalarının modelleri. Birim: desimetre (1 = 10 cm). Parçalar -Z yönüne (açık kasa kapağına) bakar.

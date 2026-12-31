@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: dec_robot
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: dec_robot
   displayName: Mini Robot
   brand: Raf Dostu
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 3
   prefab: {fileID: 8853904037579076454, guid: 612c88d8f7a78e84d8b7a42980282243, type: 3}
   icon: {fileID: 2800000, guid: 9e08a7b333fb50e429b42f866b6fe43f, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

@@ -1,0 +1,1 @@
+{ "name": "RigRepair.Runtime", "rootNamespace": "RigRepair", "references": ["Unity.InputSystem"], "autoReferenced": true }

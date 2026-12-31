@@ -1,12 +1,14 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
-    [CreateAssetMenu(menuName = "Bytehane/Genişletme")]
+    [CreateAssetMenu(menuName = "RigRepair/Genişletme")]
     public class ExpansionDef : ScriptableObject
     {
         public string id;
         public string displayName;
+        public string Title => Loc.T(displayName);
+        public string Desc => Loc.T(description);
         [TextArea] public string description;
         public int order;
         public int price;

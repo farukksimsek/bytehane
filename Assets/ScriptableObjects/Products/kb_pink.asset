@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: kb_pink
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: kb_pink
   displayName: "T\u0131k\u0131r \u015Eeker"
   brand: "T\u0131k\u0131r"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 1
   prefab: {fileID: 2965423365596316421, guid: bfe9e032eb5e4064b9c1c5d424546f41, type: 3}
   icon: {fileID: 2800000, guid: d188fbe8e0fdc914c9fb5ec94ed451e6, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

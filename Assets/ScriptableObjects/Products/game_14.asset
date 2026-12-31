@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_14
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_14
   displayName: "Tatl\u0131 D\xFCkk\xE2n"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 2306390294897966905, guid: 2588d9d90564a624ab74c7e2cc98097f, type: 3}
   icon: {fileID: 2800000, guid: 9300c286f353d654c97af697fd9ed769, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 49494667d29cf0a4bb03e488637f6498, type: 3}
+  - {fileID: 2800000, guid: c26055806170e0c48b4cdcbbb4c8ba3c, type: 3}
   genre: 6
   releaseDay: 22

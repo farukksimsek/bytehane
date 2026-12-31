@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0fe663c3d77440e4c9830107acd5b7b5, type: 3}
   m_Name: yarisma
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameEventDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.GameEventDef
   id: yarisma
   displayName: "B\xF6lgenin En \u0130yi Ma\u011Fazas\u0131"
   description: "J\xFCri gizlice ma\u011Fazalar\u0131 geziyor. \u0130tibar\u0131n\u0131 ve m\xFC\u015Fterilerini mutlu tut."

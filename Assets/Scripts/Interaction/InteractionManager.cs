@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>En yakın / imleç altındaki etkileşimi seçer ve çalıştırır.</summary>
     public class InteractionManager : GameSystem

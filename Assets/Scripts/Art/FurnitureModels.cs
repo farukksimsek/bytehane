@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
-using static Bytehane.ModelUtil;
+using static RigRepair.ModelUtil;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Mağaza mobilyaları. Orijin tabanın ortası, ön yüz -Z, birim metre.</summary>
     public static class FurnitureModels
@@ -29,7 +29,7 @@ namespace Bytehane
         /// <summary>Bir gözün ürün sığdırma ölçüsü.</summary>
         public static Vector3 SlotBox(string id) => id switch
         {
-            "raf_oyun" => new(.3f, .36f, .3f), "vitrin" => new(.34f, .4f, .3f), "ada_raf" => new(.38f, .34f, .3f), "platform" => new(.85f, 1.2f, .85f), _ => new(.52f, .4f, .34f)
+            "raf_oyun" => new(.34f, .36f, .36f), "vitrin" => new(.36f, .4f, .32f), "ada_raf" => new(.42f, .34f, .34f), "platform" => new(.85f, 1.2f, .85f), _ => new(.56f, .4f, .38f)
         };
 
         public static ModelBuilder Build(string id, ArtLibrary art)

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: cool_rgb
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: cool_rgb
   displayName: Esinti Kule RGB
   brand: Esinti
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.5
   unlockLevel: 2
   supplierTier: 1
-  description: "155W'a kadar \xB7 154 mm"
+  description: 
   tone: 0
   rgb: 1
   mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 2142129064061929736, guid: cc58c61f964a901458387c923c5bd183, type: 3}
   icon: {fileID: 2800000, guid: 992884af98583e84a80589fcd738034f, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 0

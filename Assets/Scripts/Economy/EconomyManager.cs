@@ -1,6 +1,6 @@
 using System.Linq;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Para hareketleri, günlük giderler ve defter kaydı.</summary>
     public class EconomyManager : GameSystem
@@ -14,7 +14,7 @@ namespace Bytehane
 
         public bool Spend(int amount, LedgerType type, string what = null)
         {
-            if (amount > Game.State.money) { GameEvents.Notify($"Kasada yeterli para yok: {Fmt.Money(amount)} gerekiyor.", ToastKind.Bad); GameEvents.Play("hata"); return false; }
+            if (amount > Game.State.money) { GameEvents.Notify(Loc.F($"Kasada yeterli para yok: {Fmt.Money(amount)} gerekiyor."), ToastKind.Bad); GameEvents.Play("hata"); return false; }
             Charge(amount, type); return true;
         }
         void Charge(int amount, LedgerType type) { Game.State.money -= amount; Game.State.today.ledger[(int)type] += amount; GameEvents.RaiseMoney(); }
@@ -30,9 +30,9 @@ namespace Bytehane
 
         public static string LedgerName(LedgerType t) => t switch
         {
-            LedgerType.Sales => "Ürün satışları", LedgerType.Repair => "Teknik servis", LedgerType.Build => "PC toplama", LedgerType.Setup => "Setup tasarımı", LedgerType.Bulk => "Toplu siparişler", LedgerType.Reward => "Ödül ve destek",
-            LedgerType.Stock => "Ürün alımı", LedgerType.Parts => "İş için parça", LedgerType.Rent => "Kira", LedgerType.Power => "Elektrik", LedgerType.Salary => "Maaşlar", LedgerType.Equipment => "Ekipman", LedgerType.Expansion => "Genişletme",
-            LedgerType.Furniture => "Mobilya ve dekor", LedgerType.Marketing => "Pazarlama", _ => "İade ve diğer"
+            LedgerType.Sales => Loc.T("Ürün satışları"), LedgerType.Repair => Loc.T("Teknik servis"), LedgerType.Build => Loc.T("PC toplama"), LedgerType.Setup => Loc.T("Setup tasarımı"), LedgerType.Bulk => Loc.T("Toplu siparişler"), LedgerType.Reward => Loc.T("Ödül ve destek"),
+            LedgerType.Stock => Loc.T("Ürün alımı"), LedgerType.Parts => Loc.T("İş için parça"), LedgerType.Rent => Loc.T("Kira"), LedgerType.Power => Loc.T("Elektrik"), LedgerType.Salary => Loc.T("Maaşlar"), LedgerType.Equipment => Loc.T("Ekipman"), LedgerType.Expansion => Loc.T("Genişletme"),
+            LedgerType.Furniture => Loc.T("Mobilya ve dekor"), LedgerType.Marketing => Loc.T("Pazarlama"), _ => Loc.T("İade ve diğer")
         };
     }
 }

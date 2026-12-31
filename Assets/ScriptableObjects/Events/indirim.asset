@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0fe663c3d77440e4c9830107acd5b7b5, type: 3}
   m_Name: indirim
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameEventDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.GameEventDef
   id: indirim
   displayName: "B\xFCy\xFCk \u0130ndirim Haftas\u0131"
   description: "Herkes f\u0131rsat pe\u015Finde. Kampanya yapman\u0131n tam zaman\u0131."

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Servise gelen bilgisayarları üretir ve arızayı gerçek parça durumuna işler.</summary>
     public static class PcFactory

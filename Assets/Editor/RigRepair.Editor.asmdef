@@ -1,0 +1,1 @@
+{ "name": "RigRepair.Editor", "rootNamespace": "RigRepair.EditorTools", "references": ["RigRepair.Runtime", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

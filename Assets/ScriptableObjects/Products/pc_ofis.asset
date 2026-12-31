@@ -11,10 +11,10 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: pc_ofis
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: pc_ofis
-  displayName: Bytehane Ofis
-  brand: Bytehane
+  displayName: Rig Ofis
+  brand: Rig
   category: 10
   buyPrice: 12800
   marketPrice: 15849
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 7079710021190315918, guid: 9c690ef22991e9e46afc3b486d8d9f3f, type: 3}
   icon: {fileID: 2800000, guid: 8aecdf020b9582a4fb3ec4bf7146c9f8, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: case_kar
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: case_kar
   displayName: Kar Tanesi RGB
   brand: Fener
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.55
   unlockLevel: 4
   supplierTier: 2
-  description: "ATX'e kadar \xB7 GPU 350 mm \xB7 So\u011Futucu 172 mm"
+  description: 
   tone: 1
   rgb: 1
   mainColor: {r: 0.93333334, g: 0.9411765, b: 0.9529412, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 7701340173300761676, guid: 58ab60e46d17604449b07cb224fa4928, type: 3}
   icon: {fileID: 2800000, guid: ab5364caffb290e4296f2f26f9180bb7, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 1

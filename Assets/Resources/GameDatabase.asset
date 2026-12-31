@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 45f006ff01eb53244b64cd678fa24f46, type: 3}
   m_Name: GameDatabase
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameDatabase
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.GameDatabase
   config: {fileID: 11400000, guid: 13c08c5d6e1784b499f6b0443a439c8e, type: 2}
   art: {fileID: 11400000, guid: 170b99b19d13ba74e892c8f6eb536609, type: 2}
   audio: {fileID: 11400000, guid: 8626e078040dbeb438f38a2ba9085ebe, type: 2}

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: gpu_r_70
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: gpu_r_70
   displayName: Radiant R70
   brand: Radiant
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 3179306766487017216, guid: 631fd0c5a2167f6418a1a95eb4db2588, type: 3}
   icon: {fileID: 2800000, guid: 36a1236ae4c41aa48bbbcaf7da7c4271, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 86

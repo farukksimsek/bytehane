@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: koltuk
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: koltuk
   displayName: "Bekleme Koltu\u011Fu"
   kind: 6
@@ -29,3 +29,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 1926087285154305871, guid: 3597c31574ba083489a699a2651ba5dc, type: 3}
   icon: {fileID: 2800000, guid: 81cc59b24cef63247b4201d60ecb3a34, type: 3}
+  icons: []

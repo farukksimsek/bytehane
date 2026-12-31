@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// Atölye, PC toplama ve setup sahnelerinin kökü. Sahne mağazanın üzerine eklenir;

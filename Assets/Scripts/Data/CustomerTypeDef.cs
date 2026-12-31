@@ -1,15 +1,16 @@
 using System;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     [Serializable] public class CategoryWeight { public Category category; public float weight = 1; }
 
-    [CreateAssetMenu(menuName = "Bytehane/Müşteri Tipi")]
+    [CreateAssetMenu(menuName = "RigRepair/Müşteri Tipi")]
     public class CustomerTypeDef : ScriptableObject
     {
         public string id;
         public string displayName;
+        public string Title => Loc.T(displayName);
         public int minBudget, maxBudget;
         [Tooltip("1 = normal. Yüksekse fiyata daha duyarlı.")] public float priceSensitivity = 1;
         [Tooltip("Kaliteye verdiği önem 0-1")] public float qualityFocus = 0.4f;

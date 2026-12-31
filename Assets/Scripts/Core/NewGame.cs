@@ -1,11 +1,11 @@
 using System.Linq;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Yeni oyunun başlangıç mağazası ve stoku.</summary>
     public static class NewGame
     {
-        public static GameState Create(GameDatabase db, string name = "Bytehane")
+        public static GameState Create(GameDatabase db, string name = "Rig & Repair")
         {
             var s = new GameState { money = db.config.startMoney, shopName = name }; s.today.day = 1; s.today.reputationStart = s.reputation; s.expansions.Add(db.expansions.OrderBy(e => e.order).First().id);
             void F(string def, int x, int z, int rot) { var d = db.Furniture(def); var p = new PlacedFurniture { uid = s.NewId(), def = def, x = x, z = z, rot = rot }; for (int i = 0; i < d.slots; i++) p.slots.Add(new ShelfSlot()); s.furniture.Add(p); }

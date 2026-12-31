@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: code_03
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: code_03
   displayName: 'Dijital Kod: Saha 27'
   brand: ByteStore
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 1901026917858051284, guid: 7d60a79ab6d9e124a80b9b740282694d, type: 3}
   icon: {fileID: 2800000, guid: 8a7ea9c874f58ac498f480d6a552d794, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 93f39a401f7586e498cad50eb4a56746, type: 3}
+  - {fileID: 2800000, guid: 22114f53ce54e7b4486b5813a9c25a25, type: 3}
   genre: 4
   releaseDay: 0

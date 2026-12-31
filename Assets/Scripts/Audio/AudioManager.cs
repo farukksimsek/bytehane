@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Efekt havuzu, müzik ve ortam sesi. Sesler AudioLibrary'den kimliğiyle çalınır.</summary>
     public class AudioManager : GameSystem

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Verilen bütçe ve amaç için uyumlu en iyi sistemi arar. Sipariş hedefleri buradan türediği için her sipariş yapılabilir.</summary>
     public static class BuildAdvisor

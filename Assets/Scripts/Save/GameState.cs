@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Bytehane
+namespace RigRepair
 {
     public enum LedgerType
     {
@@ -67,6 +67,8 @@ namespace Bytehane
         // Setup
         public SetupBrief brief; public List<SetupItemState> items = new(); public float cableTidy;
 
+        public string Title => JobText.Title(this);
+        public string Request => JobText.Request(this);
         public int Total => (fee + partsCharge) * Math.Max(1, quantity);
         /// <summary>JsonUtility boş nesneyi null yerine varsayılan kurduğundan dolu olup olmadığına bakılır.</summary>
         public bool HasPc => pc != null && pc.slots != null && pc.slots.Count > 0;
@@ -78,7 +80,7 @@ namespace Bytehane
     {
         public const int CurrentVersion = 1;
         public int version = CurrentVersion;
-        public string shopName = "Bytehane";
+        public string shopName = "Rig & Repair";
         public int day = 1; public float minute = 8.5f * 60; public bool open, closedToday;
         public int openHour = 9, closeHour = 19;
         public int money; public int shopLevel = 1, playerLevel = 1, skillPoints;

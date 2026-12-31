@@ -7,14 +7,14 @@ using UnityEngine;
 using UnityEngine.TextCore.LowLevel;
 using UnityEngine.TextCore.Text;
 
-namespace Bytehane.EditorTools
+namespace RigRepair.EditorTools
 {
     /// <summary>Oyunun yazı tipini harfleri hazır çizilmiş olarak projeye gömer; oyuncunun bilgisayarındaki yazı tiplerine ihtiyaç kalmaz.</summary>
     public static class FontBuilder
     {
         const string Source = "Assets/Art/UI/Fonts/Inter-SemiBold.ttf", Target = "Assets/Resources/" + Ui.FontResource + ".asset";
 
-        [MenuItem("Bytehane/Yazı Tipini Göm")]
+        [MenuItem("RigRepair/Yazı Tipini Göm")]
         public static void Build()
         {
             AssetDatabase.Refresh(); var ttf = AssetDatabase.LoadAssetAtPath<Font>(Source); if (!ttf) throw new System.Exception("Yazı tipi bulunamadı: " + Source);
@@ -23,13 +23,13 @@ namespace Bytehane.EditorTools
             // Build sırasında hazır harfler silinmesin. Ayar, harflerden önce yazılır; sonradan yazmak tabloyu boşaltıyor.
             var so = new SerializedObject(fa); var clear = so.FindProperty("m_ClearDynamicDataOnBuild"); if (clear != null) clear.boolValue = false; so.ApplyModifiedPropertiesWithoutUndo();
             fa.TryAddCharacters(Characters(), out string missing); string need = new((missing ?? "").Where(c => c != 'ŉ').ToArray()); if (need != "") throw new System.Exception("Oyunda kullanılan ama yazı tipinde olmayan karakterler: " + need);
-            Debug.Log($"[Bytehane] Çizilen harf: {fa.characterTable.Count}");
+            Debug.Log($"[RigRepair] Çizilen harf: {fa.characterTable.Count}");
             // Durağan kip: harfler dosyada kalır. Oyuncunun yazabileceği başka harfler için aynı yazı tipinin devingen bir eşi yedekte durur.
             fa.atlasPopulationMode = AtlasPopulationMode.Static;
             var extra = FontAsset.CreateFontAsset(ttf, 64, 7, GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic, true); extra.name = "Yedek"; extra.atlasTextures[0].name = "Yedek Atlas"; extra.material.name = "Yedek Malzeme"; AssetDatabase.AddObjectToAsset(extra, fa); AssetDatabase.AddObjectToAsset(extra.atlasTextures[0], fa); AssetDatabase.AddObjectToAsset(extra.material, fa); fa.fallbackFontAssetTable = new List<FontAsset> { extra };
             foreach (var t in fa.atlasTextures) { if (!AssetDatabase.Contains(t)) AssetDatabase.AddObjectToAsset(t, fa); EditorUtility.SetDirty(t); } EditorUtility.SetDirty(fa); AssetDatabase.SaveAssets(); AssetDatabase.ImportAsset(Target, ImportAssetOptions.ForceUpdate); fa = AssetDatabase.LoadAssetAtPath<FontAsset>(Target);
             if (fa.characterTable.Count < 300) throw new System.Exception($"Yazı tipi boş kaydedildi: {fa.characterTable.Count} karakter");
-            Debug.Log($"[Bytehane] Yazı tipi gömüldü: {fa.characterTable.Count} karakter, {fa.atlasTextures.Length} atlas, silme ayarı {(clear == null ? "yok" : "kapalı")}.");
+            Debug.Log($"[RigRepair] Yazı tipi gömüldü: {fa.characterTable.Count} karakter, {fa.atlasTextures.Length} atlas, silme ayarı {(clear == null ? "yok" : "kapalı")}.");
         }
 
         /// <summary>Latin harfleri, Türkçe harfler ve kodda geçen bütün özel işaretler.</summary>

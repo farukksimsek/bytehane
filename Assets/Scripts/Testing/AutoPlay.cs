@@ -10,11 +10,11 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 using MouseButton = UnityEngine.InputSystem.LowLevel.MouseButton;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// Oyunu sanal fare ve klavyeyle baştan sona oynayan duman testi. Yalnızca
-    /// "Bytehane.exe -bytehane-test KLASÖR [-bytehane-part gez,satis,tamir1,tamir2,topla,setup,kayit]" ile çalışır; kayıtları ve ekran görüntülerini o klasöre yazar, oyuncunun kayıtlarına dokunmaz.
+    /// "RigRepair.exe -rigrepair-test KLASÖR [-rigrepair-part gez,satis,tamir1,tamir2,topla,setup,kayit]" ile çalışır; kayıtları ve ekran görüntülerini o klasöre yazar, oyuncunun kayıtlarına dokunmaz.
     /// </summary>
     public class AutoPlay : MonoBehaviour
     {
@@ -23,8 +23,8 @@ namespace Bytehane
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
         static void Boot()
         {
-            var a = Environment.GetCommandLineArgs(); int i = Array.IndexOf(a, "-bytehane-test"); if (i < 0 || i + 1 >= a.Length) return;
-            var g = new GameObject("OtomatikOyun"); DontDestroyOnLoad(g); var p = g.AddComponent<AutoPlay>(); p.dir = a[i + 1]; int k = Array.IndexOf(a, "-bytehane-part"); if (k > 0 && k + 1 < a.Length) p.only = a[k + 1]; Directory.CreateDirectory(p.dir); SaveManager.Folder = Path.Combine(p.dir, "saves"); Application.runInBackground = true;
+            var a = Environment.GetCommandLineArgs(); int i = Array.IndexOf(a, "-rigrepair-test"); if (i < 0 || i + 1 >= a.Length) return;
+            var g = new GameObject("OtomatikOyun"); DontDestroyOnLoad(g); var p = g.AddComponent<AutoPlay>(); p.dir = a[i + 1]; int k = Array.IndexOf(a, "-rigrepair-part"); if (k > 0 && k + 1 < a.Length) p.only = a[k + 1]; int l = Array.IndexOf(a, "-rigrepair-lang"); if (l > 0 && l + 1 < a.Length) Loc.Set(Array.IndexOf(Loc.Codes, a[l + 1]), false); Loc.Mark = a.Contains("-rigrepair-mark"); Directory.CreateDirectory(p.dir); SaveManager.Folder = Path.Combine(p.dir, "saves"); Application.runInBackground = true;
         }
 
         // ---------------- Araçlar ----------------
@@ -41,7 +41,7 @@ namespace Bytehane
             foreach (var e in scope.Query<TextElement>().ToList())
             {
                 string s = e.text; if (string.IsNullOrWhiteSpace(s) || !Vis(e)) continue; texts++; var r = e.worldBound; if (r.width < 3 || r.height < 6 || !Ui.Measures(e)) { Bad("boyutsuz", s); continue; }
-                foreach (char c in s) if (c > ' ' && !Ui.Font.HasCharacter(c, true, true)) { Bad("harf yok " + c, s); break; }
+                if (Loc.Mark && !s.Contains(Loc.Marker) && s.Count(char.IsLetter) > 2) Bad("çevrilmemiş", s); foreach (char c in s) if (c > ' ' && c != Loc.Marker && !Ui.Font.HasCharacter(c, true, true)) { Bad("harf yok " + c, s); break; }
                 for (var p = e.parent; p != null; p = p.parent) if (p.ClassListContains("pcard") || p.ClassListContains("fcard")) { var q = p.worldBound; if (r.xMax > q.xMax - 4 || r.yMax > q.yMax) Bad("karttan taşıyor", s); break; }
                 if (e.parent.ClassListContains("row")) foreach (var o in e.parent.Children()) if (o != e && o is TextElement ot && !string.IsNullOrEmpty(ot.text) && Vis(o) && o.worldBound.Overlaps(new Rect(r.x + 1, r.y + 1, r.width - 2, r.height - 2))) Bad("yan yazıyla çakışıyor", s);
                 var cr = e.contentRect; bool nowrap = e.resolvedStyle.whiteSpace is WhiteSpace.NoWrap or WhiteSpace.Pre; var m = nowrap ? e.MeasureTextSize(s, 0, VisualElement.MeasureMode.Undefined, 0, VisualElement.MeasureMode.Undefined) : e.MeasureTextSize(s, cr.width + .6f, VisualElement.MeasureMode.AtMost, 0, VisualElement.MeasureMode.Undefined); if (m.x > cr.width + 3 || m.y > cr.height + 6) Bad($"sığmıyor {m.x:0}x{m.y:0} > {cr.width:0}x{cr.height:0}", s);
@@ -92,7 +92,7 @@ namespace Bytehane
         static VisualElement Root => FindAnyObjectByType<UIDocument>().rootVisualElement;
         static Vector2 ScreenOf(VisualElement e) { var c = e.worldBound.center; var pr = e.panel.visualTree.worldBound; return new Vector2(c.x / pr.width * Screen.width, Screen.height - c.y / pr.height * Screen.height); }
         static bool Shown(VisualElement e) { if (e.panel == null || !e.enabledInHierarchy || e.worldBound.width < 2) return false; for (var v = e; v != null; v = v.parent) if (v.resolvedStyle.display == DisplayStyle.None) return false; return true; }
-        static Button FindButton(string text, bool exact = false) { var l = Root.Query<Button>().ToList(); l.Reverse(); bool M(string s) => exact ? s == text : s.Contains(text); return l.FirstOrDefault(b => Shown(b) && (M(b.text ?? "") || b.Query<Label>().ToList().Any(x => M(x.text ?? "")))); }
+        static Button FindButton(string text, bool exact = false) { text = Loc.T(text); var l = Root.Query<Button>().ToList(); l.Reverse(); bool M(string s) => exact ? s == text : s.Contains(text); return l.FirstOrDefault(b => Shown(b) && (M(b.text ?? "") || b.Query<Label>().ToList().Any(x => M(x.text ?? "")))); }
         /// <summary>Pencere odaktayken gerçek fare girdisi; değilse (UI Toolkit odaksız pencerede girdiyi yok sayar) aynı noktaya panel olayı. İkisi de üstünü örten bir öğe varsa ıskalar.</summary>
         IEnumerator UiClick(VisualElement e)
         {
@@ -111,13 +111,14 @@ namespace Bytehane
         // ---------------- Senaryo ----------------
         IEnumerator Start()
         {
-            Application.logMessageReceived += (m, st, t) => { if (t is LogType.Exception or LogType.Error or LogType.Assert) { fails++; Note("HATA  " + m + " | " + (st ?? "").Split('\n').FirstOrDefault(x => x.Contains("Bytehane"))); } };
+            Application.logMessageReceived += (m, st, t) => { if (t is LogType.Exception or LogType.Error or LogType.Assert) { fails++; Note("HATA  " + m + " | " + (st ?? "").Split('\n').FirstOrDefault(x => x.Contains("RigRepair"))); } };
             InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus; foreach (var d in InputSystem.devices.ToArray()) if (d is Pointer or Keyboard) InputSystem.DisableDevice(d); mouse = InputSystem.AddDevice<Mouse>("TestFare"); keys = InputSystem.AddDevice<Keyboard>("TestKlavye"); mouse.MakeCurrent(); keys.MakeCurrent(); pos = new Vector2(Screen.width / 2f, 40); Send(); AudioListener.volume = 0;
             yield return W(1.5f); Note($"Ekran {Screen.width}x{Screen.height}, {SystemInfo.graphicsDeviceName}, kalite {QualitySettings.names[QualitySettings.GetQualityLevel()]}"); yield return Shot("ana_menu");
             yield return Btn("Ayarlar"); yield return Shot("ayarlar"); yield return Press(Key.Escape); yield return Btn("Yeni Oyun"); yield return Shot("kayit_yuvasi"); yield return Btn("Yeni oyun"); yield return Until(() => Game.Manager && Game.Manager.Ready, 20); Check("Yeni oyun mağazayı açtı", Game.Manager && Game.Manager.Ready); if (!Game.Manager) { Finish(); yield break; } yield return W(1.2f); yield return Shot("magaza");
 
             var want = only.Split(','); bool On(string p) => only == "" || want.Contains(p);
             if (On("gez")) { yield return Part("Yürüyüş ve kamera", WalkTest()); yield return Part("Raf ve stok", ShelfTest()); yield return Part("Tedarik ve yönetim", ManageTest()); }
+            if (On("raflar")) yield return Part("Raf sergisi", DisplayTest());
             if (On("satis")) { if (only != "") foreach (var f in Game.Store.Shelves.ToList()) Game.Inventory.AutoFill(f); yield return Part("Müşteri ve satış", CustomerTest()); }
             if (On("tamir1")) yield return Part("Tamir 1", RepairTest("badram", "badgpu", "dust")); if (On("tamir2")) yield return Part("Tamir 2", RepairTest("drypaste", "badssd", "deadpsu", "badfan")); if (On("tamir3")) yield return Part("Tamir 3", RepairTest2("malware", "loosegpu", "singleram", "slowdisk", "weakpsu"));
             if (On("topla")) yield return Part("PC toplama", BuildTest()); if (On("setup")) yield return Part("Setup", SetupTest()); if (On("yazi")) yield return Part("Yazılar", TextTest()); if (On("dekor")) yield return Part("Fareyle dekorasyon", DecorTest()); if (On("personel")) { yield return Part("Personel", StaffTest()); yield return Part("Ardışık günler", DaysTest()); } if (On("kayit")) { yield return Part("Genişletme ve dekor", GrowthTest()); yield return Part("Gün sonu ve kayıt", SaveTest()); } Finish();
@@ -128,7 +129,7 @@ namespace Bytehane
             while (st.Count > 0) { object cur = null; bool more; try { more = st.Peek().MoveNext(); if (more) cur = st.Peek().Current; } catch (Exception ex) { Check(n + " bölümü tamamlandı", false, ex.GetType().Name + ": " + ex.Message + " " + ex.StackTrace?.Split('\n').FirstOrDefault()); break; } if (!more) { st.Pop(); continue; } if (cur is IEnumerator inner and not CustomYieldInstruction) { st.Push(inner); continue; } yield return cur; }
             Send(); Time.timeScale = 1; if (Game.UI) { CloseWindows(); } if (Game.Manager && Game.Manager.InStation) { Game.Manager.ExitStation(); yield return Until(() => !Game.Manager.InStation, 6); } yield return W(.3f);
         }
-        void Finish() { Note($"Denetlenen yazı: {texts}"); Note(fails == 0 ? "SONUÇ: HEPSİ GEÇTİ" : $"SONUÇ: {fails} SORUN"); Application.Quit(fails == 0 ? 0 : 1); }
+        void Finish() { Check("Bütün metinlerin çevirisi var (" + Loc.Code + ")", Loc.Missing.Count == 0, string.Join(" | ", Loc.Missing)); Note($"Denetlenen yazı: {texts}"); Note(fails == 0 ? "SONUÇ: HEPSİ GEÇTİ" : $"SONUÇ: {fails} SORUN"); Application.Quit(fails == 0 ? 0 : 1); }
 
         IEnumerator WalkTest()
         {
@@ -140,6 +141,27 @@ namespace Bytehane
         IEnumerator ShelfTest()
         {
             var shelf = Game.Store.Items.First(i => i.Def.id == "raf_oyun"); yield return WalkClick(shelf); Check("Rafa tıklayınca raf ekranı açıldı", Game.UI.Top is ShelfWindow, Game.UI.Top?.GetType().Name); int before = Game.Inventory.OnShelves("game_01"); yield return Btn("Otomatik doldur"); yield return Shot("raf"); Check("Depodan rafa ürün geçti", Game.Inventory.OnShelves("game_01") > before, Game.Inventory.OnShelves("game_01") + " adet"); yield return Press(Key.Escape); foreach (var f in Game.Store.Items.Where(i => i.Def.kind == FurnitureKind.Shelf)) Game.Inventory.AutoFill(f); yield return W(.3f); Check("Raf doluyken ürünler görünüyor", shelf.HasStock);
+        }
+        /// <summary>Her rafı kabul ettiği bütün ürünlerle doldurur; ürünler gözünün dışına, rafın tahtasına ya da birbirine girmemeli. Yakından görüntü alır.</summary>
+        IEnumerator DisplayTest()
+        {
+            var cc = Game.Camera; var cam = cc.Cam; int n = 0, bad = 0; foreach (var id in new[] { "ada_raf", "vitrin", "platform" }) { var d = Game.Db.Furniture(id); if (Spot(d, true, out int sx, out int sz)) Game.Placement.Place(d, sx, sz, 0); else Note("  yer yok: " + id); } cc.enabled = false; yield return null;
+            foreach (var f in Game.Store.Shelves.ToList())
+            {
+                var all = Game.Db.products.Where(p => f.Def.Accepts(p.category) && (f.Def.id == "platform" || f.Def.id == "vitrin" || p.category != Category.Prebuilt)).OrderBy(p => p.category).ToList(); int per = f.Data.slots.Count; cam.transform.position = f.transform.TransformPoint(new Vector3(-.5f, 2.3f, -3f)); cam.transform.LookAt(f.transform.position + Vector3.up * .95f);
+                for (int page = 0; page * per < all.Count; page++)
+                {
+                    for (int i = 0; i < per; i++) { var sl = f.Data.slots[i]; int k = page * per + i; sl.id = k < all.Count ? all[k].id : ""; sl.count = k < all.Count ? (i % 3 == 2 ? 2 : 3) : 0; } f.RefreshShelf(); yield return null; yield return null; var fit = FurnitureModels.SlotBox(f.Def.id);
+                    for (int i = 0; i < per; i++)
+                    {
+                        if (f.Data.slots[i].count == 0) continue; n++; var root = f.transform.Find(f.Data.slots[i].id); if (!root) { Check("Ürün rafta görünüyor", false, f.Data.slots[i].id); continue; } var b = ModelUtil.LocalBounds(root.gameObject); string why = b.size.x > fit.x + .02f ? $"en {b.size.x:0.00}" : b.max.y > fit.y + .02f || b.min.y < -.01f ? $"boy {b.min.y:0.00}..{b.max.y:0.00}" : b.extents.z + Mathf.Abs(b.center.z) > fit.z / 2 + .015f ? $"derinlik {b.min.z:0.00}..{b.max.z:0.00}" : null;
+                        var cs = root.Cast<Transform>().ToList(); Bounds In(Transform t) { var q = ModelUtil.LocalBounds(t.gameObject); return new Bounds(t.localPosition + q.center * t.localScale.x, q.size * t.localScale.x); } for (int a = 1; a < cs.Count; a++) for (int c = 0; c < a && why == null; c++) { var p = In(cs[c]); var q = In(cs[a]); float deep = Mathf.Min(p.max.x - q.min.x, q.max.x - p.min.x, Mathf.Min(p.max.z - q.min.z, q.max.z - p.min.z)); if (deep > .002f) why = $"iç içe {deep:0.000}"; }
+                        if (why != null) { bad++; Note($"  {f.Def.id}: {f.Data.slots[i].id} {why}"); }
+                    }
+                    yield return Shot($"{f.Def.id}_{page}");
+                }
+            }
+            Check("Raftaki ürünler gözüne sığıyor, birbirine girmiyor", bad == 0, $"{bad}/{n}"); cc.enabled = true;
         }
         IEnumerator WalkClick(FurnitureInstance f)
         {
@@ -196,7 +218,7 @@ namespace Bytehane
             int i = B.State.tray.FindIndex(t => t.part == part && !t.faulty); if (i < 0) { Check("Tepside " + part, false); yield break; } B.SetTool(Tool.Hand); var g = B.View.TrayObject(i); if (!Free(g.GetComponent<RigTarget>(), out var p)) { Check($"Tezgâhtaki {part} tutulabiliyor", false); yield return Shot("tepsi_" + part); } yield return Drag(p, At(B.View.SlotWorld(s, Game.Db.Part(part)))); yield return Idle(); yield return W(.35f);
             if (!B.State.Has(s)) { yield return Shot("takilamadi_" + s); Check($"{part} → {s} yuvasına takıldı", false); yield break; } yield return Screws(s, true); yield return Cable(s, true);
         }
-        JobData NewJob(JobType t, string fault = null) { var c = Game.Db.customers[0]; var j = t == JobType.Repair ? Game.Jobs.CreateRepair(c, "Test Müşteri", 1) : t == JobType.Build ? Game.Jobs.CreateBuild(c, "Test Müşteri", 1) : Game.Jobs.CreateSetup(c, "Test Müşteri", 1); if (fault != null) { var f = Game.Db.Fault(fault); j.faultId = f.id; j.title = f.complaintTitle; j.request = f.complaints[0]; j.pc = PcFactory.Random(Game.Db, 1); PcFactory.Apply(j.pc, f.kind, Game.Db); j.secondFaultId = ""; } Game.Jobs.Accept(j); return j; }
+        JobData NewJob(JobType t, string fault = null) { var c = Game.Db.customers[0]; var j = t == JobType.Repair ? Game.Jobs.CreateRepair(c, "Emma Carter", 1) : t == JobType.Build ? Game.Jobs.CreateBuild(c, "Emma Carter", 1) : Game.Jobs.CreateSetup(c, "Emma Carter", 1); if (fault != null) { var f = Game.Db.Fault(fault); j.faultId = f.id; j.title = f.complaintTitle; j.request = f.complaints[0]; j.pc = PcFactory.Random(Game.Db, 1); PcFactory.Apply(j.pc, f.kind, Game.Db); j.secondFaultId = ""; } Game.Jobs.Accept(j); return j; }
 
         IEnumerator RepairTest(params string[] ids)
         {
@@ -258,7 +280,7 @@ namespace Bytehane
                 if (id == "malware")
                 {
                     yield return Btn("Çalıştır ve test et"); yield return W(4.5f); if (Game.UI.Modal) CloseWindows(); yield return Btn("Test", true); yield return Btn("Yazılım servisi"); yield return W(.3f); Check("Yazılım servisi açıldı", Game.UI.Top is SoftwareWindow); yield return Shot("yazilim");
-                    foreach (var app in j.pc.malware.ToList()) { var card = Root.Query(className: "app").ToList().FirstOrDefault(c => Shown(c) && c.Query<Label>().ToList().Any(l => l.text == app)); if (card == null) { Check(app + " listede", false); continue; } var sv = card.GetFirstAncestorOfType<ScrollView>(); sv?.ScrollTo(card); yield return null; yield return null; yield return UiClick(card.Q<Button>()); yield return W(.2f); }
+                    foreach (var app in j.pc.malware.ToList()) { var card = Root.Query(className: "app").ToList().FirstOrDefault(c => Shown(c) && c.Query<Label>().ToList().Any(l => l.text == Loc.T(app))); if (card == null) { Check(app + " listede", false); continue; } var sv = card.GetFirstAncestorOfType<ScrollView>(); sv?.ScrollTo(card); yield return null; yield return null; yield return UiClick(card.Q<Button>()); yield return W(.2f); }
                     Check("Zararlı uygulamalar kaldırıldı", j.pc.malware.Count == 0, j.pc.malware.Count + " kaldı"); yield return Btn("Sürücüleri güncelle"); yield return Until(() => !j.pc.driversOld, 5); Check("Sürücüler güncellendi", !j.pc.driversOld); yield return Btn("Bitti", true); yield return W(.4f); if (Game.UI.Modal) CloseWindows();
                 }
                 else
@@ -283,7 +305,7 @@ namespace Bytehane
         IEnumerator DecorTest()
         {
             var d = Game.Db.Furniture("bitki_buyuk"); Game.State.money += 20000; int count = Game.State.furniture.Count, money = Game.State.money, prestige = Game.Store.Prestige; yield return Btn("Dekorasyon"); yield return W(.6f); Check("Dekorasyon düğmesi modu açtı", Game.Placement.Active); yield return Btn("Dekor", true);
-            VisualElement card = null; yield return Until(() => (card = Root.Query(className: "fcard").ToList().FirstOrDefault(c => Shown(c) && c.Query<Label>().ToList().Any(l => l.text == d.displayName))) != null, 3); if (card == null) { Check("Bitki kartı bulundu", false); yield break; } yield return UiClick(card); yield return W(.2f); Check("Karttan eşya ele alındı", Game.Placement.Held == d); if (!Game.Placement.Held) yield break;
+            VisualElement card = null; yield return Until(() => (card = Root.Query(className: "fcard").ToList().FirstOrDefault(c => Shown(c) && c.Query<Label>().ToList().Any(l => l.text == d.Title))) != null, 3); if (card == null) { Check("Bitki kartı bulundu", false); yield break; } yield return UiClick(card); yield return W(.2f); Check("Karttan eşya ele alındı", Game.Placement.Held == d); if (!Game.Placement.Held) yield break;
             if (Spot(d, false, out int bx, out int bz)) { yield return Move(Floor(d, bx, bz, 0)); yield return W(.2f); Check("Dolu yerde uyarı var", Game.Placement.Problem != null, Game.Placement.Problem ?? ""); yield return Shot("yer_dolu"); yield return Click(pos); Check("Dolu yere yerleşmedi", Game.State.furniture.Count == count); } else Check("Dolu hücre bulundu", false);
             if (!Spot(d, true, out int x, out int z)) { Check("Boş hücre bulundu", false); yield break; } yield return Move(Floor(d, x, z, 0)); yield return W(.3f); Check("Boş yerde uyarı yok", Game.Placement.Problem == null, Game.Placement.Problem ?? ""); yield return Shot("yer_bos"); yield return Click(pos); Check("Eşya satın alınıp yerleşti", Game.State.furniture.Count == count + 1 && Game.State.money == money - d.price && Game.Store.Prestige > prestige, $"{money} → {Game.State.money}, prestij {prestige} → {Game.Store.Prestige}"); Game.Placement.Drop(); yield return null;
             var put = Game.State.furniture.Last(); var from = pos; if (!Spot(d, true, out int x2, out int z2, from)) { Check("Taşıma için boş hücre", false); yield break; } var inst = Game.Store.Items.First(i => i.Data == put); var grab = (Vector2)Game.Camera.Cam.WorldToScreenPoint(inst.GetComponentInChildren<Renderer>().bounds.center); yield return Move(grab); Send(true); yield return null; yield return null; yield return W(.35f); yield return Move2(Floor(d, x2, z2, 0)); Send(); yield return null; yield return null; yield return W(.2f); Check("Eşya sürüklenerek taşındı", put.x != x || put.z != z, $"{x},{z} → {put.x},{put.z}"); Check("Taşırken para gitmedi", Game.State.money == money - d.price);

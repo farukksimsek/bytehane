@@ -1,0 +1,5400 @@
+{
+ "items": [
+  {
+   "k": "Mağaza açıldı. İyi satışlar!",
+   "v": "The shop is open. Happy selling!"
+  },
+  {
+   "k": "Mağaza kapandı. Hazır olunca günü bitirebilirsin.",
+   "v": "The shop is closed. End the day whenever you're ready."
+  },
+  {
+   "k": "Yeni çıktı: {0}! İlk hafta talep yüksek.",
+   "v": "Just released: {0}! Demand is high in the first week."
+  },
+  {
+   "k": "Kayıt yazılamadı! Diskte boş yer olduğunu denetle.",
+   "v": "Couldn't save the game! Check that you have free disk space."
+  },
+  {
+   "k": "Düşük",
+   "v": "Low"
+  },
+  {
+   "k": "Orta",
+   "v": "Medium"
+  },
+  {
+   "k": "Yüksek",
+   "v": "High"
+  },
+  {
+   "k": "Pencere",
+   "v": "Windowed"
+  },
+  {
+   "k": "Kenarlıksız tam ekran",
+   "v": "Borderless fullscreen"
+  },
+  {
+   "k": "Tam ekran",
+   "v": "Fullscreen"
+  },
+  {
+   "k": "Minimalist",
+   "v": "Minimalist"
+  },
+  {
+   "k": "Sade, ahşap ağırlıklı, göz yormayan bir masa istiyorum.",
+   "v": "I want a simple desk with lots of wood that's easy on the eyes."
+  },
+  {
+   "k": "Bembeyaz",
+   "v": "All-white"
+  },
+  {
+   "k": "Her şey beyaz olsun; masa da, klavye de, koltuk da.",
+   "v": "I want everything white: the desk, the keyboard and the chair too."
+  },
+  {
+   "k": "RGB tutkunu",
+   "v": "RGB lover"
+  },
+  {
+   "k": "Siyah zemin, bol RGB! Odaya girince ışıldasın.",
+   "v": "Black base, tons of RGB! It should glow when I walk in."
+  },
+  {
+   "k": "Yayıncı",
+   "v": "Streamer"
+  },
+  {
+   "k": "Yayın açacağım: çift monitör, mikrofon ve kamera şart.",
+   "v": "I'm going to stream: two monitors, a mic and a camera are a must."
+  },
+  {
+   "k": "Çift monitör",
+   "v": "Dual monitor"
+  },
+  {
+   "k": "Yan yana iki monitörlü, düzenli bir masa arıyorum.",
+   "v": "I'm after a tidy desk with two monitors side by side."
+  },
+  {
+   "k": "Profesyonel",
+   "v": "Professional"
+  },
+  {
+   "k": "Evden çalışıyorum. Profesyonel ve derli toplu olsun.",
+   "v": "I work from home. Keep it professional and tidy."
+  },
+  {
+   "k": "Yeni iş: {0} ({1})",
+   "v": "New job: {0} ({1})"
+  },
+  {
+   "k": "Siparişimi iptal ettiler, hiç memnun kalmadım.",
+   "v": "They cancelled my order. Not happy at all."
+  },
+  {
+   "k": "{0} hazır. {1} teslim almaya gelecek.",
+   "v": "{0} is ready. {1} will come to pick it up."
+  },
+  {
+   "k": "{0} {1} ödedi. {2}",
+   "v": "{0} paid {1}. {2}"
+  },
+  {
+   "k": "Bilgisayarım ilk günkü gibi, ellerinize sağlık!",
+   "v": "My computer is like new again, great work!"
+  },
+  {
+   "k": "Sorunu hemen buldular, tertemiz teslim ettiler.",
+   "v": "They found the problem right away and returned it spotless."
+  },
+  {
+   "k": "Fiyat söylenen gibi çıktı, güvenilir servis.",
+   "v": "The price was exactly as quoted. A repair shop you can trust."
+  },
+  {
+   "k": "Tam istediğim gibi bir sistem, oyunlar akıyor!",
+   "v": "Exactly the system I wanted, games run so smoothly!"
+  },
+  {
+   "k": "Kablolar bile tertemiz, işçilik harika.",
+   "v": "Even the cables are spotless, wonderful craftsmanship."
+  },
+  {
+   "k": "Bütçeme göre en iyisini topladılar.",
+   "v": "They built the best PC my budget could get."
+  },
+  {
+   "k": "Odama girince gülümsüyorum, bayıldım!",
+   "v": "I smile every time I enter my room, I love it!"
+  },
+  {
+   "k": "Her şey yerli yerinde, zevklerine sağlık.",
+   "v": "Everything is in the right place. Great taste."
+  },
+  {
+   "k": "Arkadaşlarım nereden yaptırdığımı soruyor.",
+   "v": "My friends keep asking who made it."
+  },
+  {
+   "k": "Fena değil ama daha iyisi olabilirdi.",
+   "v": "Not bad, but it could have been better."
+  },
+  {
+   "k": "İş görüyor, birkaç eksik vardı.",
+   "v": "It does the job, though a few things were missing."
+  },
+  {
+   "k": "Ortalama bir hizmet.",
+   "v": "An average service."
+  },
+  {
+   "k": "Sorunu bulana kadar epey uğraştılar.",
+   "v": "It took them a long time to find the problem."
+  },
+  {
+   "k": "Hâlâ tam düzelmedi, tekrar gelmem gerekecek.",
+   "v": "It still isn't fully fixed, I'll have to come back."
+  },
+  {
+   "k": "Bütçemi aştılar, bunu beklemiyordum.",
+   "v": "They went over my budget, I didn't expect that."
+  },
+  {
+   "k": "İstediğim performansı alamadım.",
+   "v": "I didn't get the performance I asked for."
+  },
+  {
+   "k": "İstediğim tarzla pek ilgisi yok.",
+   "v": "It has little to do with the style I wanted."
+  },
+  {
+   "k": "{0} bugün teslim edilecekti. Gecikme puanı düşürür.",
+   "v": "{0} was due today. Being late lowers the score."
+  },
+  {
+   "k": "{0} beklemekten vazgeçti.",
+   "v": "{0} gave up waiting."
+  },
+  {
+   "k": "Toplu ofis siparişi ({0} adet)",
+   "v": "Bulk office order ({0} units)"
+  },
+  {
+   "k": "{0} bilgisayarı",
+   "v": "{0} PC"
+  },
+  {
+   "k": "{0} setup",
+   "v": "{0} setup"
+  },
+  {
+   "k": " Bir de başka bir tuhaflık daha var.",
+   "v": " There's something else odd about it too."
+  },
+  {
+   "k": "Kanalım için özel bir köşe lazım!",
+   "v": "I need a special corner for my channel!"
+  },
+  {
+   "k": "Bütçem {0}.",
+   "v": "My budget is {0}."
+  },
+  {
+   "k": "Ofisimize {0} adet aynı bilgisayar lazım. Bilgisayar başına {1}. Örneğini toplayın, ekip kalanını aynısından hazırlar.",
+   "v": "We need {0} identical computers for our office. {1} per computer. Build the first one, and the team will copy it for the rest."
+  },
+  {
+   "k": "Oyunları 1080p'de rahatça oynatacak bir bilgisayar istiyorum.",
+   "v": "I want a PC that runs games comfortably at 1080p."
+  },
+  {
+   "k": "1440p'de yüksek ayar oyun oynamak istiyorum.",
+   "v": "I want to play on high settings at 1440p."
+  },
+  {
+   "k": "4K oyun için canavar gibi bir sistem istiyorum.",
+   "v": "I want a beast of a system for 4K gaming."
+  },
+  {
+   "k": "Hem oynayıp hem yayın açacağım, takılmasın.",
+   "v": "I'll be gaming and streaming at once, so no stuttering."
+  },
+  {
+   "k": "Ofis işleri için sessiz ve güvenilir bir bilgisayar lazım.",
+   "v": "I need a quiet, reliable computer for office work."
+  },
+  {
+   "k": "Video düzenliyorum, render süreleri kısalsın.",
+   "v": "I edit video and want shorter render times."
+  },
+  {
+   "k": "Tasarım programları için güçlü bir bilgisayar arıyorum.",
+   "v": "I'm looking for a powerful computer for design software."
+  },
+  {
+   "k": "Okul için uygun fiyatlı bir bilgisayar istiyorum.",
+   "v": "I want an affordable computer for school."
+  },
+  {
+   "k": "{0} bütçem var.",
+   "v": "I have a budget of {0}."
+  },
+  {
+   "k": " RGB olursa güzel olur.",
+   "v": " Some RGB would be nice."
+  },
+  {
+   "k": "Pazartesi",
+   "v": "Monday"
+  },
+  {
+   "k": "Salı",
+   "v": "Tuesday"
+  },
+  {
+   "k": "Çarşamba",
+   "v": "Wednesday"
+  },
+  {
+   "k": "Perşembe",
+   "v": "Thursday"
+  },
+  {
+   "k": "Cuma",
+   "v": "Friday"
+  },
+  {
+   "k": "Cumartesi",
+   "v": "Saturday"
+  },
+  {
+   "k": "Pazar",
+   "v": "Sunday"
+  },
+  {
+   "k": "{0}: soru soruyor",
+   "v": "{0} has a question"
+  },
+  {
+   "k": "Kapanıyorsunuz, yarın uğrarım.",
+   "v": "You're closing, I'll drop by tomorrow."
+  },
+  {
+   "k": "Neyse, ben biraz daha bakayım.",
+   "v": "Never mind, I'll look around a bit more."
+  },
+  {
+   "k": "Danışman yardımcı oldu, teşekkürler!",
+   "v": "The sales assistant helped me, thanks!"
+  },
+  {
+   "k": "Aradığımı bulamadım.",
+   "v": "I couldn't find what I wanted."
+  },
+  {
+   "k": "Şimdilik bakınıyordum, kolay gelsin!",
+   "v": "Just browsing for now, have a good one!"
+  },
+  {
+   "k": "Raflar boşmuş, sonra uğrarım.",
+   "v": "The shelves are empty, I'll come back later."
+  },
+  {
+   "k": "Bunu alıyorum.",
+   "v": "I'll take this one."
+  },
+  {
+   "k": "Biraz pahalı geldi.",
+   "v": "That's a bit expensive."
+  },
+  {
+   "k": "Bu fiyata almam.",
+   "v": "I won't buy it at this price."
+  },
+  {
+   "k": "Başka yerde daha ucuzdu.",
+   "v": "It was cheaper elsewhere."
+  },
+  {
+   "k": "Merhaba, bir sipariş vermek istiyorum.",
+   "v": "Hello, I'd like to place an order."
+  },
+  {
+   "k": "Çok bekledim, gidiyorum.",
+   "v": "I've waited too long, I'm leaving."
+  },
+  {
+   "k": "İlgili çalışanlar, geniş ürün yelpazesi.",
+   "v": "Helpful staff and a wide range of products."
+  },
+  {
+   "k": "Aradığımı buldum, teşekkürler.",
+   "v": "Found what I was looking for, thanks."
+  },
+  {
+   "k": "Fena değil, fiyatlar biraz daha iyi olabilir.",
+   "v": "Not bad, prices could be a little better."
+  },
+  {
+   "k": "Teşekkürler, yine geleceğim!",
+   "v": "Thanks, I'll be back!"
+  },
+  {
+   "k": "Teşekkürler, iyi günler.",
+   "v": "Thanks, have a nice day."
+  },
+  {
+   "k": "Harika olmuş, çok teşekkürler!",
+   "v": "It turned out great, thank you so much!"
+  },
+  {
+   "k": "Peki, teşekkürler.",
+   "v": "All right, thanks."
+  },
+  {
+   "k": "Size emanet, haber beklerim.",
+   "v": "It's in your hands, I'll wait to hear from you."
+  },
+  {
+   "k": "Harika, heyecanla bekliyorum!",
+   "v": "Great, I can't wait!"
+  },
+  {
+   "k": "Peki, başka bir yere sorarım.",
+   "v": "Okay, I'll ask somewhere else."
+  },
+  {
+   "k": "Meşe Parke",
+   "v": "Oak Parquet"
+  },
+  {
+   "k": "Seramik",
+   "v": "Ceramic"
+  },
+  {
+   "k": "Halı Karo",
+   "v": "Carpet Tile"
+  },
+  {
+   "k": "Parlak Beton",
+   "v": "Polished Concrete"
+  },
+  {
+   "k": "Krem",
+   "v": "Cream"
+  },
+  {
+   "k": "Nane",
+   "v": "Mint"
+  },
+  {
+   "k": "Gece Mavisi",
+   "v": "Midnight Blue"
+  },
+  {
+   "k": "Şeftali",
+   "v": "Peach"
+  },
+  {
+   "k": "Adaçayı",
+   "v": "Sage"
+  },
+  {
+   "k": "Antrasit",
+   "v": "Anthracite"
+  },
+  {
+   "k": "İşlemci",
+   "v": "Processor"
+  },
+  {
+   "k": "Ekran Kartı",
+   "v": "Graphics Card"
+  },
+  {
+   "k": "Anakart",
+   "v": "Motherboard"
+  },
+  {
+   "k": "RAM",
+   "v": "RAM"
+  },
+  {
+   "k": "SSD",
+   "v": "SSD"
+  },
+  {
+   "k": "HDD",
+   "v": "HDD"
+  },
+  {
+   "k": "Güç Kaynağı",
+   "v": "Power Supply"
+  },
+  {
+   "k": "Kasa",
+   "v": "Case"
+  },
+  {
+   "k": "İşlemci Soğutucu",
+   "v": "CPU Cooler"
+  },
+  {
+   "k": "Kasa Fanı",
+   "v": "Case Fan"
+  },
+  {
+   "k": "Hazır Bilgisayar",
+   "v": "Prebuilt PC"
+  },
+  {
+   "k": "Monitör",
+   "v": "Monitor"
+  },
+  {
+   "k": "Klavye",
+   "v": "Keyboard"
+  },
+  {
+   "k": "Mouse",
+   "v": "Mouse"
+  },
+  {
+   "k": "Kulaklık",
+   "v": "Headset"
+  },
+  {
+   "k": "Mikrofon",
+   "v": "Microphone"
+  },
+  {
+   "k": "Hoparlör",
+   "v": "Speakers"
+  },
+  {
+   "k": "Mousepad",
+   "v": "Mousepad"
+  },
+  {
+   "k": "Webcam",
+   "v": "Webcam"
+  },
+  {
+   "k": "Gaming Koltuğu",
+   "v": "Gaming Chair"
+  },
+  {
+   "k": "PC Oyunu",
+   "v": "PC Game"
+  },
+  {
+   "k": "Dijital Kod",
+   "v": "Digital Code"
+  },
+  {
+   "k": "Oyun Aksesuarı",
+   "v": "Game Accessory"
+  },
+  {
+   "k": "Koleksiyon",
+   "v": "Collectible"
+  },
+  {
+   "k": "Masa",
+   "v": "Desk"
+  },
+  {
+   "k": "Monitör Kolu",
+   "v": "Monitor Arm"
+  },
+  {
+   "k": "Mikrofon Kolu",
+   "v": "Mic Arm"
+  },
+  {
+   "k": "RGB Işık",
+   "v": "RGB Light"
+  },
+  {
+   "k": "LED Şerit",
+   "v": "LED Strip"
+  },
+  {
+   "k": "Masa Dekoru",
+   "v": "Desk Decor"
+  },
+  {
+   "k": "Kablo Düzeni",
+   "v": "Cable Kit"
+  },
+  {
+   "k": "Bilgisayar Parçaları",
+   "v": "PC Parts"
+  },
+  {
+   "k": "Hazır Bilgisayarlar",
+   "v": "Prebuilt PCs"
+  },
+  {
+   "k": "Çevre Birimleri",
+   "v": "Peripherals"
+  },
+  {
+   "k": "Oyun Ürünleri",
+   "v": "Games"
+  },
+  {
+   "k": "Setup Eşyaları",
+   "v": "Setup Items"
+  },
+  {
+   "k": "Yarış",
+   "v": "Racing"
+  },
+  {
+   "k": "Simülasyon",
+   "v": "Simulation"
+  },
+  {
+   "k": "RPG",
+   "v": "RPG"
+  },
+  {
+   "k": "Aksiyon",
+   "v": "Action"
+  },
+  {
+   "k": "Macera",
+   "v": "Adventure"
+  },
+  {
+   "k": "Spor",
+   "v": "Sports"
+  },
+  {
+   "k": "Strateji",
+   "v": "Strategy"
+  },
+  {
+   "k": "Korku",
+   "v": "Horror"
+  },
+  {
+   "k": "1080p Oyun",
+   "v": "1080p Gaming"
+  },
+  {
+   "k": "1440p Oyun",
+   "v": "1440p Gaming"
+  },
+  {
+   "k": "4K Oyun",
+   "v": "4K Gaming"
+  },
+  {
+   "k": "Yayın",
+   "v": "Streaming"
+  },
+  {
+   "k": "Ofis",
+   "v": "Office"
+  },
+  {
+   "k": "Video Düzenleme",
+   "v": "Video Editing"
+  },
+  {
+   "k": "Tasarım",
+   "v": "Design"
+  },
+  {
+   "k": "Öğrenci",
+   "v": "Student"
+  },
+  {
+   "k": "Siyah",
+   "v": "Black"
+  },
+  {
+   "k": "Beyaz",
+   "v": "White"
+  },
+  {
+   "k": "Gri",
+   "v": "Grey"
+  },
+  {
+   "k": "Ahşap",
+   "v": "Wood"
+  },
+  {
+   "k": "Pembe",
+   "v": "Pink"
+  },
+  {
+   "k": "Renkli",
+   "v": "Colorful"
+  },
+  {
+   "k": "Kasiyer",
+   "v": "Cashier"
+  },
+  {
+   "k": "Satış Danışmanı",
+   "v": "Sales Assistant"
+  },
+  {
+   "k": "Teknik Servis Uzmanı",
+   "v": "Repair Technician"
+  },
+  {
+   "k": "Depo Görevlisi",
+   "v": "Stock Clerk"
+  },
+  {
+   "k": "Mağaza Yöneticisi",
+   "v": "Store Manager"
+  },
+  {
+   "k": "{0} · {1}W · Güç {2}",
+   "v": "{0} · {1}W · Power {2}"
+  },
+  {
+   "k": " · Dahili grafik",
+   "v": " · Integrated graphics"
+  },
+  {
+   "k": "Güç {0} · {1}W · {2} mm",
+   "v": "Power {0} · {1}W · {2} mm"
+  },
+  {
+   "k": "{0} · {1} · {2} · {3} RAM yuvası",
+   "v": "{0} · {1} · {2} · {3} RAM slots"
+  },
+  {
+   "k": "{0} GB · {1} · {2} MHz",
+   "v": "{0} GB · {1} · {2} MHz"
+  },
+  {
+   "k": "{0} · {1} MB/s",
+   "v": "{0} · {1} MB/s"
+  },
+  {
+   "k": "{0}'e kadar · GPU {1} mm · Soğutucu {2} mm",
+   "v": "Up to {0} · GPU {1} mm · Cooler {2} mm"
+  },
+  {
+   "k": "{0}W'a kadar · {1} mm",
+   "v": "Up to {0}W · {1} mm"
+  },
+  {
+   "k": "{0} RPM",
+   "v": "{0} RPM"
+  },
+  {
+   "k": "{0} TB",
+   "v": "{0} TB"
+  },
+  {
+   "k": "{0} GB",
+   "v": "{0} GB"
+  },
+  {
+   "k": "Kasada yeterli para yok: {0} gerekiyor.",
+   "v": "Not enough money: you need {0}."
+  },
+  {
+   "k": "Ürün satışları",
+   "v": "Product sales"
+  },
+  {
+   "k": "Teknik servis",
+   "v": "Repairs"
+  },
+  {
+   "k": "PC toplama",
+   "v": "PC building"
+  },
+  {
+   "k": "Setup tasarımı",
+   "v": "Setup design"
+  },
+  {
+   "k": "Toplu siparişler",
+   "v": "Bulk orders"
+  },
+  {
+   "k": "Ödül ve destek",
+   "v": "Rewards and support"
+  },
+  {
+   "k": "Ürün alımı",
+   "v": "Stock purchases"
+  },
+  {
+   "k": "İş için parça",
+   "v": "Parts for jobs"
+  },
+  {
+   "k": "Kira",
+   "v": "Rent"
+  },
+  {
+   "k": "Elektrik",
+   "v": "Electricity"
+  },
+  {
+   "k": "Maaşlar",
+   "v": "Salaries"
+  },
+  {
+   "k": "Ekipman",
+   "v": "Equipment"
+  },
+  {
+   "k": "Genişletme",
+   "v": "Expansion"
+  },
+  {
+   "k": "Mobilya ve dekor",
+   "v": "Furniture and decor"
+  },
+  {
+   "k": "Pazarlama",
+   "v": "Marketing"
+  },
+  {
+   "k": "İade ve diğer",
+   "v": "Refunds and other"
+  },
+  {
+   "k": "Hazır",
+   "v": "Ready"
+  },
+  {
+   "k": "Kasada",
+   "v": "At the till"
+  },
+  {
+   "k": "Satış yapıyor",
+   "v": "Serving a customer"
+  },
+  {
+   "k": "Raflar dolu",
+   "v": "Shelves are full"
+  },
+  {
+   "k": "Depodan alıyor",
+   "v": "Fetching from storage"
+  },
+  {
+   "k": "Raf dolduruyor",
+   "v": "Restocking a shelf"
+  },
+  {
+   "k": "İş bekliyor",
+   "v": "Waiting for work"
+  },
+  {
+   "k": "Müşteriyle ilgileniyor",
+   "v": "Helping a customer"
+  },
+  {
+   "k": "Reyonda",
+   "v": "On the shop floor"
+  },
+  {
+   "k": "Kasadaki satışları ve teslimatları kendi başına yapar.",
+   "v": "Handles sales and pickups at the till on their own."
+  },
+  {
+   "k": "Müşteri sorularını yanıtlar, satış ihtimalini artırır.",
+   "v": "Answers customer questions and makes sales more likely."
+  },
+  {
+   "k": "Bekleyen tamir işlerini sırayla tamamlar.",
+   "v": "Completes waiting repair jobs one by one."
+  },
+  {
+   "k": "Boşalan rafları depodan doldurur.",
+   "v": "Refills empty shelves from storage."
+  },
+  {
+   "k": "Gün sonunda azalan ürünleri sipariş eder, ekibi hızlandırır.",
+   "v": "Orders products running low at the end of the day and speeds up the team."
+  },
+  {
+   "k": "Mağaza seviyesi {0} gerekli",
+   "v": "Requires shop level {0}"
+  },
+  {
+   "k": "Kadro dolu; mağazayı büyüt",
+   "v": "Team is full; expand the shop"
+  },
+  {
+   "k": "Mağaza seviyesi 8 gerekli",
+   "v": "Requires shop level 8"
+  },
+  {
+   "k": "Bu görevde biri var",
+   "v": "This position is filled"
+  },
+  {
+   "k": "{0} ekibe katıldı ({1}).",
+   "v": "{0} joined the team ({1})."
+  },
+  {
+   "k": "{0} gelişti: beceri {1}. Yeni maaş {2}/gün.",
+   "v": "{0} improved: skill {1}. New salary {2}/day."
+  },
+  {
+   "k": "Etkileşim",
+   "v": "Interact"
+  },
+  {
+   "k": "Bu tedarikçi seçilen ürünlerden birini getirmiyor.",
+   "v": "This supplier doesn't carry one of the selected products."
+  },
+  {
+   "k": "Depoda yer yok: {0} birim gerekiyor, {1} boş.",
+   "v": "No room in storage: {0} units needed, {1} free."
+  },
+  {
+   "k": "Sipariş verildi, {0} civarı gelecek.",
+   "v": "Order placed, arriving around {0}."
+  },
+  {
+   "k": "Sipariş verildi, yarın sabah depoda.",
+   "v": "Order placed, it will be in storage tomorrow morning."
+  },
+  {
+   "k": "Teslimat geldi: {0} ürün depoda.",
+   "v": "Delivery arrived: {0} {0:|product|products} in storage."
+  },
+  {
+   "k": " {0} hasarlı ürün iade edildi (+{1}).",
+   "v": " {0} damaged {0:|item was|items were} refunded (+{1})."
+  },
+  {
+   "k": "Soket uyumsuz: işlemci {0}, anakart {1}.",
+   "v": "Socket mismatch: processor {0}, motherboard {1}."
+  },
+  {
+   "k": "RAM türü uyumsuz: anakart {0} istiyor, seçilen {1}.",
+   "v": "RAM type mismatch: motherboard needs {0}, you chose {1}."
+  },
+  {
+   "k": "{0} anakart bu kasaya sığmaz (en fazla {1}).",
+   "v": "A {0} motherboard won't fit this case (max {1})."
+  },
+  {
+   "k": "Ekran kartı kasaya sığmıyor: {0} mm > {1} mm.",
+   "v": "Graphics card won't fit the case: {0} mm > {1} mm."
+  },
+  {
+   "k": "Soğutucu çok yüksek: {0} mm > {1} mm.",
+   "v": "Cooler is too tall: {0} mm > {1} mm."
+  },
+  {
+   "k": "Soğutucu {0} soketini desteklemiyor.",
+   "v": "The cooler doesn't support socket {0}."
+  },
+  {
+   "k": "Soğutucu yetersiz: {0}W işlemci için {1}W kapasite.",
+   "v": "Cooler too weak: {1}W capacity for a {0}W processor."
+  },
+  {
+   "k": "Anakartta {0} RAM yuvası var, {1} modül seçildi.",
+   "v": "The motherboard has {0} RAM slots, you chose {1} modules."
+  },
+  {
+   "k": "Kasaya en fazla {0} ek fan takılabilir.",
+   "v": "The case fits at most {0} extra {0:|fan|fans}."
+  },
+  {
+   "k": "Güç kaynağı yetersiz: yaklaşık {0}W gerekli, seçilen {1}W.",
+   "v": "Power supply too weak: about {0}W needed, {1}W chosen."
+  },
+  {
+   "k": "Bu işlemcide dahili grafik yok; ekran kartı gerekli.",
+   "v": "This processor has no integrated graphics; you need a graphics card."
+  },
+  {
+   "k": "Eksik parçalar için {0} gerekiyor.",
+   "v": "You need {0} for the missing parts."
+  },
+  {
+   "k": "{0} vidalarını sık.",
+   "v": "Tighten the screws: {0}."
+  },
+  {
+   "k": "Bilgisayarı çalıştırıp benchmark yap.",
+   "v": "Turn on the computer and run a benchmark."
+  },
+  {
+   "k": "Kapak vidalarını sık.",
+   "v": "Tighten the side panel screws."
+  },
+  {
+   "k": "Anakartı kasaya yerleştir.",
+   "v": "Place the motherboard in the case."
+  },
+  {
+   "k": "İşlemciyi sokete tak.",
+   "v": "Install the processor in its socket."
+  },
+  {
+   "k": "İşlemciye termal macun sür.",
+   "v": "Apply thermal paste to the processor."
+  },
+  {
+   "k": "Soğutucuyu işlemcinin üzerine oturt.",
+   "v": "Mount the cooler on the processor."
+  },
+  {
+   "k": "İlk RAM'i A2 yuvasına tak.",
+   "v": "Install the first RAM stick in slot A2."
+  },
+  {
+   "k": "Sonraki RAM'i B2 yuvasına tak (çift kanal).",
+   "v": "Install the next RAM stick in slot B2 (dual channel)."
+  },
+  {
+   "k": "SSD'yi M.2 yuvasına tak.",
+   "v": "Install the SSD in the M.2 slot."
+  },
+  {
+   "k": "Güç kaynağını yerleştir.",
+   "v": "Install the power supply."
+  },
+  {
+   "k": "Kasa fanlarını tak.",
+   "v": "Install the case fans."
+  },
+  {
+   "k": "Ekran kartını PCIe yuvasına tak.",
+   "v": "Install the graphics card in the PCIe slot."
+  },
+  {
+   "k": "{0} kablosunu bağla.",
+   "v": "Connect the cable: {0}."
+  },
+  {
+   "k": "İstersen kabloları topla, sonra yan kapağı kapat.",
+   "v": "Tidy the cables if you like, then close the side panel."
+  },
+  {
+   "k": "Yan kapağı kapat.",
+   "v": "Close the side panel."
+  },
+  {
+   "k": "El",
+   "v": "Hand"
+  },
+  {
+   "k": "Tornavida",
+   "v": "Screwdriver"
+  },
+  {
+   "k": "Fırça",
+   "v": "Brush"
+  },
+  {
+   "k": "Hava üfleyici",
+   "v": "Air blower"
+  },
+  {
+   "k": "Temizlik bezi",
+   "v": "Cleaning cloth"
+  },
+  {
+   "k": "Termal macun",
+   "v": "Thermal paste"
+  },
+  {
+   "k": "Test cihazı",
+   "v": "Tester"
+  },
+  {
+   "k": "Kapağı ve kabloları tıkla, parçaları sürükle.",
+   "v": "Click the panel and cables, drag the parts."
+  },
+  {
+   "k": "Vidalara tıkla: sök ya da tak.",
+   "v": "Click screws to remove or fit them."
+  },
+  {
+   "k": "Basılı tutup tozlu yüzeylerde gezdir. Anakart ve kartta etkili.",
+   "v": "Hold and sweep over dusty surfaces. Best on the motherboard and cards."
+  },
+  {
+   "k": "Basılı tut. Fan ve soğutucuda etkili.",
+   "v": "Hold down. Best on fans and coolers."
+  },
+  {
+   "k": "İşlemcideki eski macunu ovala.",
+   "v": "Rub the old paste off the processor."
+  },
+  {
+   "k": "İşlemci üzerinde basılı tut, doğru miktarda bırak.",
+   "v": "Hold over the processor and release at the right amount."
+  },
+  {
+   "k": "Bir parçaya tıklayıp ölç.",
+   "v": "Click a part to measure it."
+  },
+  {
+   "k": "Yan kapak",
+   "v": "Side panel"
+  },
+  {
+   "k": "Yan kapağı tak",
+   "v": "Fit the side panel"
+  },
+  {
+   "k": "Kapak vidası",
+   "v": "Panel screw"
+  },
+  {
+   "k": "{0} vidası",
+   "v": "Screw: {0}"
+  },
+  {
+   "k": "{0} kablosu (bağlı)",
+   "v": "Cable: {0} (connected)"
+  },
+  {
+   "k": "{0} kablosu (boşta)",
+   "v": "Cable: {0} (unplugged)"
+  },
+  {
+   "k": "Önce bilgisayarı kapat.",
+   "v": "Turn the computer off first."
+  },
+  {
+   "k": "Tornavida yalnızca vidalarda işe yarar.",
+   "v": "The screwdriver only works on screws."
+  },
+  {
+   "k": "{0} kablosu bağlandı.",
+   "v": "Cable connected: {0}."
+  },
+  {
+   "k": "{0} kablosu çıkarıldı.",
+   "v": "Cable unplugged: {0}."
+  },
+  {
+   "k": "Vidalar için tornavidayı seç.",
+   "v": "Select the screwdriver for screws."
+  },
+  {
+   "k": "Kapak yerinde. Vidalarını sıkmayı unutma.",
+   "v": "The panel is on. Don't forget its screws."
+  },
+  {
+   "k": "Soğutucu söküldü. Eski termal macunu bezle temizle.",
+   "v": "Cooler removed. Wipe off the old thermal paste with the cloth."
+  },
+  {
+   "k": "{0}: yuvaya sürükle ya da tezgâha bırak",
+   "v": "{0}: drag to its slot or drop it on the bench"
+  },
+  {
+   "k": "{0} montaj koluyla yerine oturdu ve sabitlendi.",
+   "v": "{0}: seated and fastened by the assembly arm."
+  },
+  {
+   "k": "{0} yerine oturdu. Vidalarını sık.",
+   "v": "{0}: in place. Tighten its screws."
+  },
+  {
+   "k": " Kablosunu da bağla.",
+   "v": " Connect its cable too."
+  },
+  {
+   "k": "{0} takıldı. Kablosunu bağla.",
+   "v": "{0}: installed. Connect its cable."
+  },
+  {
+   "k": "İşlemci sokete oturdu. Şimdi termal macun sür.",
+   "v": "Processor seated. Now apply thermal paste."
+  },
+  {
+   "k": "{0} takıldı.",
+   "v": "{0}: installed."
+  },
+  {
+   "k": "Çalışan bilgisayar temizlenmez, önce kapat.",
+   "v": "You can't clean a running computer, turn it off first."
+  },
+  {
+   "k": "Önce kasa kapağını aç.",
+   "v": "Open the side panel first."
+  },
+  {
+   "k": "{0} tertemiz!",
+   "v": "{0}: spotless!"
+  },
+  {
+   "k": "İşlemciye ulaşmak için soğutucuyu sök.",
+   "v": "Remove the cooler to reach the processor."
+  },
+  {
+   "k": "İşlemcinin üzerine gel.",
+   "v": "Move over the processor."
+  },
+  {
+   "k": "Önce işlemciyi tak.",
+   "v": "Install the processor first."
+  },
+  {
+   "k": "İşlemci yüzeyi zaten temiz.",
+   "v": "The processor surface is already clean."
+  },
+  {
+   "k": "Eski macun temizlendi. Yenisini sürebilirsin.",
+   "v": "Old paste removed. You can apply new paste."
+  },
+  {
+   "k": "Önce eski macunu bezle temizle.",
+   "v": "Wipe off the old paste with the cloth first."
+  },
+  {
+   "k": "Ölçmek için bir parçaya tıkla.",
+   "v": "Click a part to measure it."
+  },
+  {
+   "k": "{0}: basit ölçü aleti bu parçayı okuyamıyor. Elektronik test cihazı gerekir.",
+   "v": "{0}: the basic meter can't read this part. You need the electronic tester."
+  },
+  {
+   "k": "{0}: ARIZALI. Değerler sınırın dışında.",
+   "v": "{0}: FAULTY. Readings are out of range."
+  },
+  {
+   "k": "{0}: temas yok, yuvasına tam oturmamış.",
+   "v": "{0}: no contact, not fully seated."
+  },
+  {
+   "k": "{0}: sağlam.",
+   "v": "{0}: working fine."
+  },
+  {
+   "k": "Kablolar arka bölmede, tertemiz.",
+   "v": "Cables are behind the tray, spotless."
+  },
+  {
+   "k": "Kablolar biraz toplandı.",
+   "v": "The cables are a bit tidier."
+  },
+  {
+   "k": "Anakart ve kasa içi",
+   "v": "Motherboard and case"
+  },
+  {
+   "k": "Soğutucu",
+   "v": "Cooler"
+  },
+  {
+   "k": "Kasa fanı",
+   "v": "Case fan"
+  },
+  {
+   "k": "Ekran kartı",
+   "v": "Graphics card"
+  },
+  {
+   "k": "Disk",
+   "v": "Drive"
+  },
+  {
+   "k": "Güç kaynağı",
+   "v": "Power supply"
+  },
+  {
+   "k": "Ön fan",
+   "v": "Front fan"
+  },
+  {
+   "k": "Arka fan",
+   "v": "Rear fan"
+  },
+  {
+   "k": "RAM ",
+   "v": "RAM "
+  },
+  {
+   "k": "Kapak zaten açık.",
+   "v": "The panel is already off."
+  },
+  {
+   "k": "Önce kapağın vidalarını sök.",
+   "v": "Remove the panel screws first."
+  },
+  {
+   "k": "M.2 yuvası ekran kartının altında. Önce ekran kartını çıkar.",
+   "v": "The M.2 slot is under the graphics card. Remove the card first."
+  },
+  {
+   "k": "Bu yuvada parça yok.",
+   "v": "There's no part in this slot."
+  },
+  {
+   "k": "Bu parçanın kablosu yok.",
+   "v": "This part has no cable."
+  },
+  {
+   "k": "Önce güç kaynağını tak.",
+   "v": "Install the power supply first."
+  },
+  {
+   "k": "Önce anakartı tak.",
+   "v": "Install the motherboard first."
+  },
+  {
+   "k": "Bu yuva boş.",
+   "v": "This slot is empty."
+  },
+  {
+   "k": "Önce ekran kartının güç kablosunu çıkar.",
+   "v": "Unplug the graphics card's power cable first."
+  },
+  {
+   "k": "Önce kablosunu çıkar.",
+   "v": "Unplug its cable first."
+  },
+  {
+   "k": "Önce vidalarını sök.",
+   "v": "Remove its screws first."
+  },
+  {
+   "k": "Önce soğutucuyu sök.",
+   "v": "Remove the cooler first."
+  },
+  {
+   "k": "Önce güç kablolarını çıkar (anakart ve ekran kartı).",
+   "v": "Unplug the power cables first (motherboard and graphics card)."
+  },
+  {
+   "k": "Önce anakartın üzerindeki parçaları sök.",
+   "v": "Remove the parts on the motherboard first."
+  },
+  {
+   "k": "Parça bulunamadı.",
+   "v": "Part not found."
+  },
+  {
+   "k": "Bu yuva dolu.",
+   "v": "This slot is taken."
+  },
+  {
+   "k": "{0} buraya takılmaz.",
+   "v": "This doesn't go here: {0}."
+  },
+  {
+   "k": "Kasada bu fan için yer yok.",
+   "v": "The case has no room for this fan."
+  },
+  {
+   "k": "Önce anakartı kasaya tak.",
+   "v": "Fit the motherboard in the case first."
+  },
+  {
+   "k": "Bu anakartta o yuva yok.",
+   "v": "This motherboard doesn't have that slot."
+  },
+  {
+   "k": "Yanlış yuva! İlk RAM işlemciden sayınca 2. yuvaya (A2) takılmalı.",
+   "v": "Wrong slot! The first stick goes in the 2nd slot from the processor (A2)."
+  },
+  {
+   "k": "Yanlış yuva! Çift kanal için ikinci RAM B2 yuvasına takılmalı.",
+   "v": "Wrong slot! For dual channel, the second stick goes in B2."
+  },
+  {
+   "k": "Eski termal macunu temizlemeden soğutucu takılmaz.",
+   "v": "You can't mount the cooler before wiping off the old paste."
+  },
+  {
+   "k": "Güç düğmesine basınca hiçbir tepki yok.",
+   "v": "Nothing happens when you press the power button."
+  },
+  {
+   "k": "Güç kaynağı takılı değil.",
+   "v": "The power supply isn't installed."
+  },
+  {
+   "k": "Güç kaynağı arızalı.",
+   "v": "The power supply is faulty."
+  },
+  {
+   "k": "Hiçbir tepki yok.",
+   "v": "No response at all."
+  },
+  {
+   "k": "Anakart takılı değil.",
+   "v": "The motherboard isn't installed."
+  },
+  {
+   "k": "Anakart güç kablosu bağlı değil.",
+   "v": "The motherboard power cable isn't connected."
+  },
+  {
+   "k": "Fanlar dönüyor, görüntü yok. Hata kodu 00.",
+   "v": "Fans spin but there's no picture. Error code 00."
+  },
+  {
+   "k": "İşlemci takılı değil.",
+   "v": "The processor isn't installed."
+  },
+  {
+   "k": "Üç uzun bip sesi. Hata kodu 55.",
+   "v": "Three long beeps. Error code 55."
+  },
+  {
+   "k": "RAM takılı değil.",
+   "v": "No RAM installed."
+  },
+  {
+   "k": "Aralıklı bip sesi, rastgele mavi ekran. Hata kodu 53.",
+   "v": "Intermittent beeps and random blue screens. Error code 53."
+  },
+  {
+   "k": "RAM modülü arızalı.",
+   "v": "A RAM module is faulty."
+  },
+  {
+   "k": "Bir uzun iki kısa bip. Görüntü yok.",
+   "v": "One long and two short beeps. No picture."
+  },
+  {
+   "k": "Ekran kartı yuvasına tam oturmamış.",
+   "v": "The graphics card isn't fully seated."
+  },
+  {
+   "k": "Ekranda uyarı: ekran kartı güç kablosunu bağlayın.",
+   "v": "On-screen warning: connect the graphics card power cable."
+  },
+  {
+   "k": "Ekran kartının güç kablosu takılı değil.",
+   "v": "The graphics card's power cable isn't connected."
+  },
+  {
+   "k": "Ekranda renkli bozulmalar, ardından görüntü kayboluyor.",
+   "v": "Colorful glitches on screen, then the picture disappears."
+  },
+  {
+   "k": "Ekran kartı arızalı.",
+   "v": "The graphics card is faulty."
+  },
+  {
+   "k": "Sistem açılıyor ama görüntü yok.",
+   "v": "The system starts but there's no picture."
+  },
+  {
+   "k": "Ekran kartı takılı değil.",
+   "v": "No graphics card installed."
+  },
+  {
+   "k": "Birkaç saniye sonra ısı korumasıyla kapanıyor.",
+   "v": "It shuts down after a few seconds due to overheating."
+  },
+  {
+   "k": "İşlemci soğutucusu takılı değil.",
+   "v": "The CPU cooler isn't installed."
+  },
+  {
+   "k": "\"Önyüklenebilir aygıt bulunamadı.\"",
+   "v": "\"No bootable device found.\""
+  },
+  {
+   "k": "Disk takılı değil.",
+   "v": "No drive installed."
+  },
+  {
+   "k": "\"Önyükleme aygıtı okunamıyor\", diskten hata geliyor.",
+   "v": "\"Boot device could not be read\", the drive reports errors."
+  },
+  {
+   "k": "SSD arızalı.",
+   "v": "The SSD is faulty."
+  },
+  {
+   "k": "ÖNYÜKLEME HATASI",
+   "v": "BOOT ERROR"
+  },
+  {
+   "k": "SİSTEM AÇILDI",
+   "v": "SYSTEM STARTED"
+  },
+  {
+   "k": "İşlemci {0}°C'ye çıkıyor, hız düşürüyor.",
+   "v": "The processor reaches {0}°C and slows down."
+  },
+  {
+   "k": "Termal macun kurumuş.",
+   "v": "The thermal paste has dried out."
+  },
+  {
+   "k": "Termal macun yok ya da çok az.",
+   "v": "Thermal paste is missing or too thin."
+  },
+  {
+   "k": "Soğutucu fanının kablosu bağlı değil.",
+   "v": "The cooler fan's cable isn't connected."
+  },
+  {
+   "k": "Soğutucu vidaları gevşek.",
+   "v": "The cooler screws are loose."
+  },
+  {
+   "k": "Soğutma yetersiz ya da tozlu.",
+   "v": "Cooling is too weak or dusty."
+  },
+  {
+   "k": "Boşta bile sıcaklık yüksek.",
+   "v": "It runs hot even when idle."
+  },
+  {
+   "k": "Fanlar uğulduyor, içeriden toz kokusu geliyor.",
+   "v": "The fans are roaring and it smells of dust."
+  },
+  {
+   "k": "Kasa içi çok tozlu.",
+   "v": "The inside of the case is very dusty."
+  },
+  {
+   "k": "Kasa fanından tıkırtı geliyor, sonra duruyor.",
+   "v": "A case fan rattles, then stops."
+  },
+  {
+   "k": "Kasa fanı arızalı.",
+   "v": "A case fan is faulty."
+  },
+  {
+   "k": "Kasa fanlarından biri dönmüyor.",
+   "v": "One of the case fans isn't spinning."
+  },
+  {
+   "k": "{0} kablosu bağlı değil.",
+   "v": "Cable not connected: {0}."
+  },
+  {
+   "k": "Yük altında aniden yeniden başlıyor.",
+   "v": "It suddenly restarts under load."
+  },
+  {
+   "k": "Güç kaynağı bu sisteme yetmiyor.",
+   "v": "The power supply is too weak for this system."
+  },
+  {
+   "k": "Açılış iki dakika sürüyor, disk kullanımı %100.",
+   "v": "Startup takes two minutes, disk usage is at 100%."
+  },
+  {
+   "k": "Eski HDD sistemi yavaşlatıyor.",
+   "v": "The old HDD is slowing the system down."
+  },
+  {
+   "k": "Bellek kullanımı %97 ({0} GB), takılmalar var.",
+   "v": "Memory usage is at 97% ({0} GB), with stutters."
+  },
+  {
+   "k": "RAM kapasitesi yetersiz.",
+   "v": "Not enough RAM."
+  },
+  {
+   "k": "Tarayıcı kendi kendine açılıyor, işlemci boşta %80.",
+   "v": "The browser opens by itself, the idle processor is at 80%."
+  },
+  {
+   "k": "Zararlı yazılım var.",
+   "v": "There's malware."
+  },
+  {
+   "k": "Sürücü uyarıları çıkıyor.",
+   "v": "Driver warnings keep appearing."
+  },
+  {
+   "k": "Sürücüler güncel değil.",
+   "v": "The drivers are out of date."
+  },
+  {
+   "k": "{0} yerinde oynuyor.",
+   "v": "It wobbles in place: {0}."
+  },
+  {
+   "k": "{0} vidaları eksik.",
+   "v": "Missing screws: {0}."
+  },
+  {
+   "k": "{0} kampanyası başladı: %{1}, {2} gün.",
+   "v": "Sale started: {0}, {1}% off, {2} {2:|day|days}."
+  },
+  {
+   "k": "Etkinlik: {0}. {1}",
+   "v": "Event: {0}. {1}"
+  },
+  {
+   "k": "Bölge yarışmasında 2. olduk ({0:0} - {1:0}). İtibar ve dekorla puan yükselir.",
+   "v": "We came 2nd in the regional contest ({0:0} - {1:0}). Reputation and decor raise your score."
+  },
+  {
+   "k": "Bölgenin en iyi bilgisayar mağazası seçildik!",
+   "v": "We were voted the best computer shop in the region!"
+  },
+  {
+   "k": "Etkinlik ödülü depoda: {0}",
+   "v": "Event reward is in storage: {0}"
+  },
+  {
+   "k": "Mağaza seviyesi {0}!",
+   "v": "Shop level {0}!"
+  },
+  {
+   "k": " {0} yeni ürün açıldı.",
+   "v": " {0} new {0:|product|products} unlocked."
+  },
+  {
+   "k": "Oyuncu seviyesi {0}! 1 yetenek puanı kazandın.",
+   "v": "Player level {0}! You earned 1 skill point."
+  },
+  {
+   "k": "{0} becerin {1}. seviyeye çıktı.",
+   "v": "{0} skill reached level {1}."
+  },
+  {
+   "k": "Arıza Tespiti",
+   "v": "Diagnosis"
+  },
+  {
+   "k": "Bilgisayar Temizliği",
+   "v": "PC Cleaning"
+  },
+  {
+   "k": "Parça Değiştirme",
+   "v": "Part Replacement"
+  },
+  {
+   "k": "Bilgisayar Montajı",
+   "v": "PC Assembly"
+  },
+  {
+   "k": "Termal Bakım",
+   "v": "Thermal Care"
+  },
+  {
+   "k": "İleri Seviye Tamir",
+   "v": "Advanced Repair"
+  },
+  {
+   "k": "Satış",
+   "v": "Sales"
+  },
+  {
+   "k": "Müşteri Memnuniyeti",
+   "v": "Customer Service"
+  },
+  {
+   "k": "Fiyatlandırma",
+   "v": "Pricing"
+  },
+  {
+   "k": "Stok Yönetimi",
+   "v": "Stock Management"
+  },
+  {
+   "k": "Her seviye teşhis listesinden bir yanlış seçeneği eler.",
+   "v": "Each level removes one wrong option from the diagnosis list."
+  },
+  {
+   "k": "Fırça ve hava üfleyici alanı seviye başına %15 büyür.",
+   "v": "Brush and air blower area grows 15% per level."
+  },
+  {
+   "k": "Tamir işçilik ücreti seviye başına %4 artar.",
+   "v": "Repair labor fee rises 4% per level."
+  },
+  {
+   "k": "PC toplama ücreti seviye başına %5 artar.",
+   "v": "PC building fee rises 5% per level."
+  },
+  {
+   "k": "Doğru macun miktarı aralığı genişler.",
+   "v": "The ideal paste range gets wider."
+  },
+  {
+   "k": "Çift arızalı, yüksek ücretli işler gelir.",
+   "v": "You get well-paid jobs with two faults."
+  },
+  {
+   "k": "Satın alma ihtimali seviye başına %2 artar.",
+   "v": "Chance to buy rises 2% per level."
+  },
+  {
+   "k": "Müşteriler daha sabırlı, puanlar daha yüksek.",
+   "v": "Customers are more patient and rate you higher."
+  },
+  {
+   "k": "Müşteri biraz daha yüksek fiyatı kabul eder.",
+   "v": "Customers accept slightly higher prices."
+  },
+  {
+   "k": "Depo %6 genişler, alışlar %1,2 ucuzlar.",
+   "v": "Storage grows 6%, purchases cost 1.2% less."
+  },
+  {
+   "k": "Kampanyalar ucuzlar, müşteri trafiği artar.",
+   "v": "Sales campaigns get cheaper, more customers visit."
+  },
+  {
+   "k": "Hedef tamam: {0} (+{1})",
+   "v": "Goal complete: {0} (+{1})"
+  },
+  {
+   "k": "{0} ürün sat",
+   "v": "Sell {0} products"
+  },
+  {
+   "k": "{0} adet {1} sat",
+   "v": "Sell {0}x {1}"
+  },
+  {
+   "k": "{0} ciro yap",
+   "v": "Earn {0}"
+  },
+  {
+   "k": "{0} tamir tamamla",
+   "v": "Complete {0} {0:|repair|repairs}"
+  },
+  {
+   "k": "{0} bilgisayar topla",
+   "v": "Build {0} {0:|PC|PCs}"
+  },
+  {
+   "k": "{0} setup tasarla",
+   "v": "Design {0} {0:|setup|setups}"
+  },
+  {
+   "k": "{0} müşteriyi çok memnun et",
+   "v": "Delight {0} {0:|customer|customers}"
+  },
+  {
+   "k": "Sahipsin",
+   "v": "Owned"
+  },
+  {
+   "k": "{0} satın alındı.",
+   "v": "Purchased: {0}."
+  },
+  {
+   "k": "Alan açık",
+   "v": "Unlocked"
+  },
+  {
+   "k": "Önce: {0}",
+   "v": "First: {0}"
+  },
+  {
+   "k": "İtibar {0} gerekli",
+   "v": "Requires reputation {0}"
+  },
+  {
+   "k": "Yeni alan açıldı: {0}!",
+   "v": "New area unlocked: {0}!"
+  },
+  {
+   "k": "SüperHızlandırıcı 3000",
+   "v": "SuperSpeeder 3000"
+  },
+  {
+   "k": "BedavaOyunIndir",
+   "v": "FreeGameGrabber"
+  },
+  {
+   "k": "ToolbarPlus",
+   "v": "ToolbarPlus"
+  },
+  {
+   "k": "KuponAvcısı",
+   "v": "CouponHunter"
+  },
+  {
+   "k": "SistemDoktoruPro",
+   "v": "SystemDoctorPro"
+  },
+  {
+   "k": "GizliMadenci",
+   "v": "HiddenMiner"
+  },
+  {
+   "k": "Bu işle teknik uzman ilgileniyor.",
+   "v": "A technician is working on this job."
+  },
+  {
+   "k": "Tezgâhta yer kalmadı.",
+   "v": "There's no room left on the bench."
+  },
+  {
+   "k": "Güvenlik Merkezi",
+   "v": "Security Center"
+  },
+  {
+   "k": "Ses Yöneticisi",
+   "v": "Audio Manager"
+  },
+  {
+   "k": "Ekran Kartı Paneli",
+   "v": "Graphics Control Panel"
+  },
+  {
+   "k": "Yazıcı Hizmeti",
+   "v": "Printer Service"
+  },
+  {
+   "k": "Takvim",
+   "v": "Calendar"
+  },
+  {
+   "k": "Bulut Yedekleme",
+   "v": "Cloud Backup"
+  },
+  {
+   "k": "Odada zaten bir masa var; önce onu kaldır.",
+   "v": "There's already a desk in the room; remove it first."
+  },
+  {
+   "k": "Önce bir masa yerleştir.",
+   "v": "Place a desk first."
+  },
+  {
+   "k": "Duvardaki başka bir ürünle çakışıyor.",
+   "v": "It overlaps another item on the wall."
+  },
+  {
+   "k": "Odanın dışına taşıyor.",
+   "v": "It goes outside the room."
+  },
+  {
+   "k": "Masa yok.",
+   "v": "There's no desk."
+  },
+  {
+   "k": "Masanın kenarından taşıyor.",
+   "v": "It hangs over the edge of the desk."
+  },
+  {
+   "k": "{0} ile çakışıyor.",
+   "v": "Overlaps: {0}."
+  },
+  {
+   "k": "Önce masanın üzerindekileri kaldır.",
+   "v": "Remove the items on the desk first."
+  },
+  {
+   "k": "Önce setup'ı kur.",
+   "v": "Build the setup first."
+  },
+  {
+   "k": "Ürünler için {0} gerekiyor.",
+   "v": "You need {0} for the products."
+  },
+  {
+   "k": "İkinci monitör",
+   "v": "Second monitor"
+  },
+  {
+   "k": "İstenen ekipman",
+   "v": "Requested gear"
+  },
+  {
+   "k": "Hepsi var",
+   "v": "All there"
+  },
+  {
+   "k": "Eksik: ",
+   "v": "Missing: "
+  },
+  {
+   "k": "Renk uyumu",
+   "v": "Color match"
+  },
+  {
+   "k": "İstenen: {0}",
+   "v": "Wanted: {0}"
+  },
+  {
+   "k": "Işıl ışıl",
+   "v": "Glowing"
+  },
+  {
+   "k": "Daha fazla RGB olabilir",
+   "v": "Could use more RGB"
+  },
+  {
+   "k": "Sade ve temiz",
+   "v": "Simple and clean"
+  },
+  {
+   "k": "Minimal istek için kalabalık",
+   "v": "Too crowded for a minimal request"
+  },
+  {
+   "k": "Karakterli",
+   "v": "Full of character"
+  },
+  {
+   "k": "Birkaç dekor eklenebilir",
+   "v": "Could use a little decor"
+  },
+  {
+   "k": "Tarz",
+   "v": "Style"
+  },
+  {
+   "k": "monitör geride durmalı",
+   "v": "the monitor should sit further back"
+  },
+  {
+   "k": "monitör ortalanmalı",
+   "v": "the monitor should be centered"
+  },
+  {
+   "k": "klavye önde ve ortada olmalı",
+   "v": "the keyboard should be front and center"
+  },
+  {
+   "k": "mouse klavyenin yanında olmalı",
+   "v": "the mouse should be next to the keyboard"
+  },
+  {
+   "k": "koltuk masanın önünde olmalı",
+   "v": "the chair should be in front of the desk"
+  },
+  {
+   "k": "masa duvara paralel olmalı",
+   "v": "the desk should be parallel to the wall"
+  },
+  {
+   "k": "masa yok",
+   "v": "no desk"
+  },
+  {
+   "k": "Yerleşim",
+   "v": "Layout"
+  },
+  {
+   "k": "Ergonomik",
+   "v": "Ergonomic"
+  },
+  {
+   "k": "Kablo düzeni",
+   "v": "Cable management"
+  },
+  {
+   "k": "Tertemiz",
+   "v": "Spotless"
+  },
+  {
+   "k": "Kablolar görünüyor",
+   "v": "Cables are visible"
+  },
+  {
+   "k": "Bütçe",
+   "v": "Budget"
+  },
+  {
+   "k": "{0} altında",
+   "v": "{0} under budget"
+  },
+  {
+   "k": "{0} aşıldı",
+   "v": "{0} over budget"
+  },
+  {
+   "k": "Mağaza alanının dışında.",
+   "v": "Outside the shop area."
+  },
+  {
+   "k": "Kat farkının üzerine konamaz.",
+   "v": "It can't sit across a change in floor level."
+  },
+  {
+   "k": "Merdiveni kapatıyor.",
+   "v": "It blocks the stairs."
+  },
+  {
+   "k": "Duvara yaslanmalı (arka veya sağ duvar).",
+   "v": "It must be against a wall (back or right)."
+  },
+  {
+   "k": "Kapının önü açık kalmalı.",
+   "v": "Keep the entrance clear."
+  },
+  {
+   "k": "Yolu kapatıyor: müşteriler ulaşamaz.",
+   "v": "It blocks the way: customers can't get through."
+  },
+  {
+   "k": "{0} kaldırılamaz: mağazada en az bir tane olmalı.",
+   "v": "Can't remove this: {0}. The shop needs at least one."
+  },
+  {
+   "k": "Rafı düzenle",
+   "v": "Arrange shelf"
+  },
+  {
+   "k": "Rafa ürün yerleştir",
+   "v": "Put products on the shelf"
+  },
+  {
+   "k": "{0} ile ilgilen",
+   "v": "Serve {0}"
+  },
+  {
+   "k": "Kasa: yönetim paneli",
+   "v": "Till: management panel"
+  },
+  {
+   "k": "Tamir masası ({0} iş)",
+   "v": "Repair bench ({0} {0:|job|jobs})"
+  },
+  {
+   "k": "Tamir masası",
+   "v": "Repair bench"
+  },
+  {
+   "k": "PC toplama masası ({0} sipariş)",
+   "v": "PC building bench ({0} {0:|order|orders})"
+  },
+  {
+   "k": "PC toplama masası",
+   "v": "PC building bench"
+  },
+  {
+   "k": "Setup tasarım masası ({0} sipariş)",
+   "v": "Setup design table ({0} {0:|order|orders})"
+  },
+  {
+   "k": "Setup tasarım masası",
+   "v": "Setup design table"
+  },
+  {
+   "k": "Depo ve tedarik",
+   "v": "Storage and supplies"
+  },
+  {
+   "k": "Yönetim",
+   "v": "Manage"
+  },
+  {
+   "k": "İşler",
+   "v": "Jobs"
+  },
+  {
+   "k": "Dekorasyon",
+   "v": "Decorate"
+  },
+  {
+   "k": "Seviye {0}",
+   "v": "Level {0}"
+  },
+  {
+   "k": "İtibar {0:0}",
+   "v": "Reputation {0:0}"
+  },
+  {
+   "k": "Mağazayı aç",
+   "v": "Open the shop"
+  },
+  {
+   "k": "Erken kapat",
+   "v": "Close early"
+  },
+  {
+   "k": "Günü bitir",
+   "v": "End the day"
+  },
+  {
+   "k": "Müşteriler çıkıyor…",
+   "v": "Customers are leaving…"
+  },
+  {
+   "k": "Hazır, müşteri gelecek",
+   "v": "Ready, customer on the way"
+  },
+  {
+   "k": "Uzman ilgileniyor",
+   "v": "A technician is on it"
+  },
+  {
+   "k": "Gecikti!",
+   "v": "Late!"
+  },
+  {
+   "k": "Bugün teslim",
+   "v": "Due today"
+  },
+  {
+   "k": "{0} gün var",
+   "v": "{0} {0:|day|days} left"
+  },
+  {
+   "k": "+{0} iş daha",
+   "v": "+{0} more {0:|job|jobs}"
+  },
+  {
+   "k": "Hedefler",
+   "v": "Goals"
+  },
+  {
+   "k": "hafta",
+   "v": "week"
+  },
+  {
+   "k": "bugün",
+   "v": "today"
+  },
+  {
+   "k": "{0}. gün, {1}",
+   "v": "Day {0}, {1}"
+  },
+  {
+   "k": "ödeme yapacak",
+   "v": "wants to pay"
+  },
+  {
+   "k": "teslim alacak",
+   "v": "is picking up an order"
+  },
+  {
+   "k": "tamir için geldi",
+   "v": "needs a repair"
+  },
+  {
+   "k": "bilgisayar toplatacak",
+   "v": "wants a PC built"
+  },
+  {
+   "k": "setup istiyor",
+   "v": "wants a setup"
+  },
+  {
+   "k": "Kasada: {0}, {1}",
+   "v": "At the till: {0} {1}"
+  },
+  {
+   "k": "Geç",
+   "v": "Skip"
+  },
+  {
+   "k": "Adım {0}/{1}",
+   "v": "Step {0}/{1}"
+  },
+  {
+   "k": "Hoş geldin!",
+   "v": "Welcome!"
+  },
+  {
+   "k": "WASD ile mağazanda dolaş. Fare tekerleğiyle yakınlaş ve uzaklaş.",
+   "v": "Walk around your shop with WASD. Zoom in and out with the mouse wheel."
+  },
+  {
+   "k": "Rafları doldur",
+   "v": "Stock the shelves"
+  },
+  {
+   "k": "Arka duvardaki raflardan birine yaklaş ve E'ye bas. Depodaki ürünleri rafa yerleştir.",
+   "v": "Go to one of the shelves on the back wall and press E. Move products from storage to the shelf."
+  },
+  {
+   "k": "Kapıları aç",
+   "v": "Open the doors"
+  },
+  {
+   "k": "Hazırsan sol üstteki “Mağazayı aç” düğmesine bas. Müşteriler gelmeye başlar.",
+   "v": "When you're ready, press “Open the shop” at the top left. Customers will start to arrive."
+  },
+  {
+   "k": "İlk satış",
+   "v": "First sale"
+  },
+  {
+   "k": "Müşteri kasaya gelince tezgâha git, E'ye bas ve ürünleri okut.",
+   "v": "When a customer reaches the till, go to the counter, press E and scan the products."
+  },
+  {
+   "k": "Servis işi",
+   "v": "Repair job"
+  },
+  {
+   "k": "Tamir isteyen müşterinin bilgisayarını teslim al. Sonra sağdaki tamir masasında işi başlat.",
+   "v": "Accept a computer from a customer who needs a repair. Then start the job at the repair bench on the right."
+  },
+  {
+   "k": "Stok yenile",
+   "v": "Restock"
+  },
+  {
+   "k": "Yönetim (TAB) → Tedarik bölümünden sipariş ver. Ürünler depoya gelir, raflara sen yerleştirirsin.",
+   "v": "Order from Manage (TAB) → Suppliers. Products arrive in storage, and you put them on the shelves."
+  },
+  {
+   "k": "Günü tamamla",
+   "v": "Finish the day"
+  },
+  {
+   "k": "Saat 19.00'da mağaza kapanır. “Günü bitir” ile kazancını gör ve yeni güne geç.",
+   "v": "The shop closes at 19:00. Press “End the day” to see your earnings and start a new day."
+  },
+  {
+   "k": "Sürüm ",
+   "v": "Version "
+  },
+  {
+   "k": "PC Store & Tech Simulator",
+   "v": "PC Store & Tech Simulator"
+  },
+  {
+   "k": "Devam Et",
+   "v": "Continue"
+  },
+  {
+   "k": "{0} · {1}. gün · {2}",
+   "v": "{0} · Day {1} · {2}"
+  },
+  {
+   "k": "Yeni Oyun",
+   "v": "New Game"
+  },
+  {
+   "k": "Ayarlar",
+   "v": "Settings"
+  },
+  {
+   "k": "Oyundan Çık",
+   "v": "Quit Game"
+  },
+  {
+   "k": "Kayıt yuvası seç",
+   "v": "Choose a save slot"
+  },
+  {
+   "k": "Mağazanın adı",
+   "v": "Shop name"
+  },
+  {
+   "k": "Kayıt okunamadı",
+   "v": "Save could not be read"
+  },
+  {
+   "k": "Boş yuva",
+   "v": "Empty slot"
+  },
+  {
+   "k": "{0}. gün · Seviye {1} · {2} · {3}",
+   "v": "Day {0} · Level {1} · {2} · {3}"
+  },
+  {
+   "k": "Dosya bozuk ve yedeği de açılamıyor.",
+   "v": "The file is damaged and its backup can't be opened either."
+  },
+  {
+   "k": "Yeni bir mağaza aç",
+   "v": "Open a new shop"
+  },
+  {
+   "k": "Bu kayıt silinecek!",
+   "v": "This save will be deleted!"
+  },
+  {
+   "k": "Vazgeç",
+   "v": "Cancel"
+  },
+  {
+   "k": "Sil ve başla",
+   "v": "Delete and start"
+  },
+  {
+   "k": "Yükle",
+   "v": "Load"
+  },
+  {
+   "k": "Yeni oyun",
+   "v": "New game"
+  },
+  {
+   "k": "Kayıtlar bu bilgisayarda saklanır, internet gerekmez.",
+   "v": "Saves are kept on this computer, no internet needed."
+  },
+  {
+   "k": "Memnuniyet",
+   "v": "Satisfaction"
+  },
+  {
+   "k": "Bunları alacağım.",
+   "v": "I'll take these."
+  },
+  {
+   "k": "Satış kasası",
+   "v": "Checkout"
+  },
+  {
+   "k": "Okundu",
+   "v": "Scanned"
+  },
+  {
+   "k": "Okutmak için tıkla",
+   "v": "Click to scan"
+  },
+  {
+   "k": "İndirim",
+   "v": "Discount"
+  },
+  {
+   "k": "Yok",
+   "v": "None"
+  },
+  {
+   "k": "Bunu da öner",
+   "v": "Suggest this too"
+  },
+  {
+   "k": "Ara toplam",
+   "v": "Subtotal"
+  },
+  {
+   "k": "Toplam",
+   "v": "Total"
+  },
+  {
+   "k": "Bütün ürünler okundu.",
+   "v": "All products scanned."
+  },
+  {
+   "k": "{0}/{1} ürün okundu",
+   "v": "{0}/{1} scanned"
+  },
+  {
+   "k": "Hepsini okut",
+   "v": "Scan all"
+  },
+  {
+   "k": "Ödemeyi al",
+   "v": "Take payment"
+  },
+  {
+   "k": "Aslında işime yarar, onu da ekleyin.",
+   "v": "Actually I could use that, add it too."
+  },
+  {
+   "k": "Teşekkürler, şimdilik bu kadar.",
+   "v": "Thanks, that's all for now."
+  },
+  {
+   "k": "Yeni servis kaydı",
+   "v": "New repair ticket"
+  },
+  {
+   "k": "Bilgisayar siparişi",
+   "v": "PC order"
+  },
+  {
+   "k": "Setup siparişi",
+   "v": "Setup order"
+  },
+  {
+   "k": "Özel iş: daha yüksek itibar",
+   "v": "Special job: more reputation"
+  },
+  {
+   "k": "Reddet",
+   "v": "Decline"
+  },
+  {
+   "k": "Teslim al",
+   "v": "Accept"
+  },
+  {
+   "k": "Siparişi al",
+   "v": "Take the order"
+  },
+  {
+   "k": "Bilgisayar",
+   "v": "Computer"
+  },
+  {
+   "k": "Şikâyet",
+   "v": "Complaint"
+  },
+  {
+   "k": "Tahmini işçilik",
+   "v": "Estimated labor"
+  },
+  {
+   "k": "Tahmini parça",
+   "v": "Estimated parts"
+  },
+  {
+   "k": "Gerekmeyebilir",
+   "v": "May not be needed"
+  },
+  {
+   "k": "Kullanım",
+   "v": "Use"
+  },
+  {
+   "k": "İstenen performans",
+   "v": "Target performance"
+  },
+  {
+   "k": "{0} puan",
+   "v": "{0} points"
+  },
+  {
+   "k": "En az RAM",
+   "v": "Minimum RAM"
+  },
+  {
+   "k": "Tercih",
+   "v": "Preference"
+  },
+  {
+   "k": "RGB aydınlatma",
+   "v": "RGB lighting"
+  },
+  {
+   "k": "Renk",
+   "v": "Color"
+  },
+  {
+   "k": "İstenenler",
+   "v": "Requested"
+  },
+  {
+   "k": " (2 monitör)",
+   "v": " (2 monitors)"
+  },
+  {
+   "k": "Teslim",
+   "v": "Due"
+  },
+  {
+   "k": "Bugün",
+   "v": "Today"
+  },
+  {
+   "k": "{0}. gün ({1})",
+   "v": "Day {0} ({1})"
+  },
+  {
+   "k": "Uzmanda",
+   "v": "With technician"
+  },
+  {
+   "k": "Bekliyor",
+   "v": "Waiting"
+  },
+  {
+   "k": "Sürüyor",
+   "v": "In progress"
+  },
+  {
+   "k": "Teslime hazır",
+   "v": "Ready for pickup"
+  },
+  {
+   "k": "Teslim edildi",
+   "v": "Delivered"
+  },
+  {
+   "k": "İptal",
+   "v": "Cancelled"
+  },
+  {
+   "k": "Teslimat",
+   "v": "Pickup"
+  },
+  {
+   "k": "İş kalitesi: {0}/100",
+   "v": "Work quality: {0}/100"
+  },
+  {
+   "k": "Ücret",
+   "v": "Fee"
+  },
+  {
+   "k": "Ürünler",
+   "v": "Products"
+  },
+  {
+   "k": "Parçalar",
+   "v": "Parts"
+  },
+  {
+   "k": "Adet",
+   "v": "Quantity"
+  },
+  {
+   "k": "Müşteri işi yetersiz buldu, ücretin %75'ini ödeyecek.",
+   "v": "The customer isn't satisfied and will pay 75% of the price."
+  },
+  {
+   "k": "Teslim et ve ödemeyi al",
+   "v": "Hand over and take payment"
+  },
+  {
+   "k": "Müşteri sorusu",
+   "v": "Customer question"
+  },
+  {
+   "k": "Fiyatına göre çok iyi bir seçim.",
+   "v": "A very good choice for the price."
+  },
+  {
+   "k": "Temel ihtiyaçları rahat karşılar.",
+   "v": "It covers the basics comfortably."
+  },
+  {
+   "k": "Açıklama için teşekkürler, aklıma yattı.",
+   "v": "Thanks for explaining, that makes sense."
+  },
+  {
+   "k": "Bu gördüğünüz en iyi ürün, düşünmeden alın!",
+   "v": "It's the best product you'll ever see, just buy it!"
+  },
+  {
+   "k": "Bu kadar güveniyorsanız bir bakayım.",
+   "v": "If you're that sure, I'll take a look."
+  },
+  {
+   "k": "Hmm, biraz abarttınız sanki.",
+   "v": "Hmm, you may be exaggerating a little."
+  },
+  {
+   "k": "Bütçeniz neyse söyleyin, ona göre en mantıklısını seçelim.",
+   "v": "Tell me your budget and we'll pick the most sensible one."
+  },
+  {
+   "k": "Nasıl kullanacağınızı anlatın, doğru ürünü birlikte bulalım.",
+   "v": "Tell me how you'll use it and we'll find the right one."
+  },
+  {
+   "k": "Çok ilgilisiniz, sağ olun.",
+   "v": "You're very helpful, thank you."
+  },
+  {
+   "k": "Tamam",
+   "v": "OK"
+  },
+  {
+   "k": "Son 7 gün",
+   "v": "Last 7 days"
+  },
+  {
+   "k": "Gelir",
+   "v": "Income"
+  },
+  {
+   "k": "Gider",
+   "v": "Expenses"
+  },
+  {
+   "k": "Net nakit",
+   "v": "Net cash"
+  },
+  {
+   "k": "Satışların maliyeti",
+   "v": "Cost of goods sold"
+  },
+  {
+   "k": "Net nakit, günlere göre",
+   "v": "Net cash by day"
+  },
+  {
+   "k": "Sabit günlük giderler",
+   "v": "Fixed daily expenses"
+  },
+  {
+   "k": "Gelirler",
+   "v": "Income"
+  },
+  {
+   "k": "Giderler",
+   "v": "Expenses"
+  },
+  {
+   "k": "Henüz gelir yok.",
+   "v": "No income yet."
+  },
+  {
+   "k": "Henüz gider yok.",
+   "v": "No expenses yet."
+  },
+  {
+   "k": "{0}. gün tamamlandı",
+   "v": "Day {0} complete"
+  },
+  {
+   "k": "Net kazanç",
+   "v": "Net profit"
+  },
+  {
+   "k": "Müşteri",
+   "v": "Customers"
+  },
+  {
+   "k": "Satılan ürün",
+   "v": "Products sold"
+  },
+  {
+   "k": "Teslim edilen iş",
+   "v": "Jobs delivered"
+  },
+  {
+   "k": "İtibar",
+   "v": "Reputation"
+  },
+  {
+   "k": "Notlar",
+   "v": "Notes"
+  },
+  {
+   "k": "Esnaf dayanışması devreye girdi: {0} destek aldın, geri ödemesi yok.",
+   "v": "Local shops chipped in: you received {0} in support, no need to pay it back."
+  },
+  {
+   "k": "{0} müşteri eli boş ayrıldı. Rafları dolu tut, kasada bekletme.",
+   "v": "{0} {0:|customer|customers} left empty-handed. Keep shelves full and don't make people wait at the till."
+  },
+  {
+   "k": "Bugün harcama gelirden fazla. Stok alımıysa sorun değil, satıldıkça geri döner.",
+   "v": "You spent more than you earned today. If it was for stock, no worries, it comes back as you sell."
+  },
+  {
+   "k": "Yarın teslimi olan {0} iş var: {1}.",
+   "v": "{0} {0:|job is|jobs are} due by tomorrow: {1}."
+  },
+  {
+   "k": "Her şey yolunda, eline sağlık!",
+   "v": "Everything is going well, nice work!"
+  },
+  {
+   "k": "Kasa: {0}",
+   "v": "Cash: {0}"
+  },
+  {
+   "k": "Yeni güne başla",
+   "v": "Start new day"
+  },
+  {
+   "k": "Özet",
+   "v": "Overview"
+  },
+  {
+   "k": "Ürün kataloğu",
+   "v": "Product catalog"
+  },
+  {
+   "k": "Stok yönetimi",
+   "v": "Stock"
+  },
+  {
+   "k": "Tedarikçiler",
+   "v": "Suppliers"
+  },
+  {
+   "k": "Servis ve siparişler",
+   "v": "Repairs and orders"
+  },
+  {
+   "k": "Geliştirmeler",
+   "v": "Upgrades"
+  },
+  {
+   "k": "Finansal raporlar",
+   "v": "Finances"
+  },
+  {
+   "k": "Personel",
+   "v": "Staff"
+  },
+  {
+   "k": "Mağaza ve dekorasyon",
+   "v": "Shop and decor"
+  },
+  {
+   "k": "Bugünkü gelir",
+   "v": "Income today"
+  },
+  {
+   "k": "Bugünkü gider",
+   "v": "Expenses today"
+  },
+  {
+   "k": "Prestij",
+   "v": "Prestige"
+  },
+  {
+   "k": "Haftalık",
+   "v": "Weekly"
+  },
+  {
+   "k": "Günlük",
+   "v": "Daily"
+  },
+  {
+   "k": " · Ödül {0} + {1} tecrübe",
+   "v": " · Reward {0} + {1} XP"
+  },
+  {
+   "k": "Etkinlik",
+   "v": "Event"
+  },
+  {
+   "k": "Şu an etkinlik yok. Birkaç günde bir festival, kampanya ya da özel sipariş gelir.",
+   "v": "No event right now. Every few days there's a festival, a sale or a special order."
+  },
+  {
+   "k": "{0}. gün sonunda bitiyor",
+   "v": "Ends after day {0}"
+  },
+  {
+   "k": "Müşteri yorumları",
+   "v": "Customer reviews"
+  },
+  {
+   "k": "Henüz yorum yok.",
+   "v": "No reviews yet."
+  },
+  {
+   "k": "{0}. gün",
+   "v": "Day {0}"
+  },
+  {
+   "k": "Tümü",
+   "v": "All"
+  },
+  {
+   "k": "{0}. gün çıkıyor",
+   "v": "Out on day {0}"
+  },
+  {
+   "k": "Premium tedarikçi gerekli",
+   "v": "Needs premium supplier"
+  },
+  {
+   "k": "Çok istenen",
+   "v": "High demand"
+  },
+  {
+   "k": "İyi talep",
+   "v": "Good demand"
+  },
+  {
+   "k": "Az talep",
+   "v": "Low demand"
+  },
+  {
+   "k": "Alış ",
+   "v": "Cost "
+  },
+  {
+   "k": "Yeni çıktı",
+   "v": "New"
+  },
+  {
+   "k": "Depo",
+   "v": "Storage"
+  },
+  {
+   "k": "{0}/{1} birim",
+   "v": "{0}/{1} units"
+  },
+  {
+   "k": "Yolda",
+   "v": "On the way"
+  },
+  {
+   "k": "{0} birim",
+   "v": "{0} units"
+  },
+  {
+   "k": "Bütün rafları doldur",
+   "v": "Fill all shelves"
+  },
+  {
+   "k": "{0} ürün raflara yerleştirildi.",
+   "v": "{0} {0:|product|products} placed on the shelves."
+  },
+  {
+   "k": "Raflara konacak ürün yok.",
+   "v": "There's nothing to put on the shelves."
+  },
+  {
+   "k": "Ürün",
+   "v": "Product"
+  },
+  {
+   "k": "Raf",
+   "v": "Shelf"
+  },
+  {
+   "k": "Satış fiyatı",
+   "v": "Sale price"
+  },
+  {
+   "k": "Alıcı ilgisi",
+   "v": "Buyer interest"
+  },
+  {
+   "k": "Alış {0} · Piyasa {1}",
+   "v": "Cost {0} · Market {1}"
+  },
+  {
+   "k": "Stokta ürün yok. Tedarikçiler sekmesinden sipariş ver.",
+   "v": "No products in stock. Order from the Suppliers tab."
+  },
+  {
+   "k": "Mağaza seviyesi {0} ile açılır",
+   "v": "Unlocks at shop level {0}"
+  },
+  {
+   "k": "Kargo {0} · {1} · Hasar %{2:0}",
+   "v": "Shipping {0} · {1} · Damage {2:0}%"
+  },
+  {
+   "k": "~{0:0.#} saat",
+   "v": "~{0:0.#} h"
+  },
+  {
+   "k": "ertesi sabah",
+   "v": "next morning"
+  },
+  {
+   "k": "Elinde {0}",
+   "v": "You have {0}"
+  },
+  {
+   "k": "Birim kâr ~{0}",
+   "v": "Unit profit ~{0}"
+  },
+  {
+   "k": "Sipariş sepeti",
+   "v": "Order cart"
+  },
+  {
+   "k": "Ürünlerdeki + ile sepete ekle.",
+   "v": "Add products with their + button."
+  },
+  {
+   "k": "Depo yeri",
+   "v": "Storage space"
+  },
+  {
+   "k": "{0} / {1} boş",
+   "v": "{0} / {1} free"
+  },
+  {
+   "k": "Kargo",
+   "v": "Shipping"
+  },
+  {
+   "k": "Sipariş ver",
+   "v": "Place order"
+  },
+  {
+   "k": "Sepeti boşalt",
+   "v": "Empty cart"
+  },
+  {
+   "k": "Bugün ~{0}",
+   "v": "Today ~{0}"
+  },
+  {
+   "k": "Yarın sabah",
+   "v": "Tomorrow morning"
+  },
+  {
+   "k": "{0} ürün",
+   "v": "{0} {0:|product|products}"
+  },
+  {
+   "k": "Hepsi",
+   "v": "All"
+  },
+  {
+   "k": "Servis işleri",
+   "v": "Repairs"
+  },
+  {
+   "k": "PC siparişleri",
+   "v": "PC orders"
+  },
+  {
+   "k": "Setup siparişleri",
+   "v": "Setup orders"
+  },
+  {
+   "k": "Açık iş yok. Müşteriler kasada tamir ve sipariş bırakır.",
+   "v": "No open jobs. Customers leave repairs and orders at the till."
+  },
+  {
+   "k": "Tamamlanan: {0} tamir · {1} bilgisayar · {2} setup",
+   "v": "Completed: {0} {0:|repair|repairs} · {1} {1:|PC|PCs} · {2} {2:|setup|setups}"
+  },
+  {
+   "k": "Teslim tarihi geçti",
+   "v": "Past the due date"
+  },
+  {
+   "k": "Uzman çalışıyor (%{0:0})",
+   "v": "Technician working ({0:0}%)"
+  },
+  {
+   "k": "Uygun masa yok",
+   "v": "No suitable bench"
+  },
+  {
+   "k": "İşi iptal et",
+   "v": "Cancel job"
+  },
+  {
+   "k": "İş iptal edilsin mi?",
+   "v": "Cancel this job?"
+  },
+  {
+   "k": "{0} memnun kalmaz ve itibarın düşer. Alınmış yeni parçalar depoya döner.",
+   "v": "{0} won't be happy and your reputation will drop. New parts you bought go back to storage."
+  },
+  {
+   "k": "Devam et",
+   "v": "Continue"
+  },
+  {
+   "k": "Başla",
+   "v": "Start"
+  },
+  {
+   "k": "Bekleyen tamir yok. Müşteriler bilgisayarını kasada bırakır.",
+   "v": "No repairs waiting. Customers leave their computers at the till."
+  },
+  {
+   "k": "Bekleyen PC siparişi yok. Siparişler kasada alınır.",
+   "v": "No PC orders waiting. Orders are taken at the till."
+  },
+  {
+   "k": "Bekleyen setup siparişi yok. Siparişler kasada alınır.",
+   "v": "No setup orders waiting. Orders are taken at the till."
+  },
+  {
+   "k": "Yetenekler",
+   "v": "Skills"
+  },
+  {
+   "k": "Mağaza genişletme",
+   "v": "Shop expansion"
+  },
+  {
+   "k": "Oyuncu seviyesi {0}",
+   "v": "Player level {0}"
+  },
+  {
+   "k": "{0} yetenek puanı",
+   "v": "{0} skill {0:|point|points}"
+  },
+  {
+   "k": "Beceriler işi yaptıkça kendiliğinden de gelişir.",
+   "v": "Skills also improve on their own as you work."
+  },
+  {
+   "k": "Teknik",
+   "v": "Technical"
+  },
+  {
+   "k": "Ticari",
+   "v": "Business"
+  },
+  {
+   "k": "Satın al",
+   "v": "Buy"
+  },
+  {
+   "k": " · Depo +{0}",
+   "v": " · Storage +{0}"
+  },
+  {
+   "k": " · Müşteri +%{0:0}",
+   "v": " · Customers +{0:0}%"
+  },
+  {
+   "k": " · Prestij +{0} · Kira +{1}/gün",
+   "v": " · Prestige +{0} · Rent +{1}/day"
+  },
+  {
+   "k": "Alanı aç",
+   "v": "Unlock area"
+  },
+  {
+   "k": "Kadro",
+   "v": "Team"
+  },
+  {
+   "k": "Günlük maaş",
+   "v": "Daily salaries"
+  },
+  {
+   "k": "Çalışanlar mağaza seviyesi {0} ile açılır. O zamana kadar bütün işler sende!",
+   "v": "Staff unlock at shop level {0}. Until then, everything is up to you!"
+  },
+  {
+   "k": "Ekibin",
+   "v": "Your team"
+  },
+  {
+   "k": "Şu an: ",
+   "v": "Now: "
+  },
+  {
+   "k": "Gelişim {0:0}/{1}",
+   "v": "Progress {0:0}/{1}"
+  },
+  {
+   "k": "En üst beceri",
+   "v": "Top skill"
+  },
+  {
+   "k": "İşten çıkar",
+   "v": "Let go"
+  },
+  {
+   "k": "İşten çıkarılsın mı?",
+   "v": "Let this person go?"
+  },
+  {
+   "k": "{0} ekipten ayrılacak.",
+   "v": "{0} will leave the team."
+  },
+  {
+   "k": "Çıkar",
+   "v": "Let go"
+  },
+  {
+   "k": "Henüz çalışan yok.",
+   "v": "No staff yet."
+  },
+  {
+   "k": "Otomatik stok yenileme",
+   "v": "Automatic restocking"
+  },
+  {
+   "k": "Yönetici gün sonunda kasanın en çok üçte biriyle eksikleri sipariş eder.",
+   "v": "At the end of the day the manager orders what's missing, using up to a third of your cash."
+  },
+  {
+   "k": "Açık",
+   "v": "On"
+  },
+  {
+   "k": "Kapalı",
+   "v": "Off"
+  },
+  {
+   "k": "Adaylar",
+   "v": "Candidates"
+  },
+  {
+   "k": "İşe al",
+   "v": "Hire"
+  },
+  {
+   "k": "/gün",
+   "v": "/day"
+  },
+  {
+   "k": "Mobilyaları sürükle, R ile döndür, yeni raf ve süsler al.",
+   "v": "Drag furniture, rotate it with R, and buy new shelves and decorations."
+  },
+  {
+   "k": "Dekorasyon modunu aç",
+   "v": "Open decoration mode"
+  },
+  {
+   "k": "Zemin kaplaması",
+   "v": "Flooring"
+  },
+  {
+   "k": "Duvar rengi",
+   "v": "Wall color"
+  },
+  {
+   "k": "Çalışma saatleri",
+   "v": "Opening hours"
+  },
+  {
+   "k": "Açılış",
+   "v": "Opens"
+  },
+  {
+   "k": "Kapanış",
+   "v": "Closes"
+  },
+  {
+   "k": "Uzun gün daha çok müşteri demektir.",
+   "v": "A longer day means more customers."
+  },
+  {
+   "k": "Kampanya",
+   "v": "Sales campaign"
+  },
+  {
+   "k": "Seçilen gruptaki bütün ürünler indirime girer, mağazaya daha çok müşteri gelir.",
+   "v": "All products in the chosen group go on sale and more customers visit."
+  },
+  {
+   "k": "Süre",
+   "v": "Duration"
+  },
+  {
+   "k": "{0} gün",
+   "v": "{0} {0:|day|days}"
+  },
+  {
+   "k": "Kampanyayı başlat",
+   "v": "Start campaign"
+  },
+  {
+   "k": "{0}. güne kadar",
+   "v": "until day {0}"
+  },
+  {
+   "k": "Parça seçimi",
+   "v": "Choose parts"
+  },
+  {
+   "k": "Bu bütçeye uygun öneri çıkmadı, parçaları elle seç.",
+   "v": "No suggestion fits this budget, choose the parts yourself."
+  },
+  {
+   "k": "İsteğe bağlı",
+   "v": "Optional"
+  },
+  {
+   "k": "Seçilmedi",
+   "v": "Not selected"
+  },
+  {
+   "k": "RGB",
+   "v": "RGB"
+  },
+  {
+   "k": "Depoda {0}",
+   "v": "{0} in storage"
+  },
+  {
+   "k": "Kurye ile gelir (+%12 maliyet)",
+   "v": "Comes by courier (+12% cost)"
+  },
+  {
+   "k": "{0} uyumsuz parça gizli.",
+   "v": "{0} incompatible {0:|part|parts} hidden."
+  },
+  {
+   "k": "Beklenen performans",
+   "v": "Expected performance"
+  },
+  {
+   "k": "Toplama ücretin",
+   "v": "Your building fee"
+  },
+  {
+   "k": "{0} GB / en az {1} GB",
+   "v": "{0} GB / min {1} GB"
+  },
+  {
+   "k": "Tahmini güç",
+   "v": "Estimated power"
+  },
+  {
+   "k": "{0}W, önerilen {1}W",
+   "v": "{0}W, recommended {1}W"
+  },
+  {
+   "k": "Müşteri RGB istemişti.",
+   "v": "The customer wanted RGB."
+  },
+  {
+   "k": "Bütün parçalar uyumlu.",
+   "v": "All parts are compatible."
+  },
+  {
+   "k": "Uyumsuzları göster",
+   "v": "Show incompatible"
+  },
+  {
+   "k": "Uyumsuzları gizle",
+   "v": "Hide incompatible"
+  },
+  {
+   "k": "Öneri al",
+   "v": "Get suggestion"
+  },
+  {
+   "k": "Montaja başla",
+   "v": "Start assembly"
+  },
+  {
+   "k": "Eksik parça var",
+   "v": "Parts are missing"
+  },
+  {
+   "k": "Uyumsuz parça var",
+   "v": "Some parts are incompatible"
+  },
+  {
+   "k": "Tükendi: ",
+   "v": "Sold out: "
+  },
+  {
+   "k": "Boş göz",
+   "v": "Empty spot"
+  },
+  {
+   "k": "{0}. göz",
+   "v": "Spot {0}"
+  },
+  {
+   "k": "Bu gözü depoya boşalt",
+   "v": "Return this spot to storage"
+  },
+  {
+   "k": "Depodaki uygun ürünler",
+   "v": "Suitable products in storage"
+  },
+  {
+   "k": "Depoda {0} · {1}",
+   "v": "{0} in storage · {1}"
+  },
+  {
+   "k": "Bu rafa uygun ürün depoda yok. Tedarikçilerden sipariş ver.",
+   "v": "Nothing in storage fits this shelf. Order from the suppliers."
+  },
+  {
+   "k": "Depo {0}/{1} birim",
+   "v": "Storage {0}/{1} units"
+  },
+  {
+   "k": "Otomatik doldur",
+   "v": "Auto-fill"
+  },
+  {
+   "k": "Boş göz yok. Önce bir gözü boşalt.",
+   "v": "No empty spot. Clear one first."
+  },
+  {
+   "k": "Tezgâhtan ayrıl",
+   "v": "Leave the bench"
+  },
+  {
+   "k": "Yaptığın her şey kaydedilir, işe sonra kaldığın yerden devam edebilirsin.",
+   "v": "Everything you've done is saved. You can pick up where you left off."
+  },
+  {
+   "k": "Ayrıl",
+   "v": "Leave"
+  },
+  {
+   "k": "Macun miktarı",
+   "v": "Paste amount"
+  },
+  {
+   "k": "Ölçülü şırınga: yeşil alan kesin sınırdır.",
+   "v": "Measured syringe: the green area is the exact limit."
+  },
+  {
+   "k": "Yeşil alana kadar sür.",
+   "v": "Apply until the green area."
+  },
+  {
+   "k": "Bilgisayarı kapat",
+   "v": "Turn off the computer"
+  },
+  {
+   "k": "Çalıştır ve test et",
+   "v": "Turn on and test"
+  },
+  {
+   "k": "Teslime hazırla",
+   "v": "Finish the job"
+  },
+  {
+   "k": "Servis kaydı",
+   "v": "Repair ticket"
+  },
+  {
+   "k": "Yapılacak",
+   "v": "To do"
+  },
+  {
+   "k": "Teşhis",
+   "v": "Diagnosis"
+  },
+  {
+   "k": "Parça",
+   "v": "Parts"
+  },
+  {
+   "k": "Test",
+   "v": "Test"
+  },
+  {
+   "k": "Toz durumu",
+   "v": "Dust level"
+  },
+  {
+   "k": "Bilgisayarı çalıştır, belirtilere bak, şüpheli parçayı ölç; sonra arızayı seç. Yanlış teşhis puan düşürür.",
+   "v": "Turn on the computer, look at the symptoms and measure suspicious parts; then pick the fault. A wrong diagnosis costs points."
+  },
+  {
+   "k": "Doğru teşhis! Şimdi sorunu gider.",
+   "v": "Correct diagnosis! Now fix the problem."
+  },
+  {
+   "k": "Belirtiler bununla uyuşmuyor, tekrar bak.",
+   "v": "The symptoms don't match that, look again."
+  },
+  {
+   "k": "Seçtiğin parça tezgâha gelir. Depoda yoksa kurye %12 farkla getirir.",
+   "v": "The part you choose comes to the bench. If it's not in storage, a courier brings it for 12% more."
+  },
+  {
+   "k": "Kurye {0}",
+   "v": "Courier {0}"
+  },
+  {
+   "k": "{0} tezgâhta. Yuvasına sürükle.",
+   "v": "{0} is on the bench. Drag it to its slot."
+  },
+  {
+   "k": "Müşteriye yansıyan parça",
+   "v": "Parts charged to customer"
+  },
+  {
+   "k": "Henüz test yapılmadı. “Çalıştır ve test et” ile bilgisayarı aç.",
+   "v": "Not tested yet. Turn the computer on with “Turn on and test”."
+  },
+  {
+   "k": "Sorun bulunmadı",
+   "v": "No problems found"
+  },
+  {
+   "k": "Açıldı, sorun var",
+   "v": "It starts, but has a problem"
+  },
+  {
+   "k": "Muhtemel neden: ",
+   "v": "Likely cause: "
+  },
+  {
+   "k": "İşlemci sıcaklığı",
+   "v": "CPU temperature"
+  },
+  {
+   "k": "Ekran kartı sıcaklığı",
+   "v": "GPU temperature"
+  },
+  {
+   "k": ", çift kanal",
+   "v": ", dual channel"
+  },
+  {
+   "k": ", tek kanal",
+   "v": ", single channel"
+  },
+  {
+   "k": "Güç",
+   "v": "Power"
+  },
+  {
+   "k": "Oyun puanı",
+   "v": "Gaming score"
+  },
+  {
+   "k": "İş puanı",
+   "v": "Work score"
+  },
+  {
+   "k": "Yazılım servisi",
+   "v": "Software service"
+  },
+  {
+   "k": "Kapağın vidalarını sıkmadan teslim olmaz.",
+   "v": "You can't hand it over before tightening the panel screws."
+  },
+  {
+   "k": "Kasa kapağı açık. Kapat ve vidala.",
+   "v": "The side panel is open. Close it and screw it on."
+  },
+  {
+   "k": "Bildirilen arıza hâlâ duruyor!",
+   "v": "The reported fault is still there!"
+  },
+  {
+   "k": "{0} · Bütçe {1}",
+   "v": "{0} · Budget {1}"
+  },
+  {
+   "k": "Çalıştır ve benchmark yap",
+   "v": "Turn on and benchmark"
+  },
+  {
+   "k": "Sıradaki adım",
+   "v": "Next step"
+  },
+  {
+   "k": ": tamam",
+   "v": ": done"
+  },
+  {
+   "k": ": vida bekliyor",
+   "v": ": needs screws"
+  },
+  {
+   "k": ": kablo bekliyor",
+   "v": ": needs cable"
+  },
+  {
+   "k": "Tezgâhta, sürükle",
+   "v": "On the bench, drag it"
+  },
+  {
+   "k": "Kabloları topla",
+   "v": "Tidy cables"
+  },
+  {
+   "k": "Kapak açıkken yapılır",
+   "v": "Only with the panel open"
+  },
+  {
+   "k": "Önce kabloları bağla",
+   "v": "Connect the cables first"
+  },
+  {
+   "k": "Son test raporu",
+   "v": "Latest test report"
+  },
+  {
+   "k": "Teslimden önce kapağı kapatıp vidalarını sık.",
+   "v": "Close the side panel and tighten its screws before handing over."
+  },
+  {
+   "k": "Bilgisayar açılmıyor!",
+   "v": "The computer won't start!"
+  },
+  {
+   "k": "Setup hazır mı?",
+   "v": "Is the setup ready?"
+  },
+  {
+   "k": "Puan {0}/100. Eksik ürünler için {1} harcanacak, müşteri {2} ödeyecek.",
+   "v": "Score {0}/100. Missing products will cost {1}, the customer will pay {2}."
+  },
+  {
+   "k": "Sade",
+   "v": "Simple"
+  },
+  {
+   "k": "Değerlendirme",
+   "v": "Rating"
+  },
+  {
+   "k": " · RGB",
+   "v": " · RGB"
+  },
+  {
+   "k": " · Depoda {0}",
+   "v": " · {0} in storage"
+  },
+  {
+   "k": "Uygun boş yer bulunamadı.",
+   "v": "No suitable free spot found."
+  },
+  {
+   "k": "Kartı odaya sürükle. Sağ tuşla kamerayı çevir.",
+   "v": "Drag a card into the room. Turn the camera with the right mouse button."
+  },
+  {
+   "k": "Döndür (R)",
+   "v": "Rotate (R)"
+  },
+  {
+   "k": "Kaldır (X)",
+   "v": "Remove (X)"
+  },
+  {
+   "k": "Kablolar tertemiz",
+   "v": "Cables are spotless"
+  },
+  {
+   "k": "Görünümü sıfırla",
+   "v": "Reset view"
+  },
+  {
+   "k": "Mola",
+   "v": "Paused"
+  },
+  {
+   "k": "Kaydet",
+   "v": "Save"
+  },
+  {
+   "k": "Kontroller",
+   "v": "Controls"
+  },
+  {
+   "k": "Ana menüye dön",
+   "v": "Back to main menu"
+  },
+  {
+   "k": "Oyundan çık",
+   "v": "Quit game"
+  },
+  {
+   "k": "Yürü",
+   "v": "Walk"
+  },
+  {
+   "k": "Fare tekerleği",
+   "v": "Mouse wheel"
+  },
+  {
+   "k": "Yakınlaş / uzaklaş",
+   "v": "Zoom in / out"
+  },
+  {
+   "k": "E veya sol tık",
+   "v": "E or left click"
+  },
+  {
+   "k": "Yönetim paneli",
+   "v": "Management panel"
+  },
+  {
+   "k": "Mobilya ya da ürünü döndür",
+   "v": "Rotate furniture or product"
+  },
+  {
+   "k": "X veya Delete",
+   "v": "X or Delete"
+  },
+  {
+   "k": "Seçili nesneyi kaldır",
+   "v": "Remove selected item"
+  },
+  {
+   "k": "Sağ tık + sürükle",
+   "v": "Right click + drag"
+  },
+  {
+   "k": "Tezgâhta kamerayı çevir",
+   "v": "Turn the camera at the bench"
+  },
+  {
+   "k": "Geri / duraklat",
+   "v": "Back / pause"
+  },
+  {
+   "k": "Dil",
+   "v": "Language"
+  },
+  {
+   "k": "Oyunun dili",
+   "v": "Game language"
+  },
+  {
+   "k": "Görüntü",
+   "v": "Display"
+  },
+  {
+   "k": "Çözünürlük",
+   "v": "Resolution"
+  },
+  {
+   "k": "Ekran modu",
+   "v": "Screen mode"
+  },
+  {
+   "k": "Görüntüyü uygula",
+   "v": "Apply display settings"
+  },
+  {
+   "k": "Grafik kalitesi",
+   "v": "Graphics quality"
+  },
+  {
+   "k": "Kare hızı sınırı",
+   "v": "Frame rate limit"
+  },
+  {
+   "k": "Sınırsız",
+   "v": "Unlimited"
+  },
+  {
+   "k": "Dikey eşitleme",
+   "v": "Vertical sync"
+  },
+  {
+   "k": "Ses",
+   "v": "Sound"
+  },
+  {
+   "k": "Ana ses",
+   "v": "Master volume"
+  },
+  {
+   "k": "Müzik",
+   "v": "Music"
+  },
+  {
+   "k": "Efektler",
+   "v": "Effects"
+  },
+  {
+   "k": "Kayıtlar",
+   "v": "Saves"
+  },
+  {
+   "k": "Oyunun kayıtları bu bilgisayarda saklanır.",
+   "v": "Your saves are kept on this computer."
+  },
+  {
+   "k": "Klasörü aç",
+   "v": "Open folder"
+  },
+  {
+   "k": "Raf ve vitrin",
+   "v": "Shelves and displays"
+  },
+  {
+   "k": "Tezgâh ve masa",
+   "v": "Counters and benches"
+  },
+  {
+   "k": "Dekor",
+   "v": "Decor"
+  },
+  {
+   "k": "Halı",
+   "v": "Rugs"
+  },
+  {
+   "k": "Duvar",
+   "v": "Wall"
+  },
+  {
+   "k": "{0}: yerleştirmek için tıkla",
+   "v": "{0}: click to place"
+  },
+  {
+   "k": "R döndür · Sağ tık bırak",
+   "v": "R rotate · Right click drop"
+  },
+  {
+   "k": "Taşı",
+   "v": "Move"
+  },
+  {
+   "k": "Depoya kaldır",
+   "v": "Send to storage"
+  },
+  {
+   "k": "Bir mobilyayı sürükle ya da aşağıdan yenisini seç. WASD ile kamerayı gezdir.",
+   "v": "Drag a piece of furniture or pick a new one below. Move the camera with WASD."
+  },
+  {
+   "k": "Prestij {0}",
+   "v": "Prestige {0}"
+  },
+  {
+   "k": "Bitti",
+   "v": "Done"
+  },
+  {
+   "k": "Prestij +{0}",
+   "v": "Prestige +{0}"
+  },
+  {
+   "k": "Benchmark",
+   "v": "Benchmark"
+  },
+  {
+   "k": "Açılış testi",
+   "v": "Startup test"
+  },
+  {
+   "k": "İşlemci: ",
+   "v": "Processor: "
+  },
+  {
+   "k": "Bellek: {0} GB",
+   "v": "Memory: {0} GB"
+  },
+  {
+   "k": "Görüntü: ",
+   "v": "Graphics: "
+  },
+  {
+   "k": "Dahili grafik",
+   "v": "Integrated graphics"
+  },
+  {
+   "k": "Disk: ",
+   "v": "Drive: "
+  },
+  {
+   "k": "bulunamadı",
+   "v": "not found"
+  },
+  {
+   "k": "Sistem yükleniyor…",
+   "v": "Loading system…"
+  },
+  {
+   "k": "Masaüstü hazır.",
+   "v": "Desktop ready."
+  },
+  {
+   "k": "Isı testi çalışıyor…",
+   "v": "Running heat test…"
+  },
+  {
+   "k": "İşlemci {0}°C",
+   "v": "Processor {0}°C"
+  },
+  {
+   "k": ", ekran kartı {0}°C",
+   "v": ", graphics card {0}°C"
+  },
+  {
+   "k": "Oyun testi çalışıyor…",
+   "v": "Running gaming test…"
+  },
+  {
+   "k": "İş testi çalışıyor…",
+   "v": "Running work test…"
+  },
+  {
+   "k": "Bütün testler geçti.",
+   "v": "All tests passed."
+  },
+  {
+   "k": "Kapat",
+   "v": "Close"
+  },
+  {
+   "k": "1080p {0} FPS   ·   1440p {1} FPS   ·   4K {2} FPS",
+   "v": "1080p {0} FPS   ·   1440p {1} FPS   ·   4K {2} FPS"
+  },
+  {
+   "k": "{0}: {1:0} puan, istenen {2}. ",
+   "v": "{0}: {1:0} points, wanted {2}. "
+  },
+  {
+   "k": "Hedef tamam!",
+   "v": "Goal reached!"
+  },
+  {
+   "k": "Hedefin altında.",
+   "v": "Below target."
+  },
+  {
+   "k": "Yüklü uygulamalar: şüpheli olanları kaldır. Gerekli bir uygulamayı silmeye kalkmak puan düşürür.",
+   "v": "Installed apps: remove the suspicious ones. Trying to delete a necessary app costs points."
+  },
+  {
+   "k": "İşlemci kullanımı %{0}",
+   "v": "CPU usage {0}%"
+  },
+  {
+   "k": "Kaldır",
+   "v": "Remove"
+  },
+  {
+   "k": "{0} kaldırıldı.",
+   "v": "{0} removed."
+  },
+  {
+   "k": "{0} gerekli bir uygulama, kaldırılmadı.",
+   "v": "{0} is a necessary app and wasn't removed."
+  },
+  {
+   "k": "Sürücüler güncelleniyor…",
+   "v": "Updating drivers…"
+  },
+  {
+   "k": "Sistem temiz ve güncel.",
+   "v": "The system is clean and up to date."
+  },
+  {
+   "k": "{0} şüpheli uygulama kaldı.",
+   "v": "{0} suspicious {0:|app|apps} left."
+  },
+  {
+   "k": " Sürücüler eski.",
+   "v": " Drivers are outdated."
+  },
+  {
+   "k": "Sürücüleri güncelle",
+   "v": "Update drivers"
+  },
+  {
+   "k": "Sürücüler güncel",
+   "v": "Drivers are up to date"
+  },
+  {
+   "k": "Teslim öncesi kontrol",
+   "v": "Pre-delivery check"
+  },
+  {
+   "k": "Teşhis işaretlenmedi ya da yanlış (-18 puan).",
+   "v": "Diagnosis missing or wrong (-18 points)."
+  },
+  {
+   "k": "İşçilik",
+   "v": "Labor"
+  },
+  {
+   "k": "Müşterinin bütçesi",
+   "v": "Customer's budget"
+  },
+  {
+   "k": "Çalışmaya devam et",
+   "v": "Keep working"
+  },
+  {
+   "k": "Kaydedildi",
+   "v": "Saved"
+  },
+  {
+   "k": "Volta",
+   "v": "Volta"
+  },
+  {
+   "k": "Astra Core A3",
+   "v": "Astra Core A3"
+  },
+  {
+   "k": "Astra",
+   "v": "Astra"
+  },
+  {
+   "k": "AS4",
+   "v": "AS4"
+  },
+  {
+   "k": "Günlük işler ve okul için yeterli.",
+   "v": "Good enough for daily tasks and school."
+  },
+  {
+   "k": "Astra Core A5",
+   "v": "Astra Core A5"
+  },
+  {
+   "k": "1080p oyunun fiyat performans kralı.",
+   "v": "The best value for 1080p gaming."
+  },
+  {
+   "k": "Volta V3",
+   "v": "Volta V3"
+  },
+  {
+   "k": "VX1",
+   "v": "VX1"
+  },
+  {
+   "k": "Sessiz, serin ve dahili grafikli.",
+   "v": "Quiet and cool, with integrated graphics."
+  },
+  {
+   "k": "Volta V5",
+   "v": "Volta V5"
+  },
+  {
+   "k": "Oyun ve iş arasında dengeli.",
+   "v": "Balanced for games and work."
+  },
+  {
+   "k": "Astra Core A5 Neo",
+   "v": "Astra Core A5 Neo"
+  },
+  {
+   "k": "AS5",
+   "v": "AS5"
+  },
+  {
+   "k": "Yeni nesil altı çekirdek.",
+   "v": "Next-generation six cores."
+  },
+  {
+   "k": "Astra Core A7",
+   "v": "Astra Core A7"
+  },
+  {
+   "k": "Eski anakartlara güçlü yükseltme.",
+   "v": "A strong upgrade for older boards."
+  },
+  {
+   "k": "Volta V7",
+   "v": "Volta V7"
+  },
+  {
+   "k": "Yayın ve render için çok çekirdek.",
+   "v": "Many cores for streaming and rendering."
+  },
+  {
+   "k": "Astra Core A7 Neo 3D",
+   "v": "Astra Core A7 Neo 3D"
+  },
+  {
+   "k": "Oyuncuların gözdesi, dev önbellek.",
+   "v": "The gamers' favorite, with a huge cache."
+  },
+  {
+   "k": "Volta V9 Titan",
+   "v": "Volta V9 Titan"
+  },
+  {
+   "k": "İş istasyonu sınıfı güç.",
+   "v": "Workstation-class power."
+  },
+  {
+   "k": "Astra Core A9 Neo",
+   "v": "Astra Core A9 Neo"
+  },
+  {
+   "k": "En iyisini isteyenlere.",
+   "v": "For those who want the very best."
+  },
+  {
+   "k": "Pixelon",
+   "v": "Pixelon"
+  },
+  {
+   "k": "Bellek ve soğutması sınıfına göre dengeli.",
+   "v": "Memory and cooling balanced for its class."
+  },
+  {
+   "k": "Pixelon P10",
+   "v": "Pixelon P10"
+  },
+  {
+   "k": "Radiant R30",
+   "v": "Radiant R30"
+  },
+  {
+   "k": "Radiant",
+   "v": "Radiant"
+  },
+  {
+   "k": "Pixelon P20",
+   "v": "Pixelon P20"
+  },
+  {
+   "k": "Radiant R50",
+   "v": "Radiant R50"
+  },
+  {
+   "k": "Pixelon P30",
+   "v": "Pixelon P30"
+  },
+  {
+   "k": "Pixelon P30 Kar",
+   "v": "Pixelon P30 Snow"
+  },
+  {
+   "k": "Radiant R70",
+   "v": "Radiant R70"
+  },
+  {
+   "k": "Pixelon P40 Pro",
+   "v": "Pixelon P40 Pro"
+  },
+  {
+   "k": "Radiant R90 XT",
+   "v": "Radiant R90 XT"
+  },
+  {
+   "k": "Pixelon P50 Zirve",
+   "v": "Pixelon P50 Summit"
+  },
+  {
+   "k": "Pixelon P35 Yeni Nesil",
+   "v": "Pixelon P35 Next Gen"
+  },
+  {
+   "k": "Temel A420M",
+   "v": "Basic A420M"
+  },
+  {
+   "k": "Devrel",
+   "v": "Circuit"
+  },
+  {
+   "k": "Temel V610M",
+   "v": "Basic V610M"
+  },
+  {
+   "k": "Kale A550 ATX",
+   "v": "Fortress A550 ATX"
+  },
+  {
+   "k": "Kale",
+   "v": "Fortress"
+  },
+  {
+   "k": "Devrel A650M",
+   "v": "Circuit A650M"
+  },
+  {
+   "k": "Kale V790 Gaming",
+   "v": "Fortress V790 Gaming"
+  },
+  {
+   "k": "Kale A870 Kar",
+   "v": "Fortress A870 Snow"
+  },
+  {
+   "k": "Mikro A650I",
+   "v": "Micro A650I"
+  },
+  {
+   "k": "Mikro",
+   "v": "Micro"
+  },
+  {
+   "k": "Çevik 8 GB DDR4",
+   "v": "Swift 8 GB DDR4"
+  },
+  {
+   "k": "Çevik",
+   "v": "Swift"
+  },
+  {
+   "k": "Çevik 8 GB DDR5",
+   "v": "Swift 8 GB DDR5"
+  },
+  {
+   "k": "Çevik 16 GB DDR4",
+   "v": "Swift 16 GB DDR4"
+  },
+  {
+   "k": "Hızar 16 GB DDR5",
+   "v": "Rapid 16 GB DDR5"
+  },
+  {
+   "k": "Hızar",
+   "v": "Rapid"
+  },
+  {
+   "k": "Hızar RGB 16 GB DDR4",
+   "v": "Rapid RGB 16 GB DDR4"
+  },
+  {
+   "k": "Hızar RGB Kar 16 GB",
+   "v": "Rapid RGB Snow 16 GB"
+  },
+  {
+   "k": "Hızar RGB 32 GB DDR5",
+   "v": "Rapid RGB 32 GB DDR5"
+  },
+  {
+   "k": "Kıvılcım 500 GB",
+   "v": "Spark 500 GB"
+  },
+  {
+   "k": "Kıvılcım",
+   "v": "Spark"
+  },
+  {
+   "k": "Kıvılcım 1 TB",
+   "v": "Spark 1 TB"
+  },
+  {
+   "k": "Şimşek Pro 1 TB",
+   "v": "Bolt Pro 1 TB"
+  },
+  {
+   "k": "Şimşek",
+   "v": "Bolt"
+  },
+  {
+   "k": "Şimşek Pro 2 TB",
+   "v": "Bolt Pro 2 TB"
+  },
+  {
+   "k": "Şimşek Arşiv 4 TB",
+   "v": "Bolt Archive 4 TB"
+  },
+  {
+   "k": "Ambar 1 TB HDD",
+   "v": "Silo 1 TB HDD"
+  },
+  {
+   "k": "Ambar",
+   "v": "Silo"
+  },
+  {
+   "k": "Ambar 4 TB HDD",
+   "v": "Silo 4 TB HDD"
+  },
+  {
+   "k": "Eko 350W",
+   "v": "Eco 350W"
+  },
+  {
+   "k": "Eko",
+   "v": "Eco"
+  },
+  {
+   "k": "Direnç 550W Bronz",
+   "v": "Ohm 550W Bronze"
+  },
+  {
+   "k": "Direnç",
+   "v": "Ohm"
+  },
+  {
+   "k": "Direnç 650W Bronz",
+   "v": "Ohm 650W Bronze"
+  },
+  {
+   "k": "Direnç 750W Altın",
+   "v": "Ohm 750W Gold"
+  },
+  {
+   "k": "Direnç 850W Altın Kar",
+   "v": "Ohm 850W Gold Snow"
+  },
+  {
+   "k": "Direnç 1200W Platin",
+   "v": "Ohm 1200W Platinum"
+  },
+  {
+   "k": "Sade Ofis Kasası",
+   "v": "Plain Office Case"
+  },
+  {
+   "k": "Kutu",
+   "v": "Boxy"
+  },
+  {
+   "k": "Meltem Mesh",
+   "v": "Breeze Mesh"
+  },
+  {
+   "k": "Mini Küp",
+   "v": "Mini Cube"
+  },
+  {
+   "k": "Işıltı RGB",
+   "v": "Glimmer RGB"
+  },
+  {
+   "k": "Fener",
+   "v": "Lantern"
+  },
+  {
+   "k": "Kar Tanesi RGB",
+   "v": "Snowflake RGB"
+  },
+  {
+   "k": "Zirve Akvaryum",
+   "v": "Summit Aquarium"
+  },
+  {
+   "k": "Esinti 80",
+   "v": "Drift 80"
+  },
+  {
+   "k": "Esinti",
+   "v": "Drift"
+  },
+  {
+   "k": "Esinti Kule 120",
+   "v": "Drift Tower 120"
+  },
+  {
+   "k": "Esinti Kule RGB",
+   "v": "Drift Tower RGB"
+  },
+  {
+   "k": "Buzul Kar RGB",
+   "v": "Glacier Snow RGB"
+  },
+  {
+   "k": "Buzul",
+   "v": "Glacier"
+  },
+  {
+   "k": "Buzul İkiz Kule",
+   "v": "Glacier Twin Tower"
+  },
+  {
+   "k": "Esinti 120 mm Fan",
+   "v": "Drift 120 mm Fan"
+  },
+  {
+   "k": "Esinti RGB Fan",
+   "v": "Drift RGB Fan"
+  },
+  {
+   "k": "Buzul Kar RGB Fan",
+   "v": "Glacier Snow RGB Fan"
+  },
+  {
+   "k": "Rig Ofis",
+   "v": "Rig Office"
+  },
+  {
+   "k": "Rig",
+   "v": "Rig"
+  },
+  {
+   "k": "A3 işlemci, 16 GB RAM, 500 GB SSD",
+   "v": "A3 processor, 16 GB RAM, 500 GB SSD"
+  },
+  {
+   "k": "Rig Çırak",
+   "v": "Rig Rookie"
+  },
+  {
+   "k": "A5 işlemci, P20 ekran kartı, 16 GB RAM",
+   "v": "A5 processor, P20 graphics, 16 GB RAM"
+  },
+  {
+   "k": "Rig Kalfa",
+   "v": "Rig Skilled"
+  },
+  {
+   "k": "V5 işlemci, P30 ekran kartı, 32 GB RAM",
+   "v": "V5 processor, P30 graphics, 32 GB RAM"
+  },
+  {
+   "k": "Rig Usta",
+   "v": "Rig Master"
+  },
+  {
+   "k": "A7 Neo 3D, P40 Pro, 32 GB RAM",
+   "v": "A7 Neo 3D, P40 Pro, 32 GB RAM"
+  },
+  {
+   "k": "Rig İstasyon",
+   "v": "Rig Station"
+  },
+  {
+   "k": "V9 Titan, 64 GB RAM, 4 TB SSD",
+   "v": "V9 Titan, 64 GB RAM, 4 TB SSD"
+  },
+  {
+   "k": "Berrak 24\" 75 Hz",
+   "v": "Clearline 24\" 75 Hz"
+  },
+  {
+   "k": "Berrak",
+   "v": "Clearline"
+  },
+  {
+   "k": "24 inç, Full HD",
+   "v": "24 inch, Full HD"
+  },
+  {
+   "k": "Berrak 24\" Beyaz",
+   "v": "Clearline 24\" White"
+  },
+  {
+   "k": "24 inç, Full HD, 100 Hz",
+   "v": "24 inch, Full HD, 100 Hz"
+  },
+  {
+   "k": "Berrak Ofis 24\"",
+   "v": "Clearline Office 24\""
+  },
+  {
+   "k": "24 inç, göz koruma",
+   "v": "24 inch, eye care"
+  },
+  {
+   "k": "Berrak 27\" 165 Hz",
+   "v": "Clearline 27\" 165 Hz"
+  },
+  {
+   "k": "27 inç, 1440p, 165 Hz",
+   "v": "27 inch, 1440p, 165 Hz"
+  },
+  {
+   "k": "Berrak 27\" Kar",
+   "v": "Clearline 27\" Snow"
+  },
+  {
+   "k": "27 inç, 1440p, 180 Hz",
+   "v": "27 inch, 1440p, 180 Hz"
+  },
+  {
+   "k": "Ufuk Ultra Geniş 34\"",
+   "v": "Horizon Ultrawide 34\""
+  },
+  {
+   "k": "Ufuk",
+   "v": "Horizon"
+  },
+  {
+   "k": "34 inç, 3440x1440",
+   "v": "34 inch, 3440x1440"
+  },
+  {
+   "k": "Tıkır Temel",
+   "v": "Clicky Basic"
+  },
+  {
+   "k": "Tıkır",
+   "v": "Clicky"
+  },
+  {
+   "k": "Tıkır Beyaz",
+   "v": "Clicky White"
+  },
+  {
+   "k": "Tıkır Ceviz",
+   "v": "Clicky Walnut"
+  },
+  {
+   "k": "Tıkır Sessiz Pro",
+   "v": "Clicky Silent Pro"
+  },
+  {
+   "k": "Tıkır Mekanik RGB",
+   "v": "Clicky Mechanical RGB"
+  },
+  {
+   "k": "Tıkır Şeker",
+   "v": "Clicky Candy"
+  },
+  {
+   "k": "Tıkır Şampiyon",
+   "v": "Clicky Champion"
+  },
+  {
+   "k": "Sürgü Temel",
+   "v": "Glide Basic"
+  },
+  {
+   "k": "Sürgü",
+   "v": "Glide"
+  },
+  {
+   "k": "Sürgü Beyaz",
+   "v": "Glide White"
+  },
+  {
+   "k": "Sürgü Doğal",
+   "v": "Glide Natural"
+  },
+  {
+   "k": "Sürgü Ergo",
+   "v": "Glide Ergo"
+  },
+  {
+   "k": "Sürgü Atak RGB",
+   "v": "Glide Strike RGB"
+  },
+  {
+   "k": "Sürgü Şeker",
+   "v": "Glide Candy"
+  },
+  {
+   "k": "Sürgü Tüy 49 g",
+   "v": "Glide Feather 49 g"
+  },
+  {
+   "k": "Yankı Temel",
+   "v": "Echo Basic"
+  },
+  {
+   "k": "Yankı",
+   "v": "Echo"
+  },
+  {
+   "k": "Yankı Beyaz",
+   "v": "Echo White"
+  },
+  {
+   "k": "Yankı Savaş RGB",
+   "v": "Echo Battle RGB"
+  },
+  {
+   "k": "Yankı Kedi Kulak",
+   "v": "Echo Cat Ears"
+  },
+  {
+   "k": "Yankı Stüdyo",
+   "v": "Echo Studio"
+  },
+  {
+   "k": "Fısıltı USB",
+   "v": "Whisper USB"
+  },
+  {
+   "k": "Fısıltı",
+   "v": "Whisper"
+  },
+  {
+   "k": "Fısıltı Beyaz",
+   "v": "Whisper White"
+  },
+  {
+   "k": "Fısıltı Stüdyo",
+   "v": "Whisper Studio"
+  },
+  {
+   "k": "Gümbür 2.0",
+   "v": "Boom 2.0"
+  },
+  {
+   "k": "Gümbür",
+   "v": "Boom"
+  },
+  {
+   "k": "Gümbür RGB",
+   "v": "Boom RGB"
+  },
+  {
+   "k": "Gümbür Kar",
+   "v": "Boom Snow"
+  },
+  {
+   "k": "Gümbür Meşe",
+   "v": "Boom Oak"
+  },
+  {
+   "k": "Kayar Pad",
+   "v": "Slide Pad"
+  },
+  {
+   "k": "Kayar",
+   "v": "Slide"
+  },
+  {
+   "k": "Kayar Pad Beyaz",
+   "v": "Slide Pad White"
+  },
+  {
+   "k": "Kayar Pad RGB",
+   "v": "Slide Pad RGB"
+  },
+  {
+   "k": "Kayar Keçe Pad",
+   "v": "Slide Felt Pad"
+  },
+  {
+   "k": "Göz 720p",
+   "v": "Iris 720p"
+  },
+  {
+   "k": "Göz",
+   "v": "Iris"
+  },
+  {
+   "k": "Göz 4K Pro",
+   "v": "Iris 4K Pro"
+  },
+  {
+   "k": "Göz 1080p Beyaz",
+   "v": "Iris 1080p White"
+  },
+  {
+   "k": "Taht Klasik",
+   "v": "Throne Classic"
+  },
+  {
+   "k": "Taht",
+   "v": "Throne"
+  },
+  {
+   "k": "Taht Kar",
+   "v": "Throne Snow"
+  },
+  {
+   "k": "Taht Kahve",
+   "v": "Throne Brown"
+  },
+  {
+   "k": "Taht Ofis Ergo",
+   "v": "Throne Office Ergo"
+  },
+  {
+   "k": "Taht Şeker",
+   "v": "Throne Candy"
+  },
+  {
+   "k": "Taht Şampiyon",
+   "v": "Throne Champion"
+  },
+  {
+   "k": "Neon Avcısı",
+   "v": "Neon Hunter"
+  },
+  {
+   "k": "Kayıp Vadi",
+   "v": "Lost Valley"
+  },
+  {
+   "k": "Asfalt Rüzgârı",
+   "v": "Asphalt Wind"
+  },
+  {
+   "k": "Saha 27",
+   "v": "Pitch 27"
+  },
+  {
+   "k": "Kale ve Taç",
+   "v": "Castle & Crown"
+  },
+  {
+   "k": "Çiftlik Günleri",
+   "v": "Farm Days"
+  },
+  {
+   "k": "Ejder Yemini",
+   "v": "Wyrm's Oath"
+  },
+  {
+   "k": "Sessiz Köşk",
+   "v": "Silent Manor"
+  },
+  {
+   "k": "Gök Filosu",
+   "v": "Sky Fleet"
+  },
+  {
+   "k": "Mavi Pusula",
+   "v": "Blue Compass"
+  },
+  {
+   "k": "Toz Rallisi",
+   "v": "Dust Rally"
+  },
+  {
+   "k": "Pota Kralları",
+   "v": "Hoop Kings"
+  },
+  {
+   "k": "Yıldız Kolonisi",
+   "v": "Star Colony"
+  },
+  {
+   "k": "Tatlı Dükkân",
+   "v": "Sweet Shop"
+  },
+  {
+   "k": "Orman Büyücüsü",
+   "v": "Forest Mage"
+  },
+  {
+   "k": "13. Kapı",
+   "v": "The 13th Door"
+  },
+  {
+   "k": "Dijital Kod: Neon Avcısı",
+   "v": "Digital Code: Neon Hunter"
+  },
+  {
+   "k": "ByteStore",
+   "v": "ByteStore"
+  },
+  {
+   "k": "Dijital Kod: Ejder Yemini",
+   "v": "Digital Code: Wyrm's Oath"
+  },
+  {
+   "k": "Dijital Kod: Saha 27",
+   "v": "Digital Code: Pitch 27"
+  },
+  {
+   "k": "Kavrama Oyun Kolu",
+   "v": "Grip Gamepad"
+  },
+  {
+   "k": "Kavrama",
+   "v": "Grip"
+  },
+  {
+   "k": "Kavrama Oyun Kolu Kar",
+   "v": "Grip Gamepad Snow"
+  },
+  {
+   "k": "Viraj Direksiyon Seti",
+   "v": "Hairpin Racing Wheel Set"
+  },
+  {
+   "k": "Viraj",
+   "v": "Hairpin"
+  },
+  {
+   "k": "Ufuk VR Başlığı",
+   "v": "Horizon VR Headset"
+  },
+  {
+   "k": "Neon Avcısı Robot Figürü",
+   "v": "Neon Hunter Robot Figure"
+  },
+  {
+   "k": "Raf Dostu",
+   "v": "Shelf Buddy"
+  },
+  {
+   "k": "Ejder Yemini Heykelciği",
+   "v": "Wyrm's Oath Statuette"
+  },
+  {
+   "k": "Altın Kupa (Sınırlı)",
+   "v": "Gold Trophy (Limited)"
+  },
+  {
+   "k": "Meşe Masa 140",
+   "v": "Oak Desk 140"
+  },
+  {
+   "k": "Marangoz",
+   "v": "Joiner"
+  },
+  {
+   "k": "Beyaz Masa 140",
+   "v": "White Desk 140"
+  },
+  {
+   "k": "Siyah Masa 160 RGB",
+   "v": "Black Desk 160 RGB"
+  },
+  {
+   "k": "Gri Ofis Masası 160",
+   "v": "Grey Office Desk 160"
+  },
+  {
+   "k": "Öğrenci Masası 120",
+   "v": "Student Desk 120"
+  },
+  {
+   "k": "Komuta Masası 180",
+   "v": "Command Desk 180"
+  },
+  {
+   "k": "Kolay",
+   "v": "EasyFit"
+  },
+  {
+   "k": "Monitör Kolu Beyaz",
+   "v": "White Monitor Arm"
+  },
+  {
+   "k": "Işık Çubuğu",
+   "v": "Light Bar"
+  },
+  {
+   "k": "Altıgen Duvar Işığı",
+   "v": "Hexagon Wall Light"
+  },
+  {
+   "k": "RGB LED Şerit",
+   "v": "RGB LED Strip"
+  },
+  {
+   "k": "Sıcak LED Şerit",
+   "v": "Warm LED Strip"
+  },
+  {
+   "k": "Masa Bitkisi",
+   "v": "Desk Plant"
+  },
+  {
+   "k": "Yeşil",
+   "v": "Greenery"
+  },
+  {
+   "k": "Masa Lambası",
+   "v": "Desk Lamp"
+  },
+  {
+   "k": "Kupa ve Kitaplar",
+   "v": "Mug and Books"
+  },
+  {
+   "k": "Mini Robot",
+   "v": "Mini Robot"
+  },
+  {
+   "k": "Kablo Düzenleme Seti",
+   "v": "Cable Management Kit"
+  },
+  {
+   "k": "Merhaba! Uygun fiyatlı bir şeyler bakıyorum.",
+   "v": "Hello! I'm looking for something affordable."
+  },
+  {
+   "k": "Selam, öğrenciye indirim var mı?",
+   "v": "Hi, is there a student discount?"
+  },
+  {
+   "k": "Harçlığımla ne alabilirim acaba?",
+   "v": "What can I get with my pocket money?"
+  },
+  {
+   "k": "Bunun daha uygunu var mı?",
+   "v": "Do you have a cheaper one?"
+  },
+  {
+   "k": "Şu kulaklığın başka rengi var mı?",
+   "v": "Does this headset come in another color?"
+  },
+  {
+   "k": "Bu ödev yaparken de işime yarar mı?",
+   "v": "Would this help with my homework too?"
+  },
+  {
+   "k": "Oyuncu",
+   "v": "Gamer"
+  },
+  {
+   "k": "Selam! Yeni oyun var mı?",
+   "v": "Hey! Any new games?"
+  },
+  {
+   "k": "Merhaba, FPS arttırmaya geldim.",
+   "v": "Hello, I'm here for more FPS."
+  },
+  {
+   "k": "Akşam turnuva var, eksiklerimi tamamlayayım.",
+   "v": "There's a tournament tonight, I need a few things."
+  },
+  {
+   "k": "Bu oyun yeni çıktı mı?",
+   "v": "Did this game just come out?"
+  },
+  {
+   "k": "Bu ekran kartı oyunları akıcı oynatır mı?",
+   "v": "Will this graphics card run games smoothly?"
+  },
+  {
+   "k": "Bunun RGB'lisi var mı?",
+   "v": "Is there an RGB version of this?"
+  },
+  {
+   "k": "Ofis çalışanı",
+   "v": "Office worker"
+  },
+  {
+   "k": "İyi günler, ofis için bir şeyler lazım.",
+   "v": "Good day, I need a few things for the office."
+  },
+  {
+   "k": "Merhaba, sessiz çalışan bir şey arıyorum.",
+   "v": "Hello, I'm looking for something quiet."
+  },
+  {
+   "k": "Kolay gelsin, hızlıca bakıp çıkacağım.",
+   "v": "Hi there, I'll just have a quick look."
+  },
+  {
+   "k": "Bu gerçekten sessiz çalışır mı?",
+   "v": "Is this one really quiet?"
+  },
+  {
+   "k": "Garantisi kaç yıl?",
+   "v": "How long is the warranty?"
+  },
+  {
+   "k": "Bunun kurulumu kolay mı?",
+   "v": "Is it easy to set up?"
+  },
+  {
+   "k": "Selam! Yayın köşemi yeniliyorum.",
+   "v": "Hi! I'm redoing my streaming corner."
+  },
+  {
+   "k": "Merhaba, ses kalitem için geldim.",
+   "v": "Hello, I'm here to improve my audio."
+  },
+  {
+   "k": "Takipçilere yeni ekipman sözüm var!",
+   "v": "I promised my followers new gear!"
+  },
+  {
+   "k": "Bu mikrofon arka plan sesini keser mi?",
+   "v": "Does this mic block background noise?"
+  },
+  {
+   "k": "Bu kamera karanlıkta iyi mi?",
+   "v": "Is this camera good in the dark?"
+  },
+  {
+   "k": "Bu ışık yayında güzel görünür mü?",
+   "v": "Will this light look good on stream?"
+  },
+  {
+   "k": "Teknoloji meraklısı",
+   "v": "Tech enthusiast"
+  },
+  {
+   "k": "Merhaba! Yeni neler geldi?",
+   "v": "Hello! What's new?"
+  },
+  {
+   "k": "Şu yeni nesil parçaları görmeye geldim.",
+   "v": "I came to see the next-gen parts."
+  },
+  {
+   "k": "Vitrine bakmadan geçemedim.",
+   "v": "I couldn't walk past your window."
+  },
+  {
+   "k": "Bu yeni nesil mi?",
+   "v": "Is this one next-gen?"
+  },
+  {
+   "k": "Bunun saat hızı kaç?",
+   "v": "What's its clock speed?"
+  },
+  {
+   "k": "Eskisine göre farkı ne?",
+   "v": "How is it different from the old one?"
+  },
+  {
+   "k": "İyi günler, iş istasyonum için geldim.",
+   "v": "Good day, I'm here about my workstation."
+  },
+  {
+   "k": "Merhaba. Kalite önceliğim.",
+   "v": "Hello. Quality comes first for me."
+  },
+  {
+   "k": "Projeye yetişmem lazım, güçlü bir şey arıyorum.",
+   "v": "I have a deadline and need something powerful."
+  },
+  {
+   "k": "Bu uzun süre tam yükte çalışır mı?",
+   "v": "Can it run at full load for hours?"
+  },
+  {
+   "k": "Bu render süremi kısaltır mı?",
+   "v": "Will this cut my render times?"
+  },
+  {
+   "k": "Bunun daha üst modeli var mı?",
+   "v": "Is there a higher-end model?"
+  },
+  {
+   "k": "Aşırı tozlanma",
+   "v": "Heavy dust buildup"
+  },
+  {
+   "k": "Bilgisayar çok tozlanmış",
+   "v": "Computer is full of dust"
+  },
+  {
+   "k": "Kapağı aç; tozu fırça ve havayla temizle. Soğutucu, fan, anakart ve ekran kartına ayrı ayrı bak.",
+   "v": "Open the panel and clear the dust with the brush and air. Check the cooler, fan, motherboard and graphics card separately."
+  },
+  {
+   "k": "Bilgisayarım uçak gibi ses çıkarıyor, galiba tozdan.",
+   "v": "My computer sounds like a jet, I think it's the dust."
+  },
+  {
+   "k": "Yıllardır içini açmadım, çok ısınıyor.",
+   "v": "I haven't opened it in years and it gets very hot."
+  },
+  {
+   "k": "Arızalı RAM",
+   "v": "Faulty RAM"
+  },
+  {
+   "k": "RAM kaynaklı sorun",
+   "v": "RAM problem"
+  },
+  {
+   "k": "Bip sesini dinle. RAM'i mandalları açarak çıkar, sağlam modülü aynı yuvaya tak.",
+   "v": "Listen to the beeps. Open the clips to remove the RAM and put a working module in the same slot."
+  },
+  {
+   "k": "Bilgisayar bip bip ötüyor, sürekli mavi ekran veriyor.",
+   "v": "My computer keeps beeping and showing blue screens."
+  },
+  {
+   "k": "Açılıyor ama hep mavi ekran, ne yapsam düzelmedi.",
+   "v": "It starts, but I always get a blue screen whatever I do."
+  },
+  {
+   "k": "Bozuk SSD",
+   "v": "Failed SSD"
+  },
+  {
+   "k": "Sistem diski görmüyor",
+   "v": "System can't see the drive"
+  },
+  {
+   "k": "M.2 yuvası ekran kartının altında: önce kartı çıkar. SSD'nin tek vidasını sök, yenisini tak, kartı geri tak.",
+   "v": "The M.2 slot is under the graphics card, so remove the card first. Undo the SSD's single screw, fit the new one and put the card back."
+  },
+  {
+   "k": "\"Aygıt bulunamadı\" yazıyor, dosyalarım gitti mi acaba?",
+   "v": "It says \"Device not found\", are my files gone?"
+  },
+  {
+   "k": "Bilgisayar açılırken takılıp kalıyor, disk hatası veriyor.",
+   "v": "It freezes at startup and gives a drive error."
+  },
+  {
+   "k": "Kurumuş termal macun",
+   "v": "Dried thermal paste"
+  },
+  {
+   "k": "Bilgisayar aşırı ısınıyor",
+   "v": "Computer is overheating"
+  },
+  {
+   "k": "Soğutucuyu sök, eski macunu bezle sil, bezelye kadar yeni macun sık ve soğutucuyu geri tak.",
+   "v": "Remove the cooler, wipe off the old paste, apply a pea-sized drop and put the cooler back."
+  },
+  {
+   "k": "Bilgisayarım çok ısınıyor, yardımcı olabilir misiniz?",
+   "v": "My computer gets very hot, can you help?"
+  },
+  {
+   "k": "Oyuna girince sıcaklık 95 dereceyi görüyor.",
+   "v": "It hits 95 degrees when I start a game."
+  },
+  {
+   "k": "Arızalı kasa fanı",
+   "v": "Faulty case fan"
+  },
+  {
+   "k": "Fan tıkırdıyor",
+   "v": "Rattling fan"
+  },
+  {
+   "k": "Arka fanın kablosunu çek, dört vidasını sök ve yenisiyle değiştir.",
+   "v": "Unplug the rear fan's cable, undo its four screws and replace it."
+  },
+  {
+   "k": "İçinden tıkır tıkır ses geliyor.",
+   "v": "There's a rattling noise coming from inside."
+  },
+  {
+   "k": "Fan bazen dönüyor bazen dönmüyor.",
+   "v": "The fan spins sometimes, and sometimes it doesn't."
+  },
+  {
+   "k": "Arızalı güç kaynağı",
+   "v": "Faulty power supply"
+  },
+  {
+   "k": "Bilgisayar açılmıyor",
+   "v": "Computer won't turn on"
+  },
+  {
+   "k": "Hiç tepki yoksa önce güç kaynağını ölç. Eski PSU'nun kablolarını söküp yenisini bağla.",
+   "v": "If nothing happens, measure the power supply first. Unplug the old PSU's cables and connect the new one."
+  },
+  {
+   "k": "Güç düğmesine basıyorum, hiçbir şey olmuyor.",
+   "v": "I press the power button and nothing happens."
+  },
+  {
+   "k": "Dün akşam pat diye kapandı, bir daha açılmadı.",
+   "v": "It shut off with a pop last night and hasn't started since."
+  },
+  {
+   "k": "Zararlı yazılım ve eski sürücü",
+   "v": "Malware and old drivers"
+  },
+  {
+   "k": "Yazılımsal sorun",
+   "v": "Software problem"
+  },
+  {
+   "k": "Bilgisayarı aç, test ekranındaki yazılım bölümünden zararlıları kaldır ve sürücüleri güncelle.",
+   "v": "Turn on the computer, remove the malware in the software section of the test screen and update the drivers."
+  },
+  {
+   "k": "Kendi kendine reklam açıyor, kafayı yiyeceğim.",
+   "v": "It keeps opening ads by itself, it's driving me mad."
+  },
+  {
+   "k": "Kuzenim bir şeyler yükledi, o günden beri tuhaf.",
+   "v": "My cousin installed something and it's been odd ever since."
+  },
+  {
+   "k": "Yetersiz RAM",
+   "v": "Not enough RAM"
+  },
+  {
+   "k": "Bilgisayar çok yavaş",
+   "v": "Computer is very slow"
+  },
+  {
+   "k": "Toplam RAM 16 GB altındaysa boş yuvaya bir modül daha ekle.",
+   "v": "If total RAM is under 16 GB, add another module to an empty slot."
+  },
+  {
+   "k": "İki sekme açınca donuyor.",
+   "v": "It freezes when I open two tabs."
+  },
+  {
+   "k": "Bilgisayar çok yavaş, sabrım kalmadı.",
+   "v": "It's so slow, I've run out of patience."
+  },
+  {
+   "k": "Yerinden çıkmış ekran kartı",
+   "v": "Loose graphics card"
+  },
+  {
+   "k": "Ekrana görüntü gelmiyor",
+   "v": "No picture on the screen"
+  },
+  {
+   "k": "Ekran kartını çıkarıp yuvasına tam oturt, vidasını ve güç kablosunu tak.",
+   "v": "Take out the graphics card, seat it fully in its slot, then fit its screw and power cable."
+  },
+  {
+   "k": "Taşındıktan sonra ekrana görüntü gelmiyor.",
+   "v": "No picture on the screen since we moved house."
+  },
+  {
+   "k": "Fanlar dönüyor ama ekran simsiyah.",
+   "v": "The fans spin but the screen is black."
+  },
+  {
+   "k": "Eski HDD yavaşlatıyor",
+   "v": "Old HDD slowing it down"
+  },
+  {
+   "k": "Bilgisayar açılana kadar çay demleniyor",
+   "v": "You can make tea while it starts up"
+  },
+  {
+   "k": "Alt bölmedeki eski diski çıkar. SSD yuvası ekran kartının altında: kartı çıkar, SSD'yi tak, kartı geri tak.",
+   "v": "Remove the old drive from the lower bay. The SSD slot is under the graphics card: remove the card, fit the SSD, put the card back."
+  },
+  {
+   "k": "Açılması beş dakika sürüyor.",
+   "v": "It takes five minutes to start."
+  },
+  {
+   "k": "Oyunların yüklenmesi bitmek bilmiyor.",
+   "v": "Games take forever to load."
+  },
+  {
+   "k": "Arızalı ekran kartı",
+   "v": "Faulty graphics card"
+  },
+  {
+   "k": "Ekranda renkli çizgiler var",
+   "v": "Colored lines on the screen"
+  },
+  {
+   "k": "Önce güç kablosunu çıkar, vidayı sök, kartı mandaldan kurtar. Yeni kartı tak ve kabloyu bağla.",
+   "v": "Unplug the power cable, undo the screw and release the clip. Fit the new card and connect the cable."
+  },
+  {
+   "k": "Ekranda yeşil kareler çıkıyor, sonra kararıyor.",
+   "v": "Green squares appear, then the screen goes dark."
+  },
+  {
+   "k": "Oyun açınca ekran bozuluyor.",
+   "v": "The picture breaks up when I start a game."
+  },
+  {
+   "k": "Yetersiz güç kaynağı",
+   "v": "Weak power supply"
+  },
+  {
+   "k": "Oyunda aniden kapanıyor",
+   "v": "Shuts down during games"
+  },
+  {
+   "k": "Sistemin yük değerini PSU gücüyle karşılaştır; en az yüzde 15 pay bırak.",
+   "v": "Compare the system load with the PSU's power and leave at least 15 percent of headroom."
+  },
+  {
+   "k": "Yeni ekran kartı taktım, oyuna girince kapanıyor.",
+   "v": "I fitted a new graphics card and now it shuts off in games."
+  },
+  {
+   "k": "Ağır oyunlarda pat diye yeniden başlıyor.",
+   "v": "It suddenly restarts in demanding games."
+  },
+  {
+   "k": "Parça Rafı",
+   "v": "Parts Shelf"
+  },
+  {
+   "k": "Aksesuar Rafı",
+   "v": "Accessory Shelf"
+  },
+  {
+   "k": "Oyun Rafı",
+   "v": "Game Shelf"
+  },
+  {
+   "k": "Ada Rafı",
+   "v": "Island Shelf"
+  },
+  {
+   "k": "Işıklı Vitrin",
+   "v": "Lit Display Case"
+  },
+  {
+   "k": "Teşhir Platformu",
+   "v": "Display Platform"
+  },
+  {
+   "k": "Satış Tezgâhı",
+   "v": "Sales Counter"
+  },
+  {
+   "k": "Tamir Masası",
+   "v": "Repair Bench"
+  },
+  {
+   "k": "PC Toplama Masası",
+   "v": "PC Building Bench"
+  },
+  {
+   "k": "Setup Tasarım Masası",
+   "v": "Setup Design Table"
+  },
+  {
+   "k": "Depo Rafı",
+   "v": "Storage Rack"
+  },
+  {
+   "k": "Salon Bitkisi",
+   "v": "Large Plant"
+  },
+  {
+   "k": "Sehpalı Bitki",
+   "v": "Plant on Stand"
+  },
+  {
+   "k": "Bekleme Koltuğu",
+   "v": "Waiting Chair"
+  },
+  {
+   "k": "Yuvarlak Sehpa",
+   "v": "Round Side Table"
+  },
+  {
+   "k": "Lambader",
+   "v": "Floor Lamp"
+  },
+  {
+   "k": "Ayaklı Tabela",
+   "v": "A-Board Sign"
+  },
+  {
+   "k": "Sandalye",
+   "v": "Chair"
+  },
+  {
+   "k": "Atari Makinesi",
+   "v": "Arcade Machine"
+  },
+  {
+   "k": "Kahve Köşesi",
+   "v": "Coffee Corner"
+  },
+  {
+   "k": "Vitrin Bilgisayarı",
+   "v": "Showcase PC"
+  },
+  {
+   "k": "Lacivert Halı",
+   "v": "Navy Rug"
+  },
+  {
+   "k": "Yuvarlak Halı",
+   "v": "Round Rug"
+  },
+  {
+   "k": "Poster: Topla",
+   "v": "Poster: Build"
+  },
+  {
+   "k": "Poster: Oyun Gecesi",
+   "v": "Poster: Game Night"
+  },
+  {
+   "k": "Poster: Daha Hızlı",
+   "v": "Poster: Faster"
+  },
+  {
+   "k": "Poster: Byte Arcade",
+   "v": "Poster: Byte Arcade"
+  },
+  {
+   "k": "Neon Tabela",
+   "v": "Neon Sign"
+  },
+  {
+   "k": "RGB Duvar Paneli",
+   "v": "RGB Wall Panel"
+  },
+  {
+   "k": "Duvar Saati",
+   "v": "Wall Clock"
+  },
+  {
+   "k": "Küçük Bilgisayar Mağazası",
+   "v": "Small Computer Shop"
+  },
+  {
+   "k": "Her şeyin başladığı yer.",
+   "v": "Where it all began."
+  },
+  {
+   "k": "Büyük Satış Alanı",
+   "v": "Large Sales Floor"
+  },
+  {
+   "k": "Yeni raflar ve vitrinler için geniş, aydınlık bir alan.",
+   "v": "A wide, bright area for new shelves and displays."
+  },
+  {
+   "k": "Gelişmiş Teknik Servis Odası",
+   "v": "Advanced Repair Room"
+  },
+  {
+   "k": "Tamir masaları için ayrı oda. Mağaza vitrini rahatlar.",
+   "v": "A separate room for repair benches. Frees up the shop floor."
+  },
+  {
+   "k": "Özel PC Toplama Bölümü",
+   "v": "Custom PC Building Area"
+  },
+  {
+   "k": "Sipariş bilgisayarları burada hayat bulur.",
+   "v": "Custom PCs come to life here."
+  },
+  {
+   "k": "Gaming Showroom",
+   "v": "Gaming Showroom"
+  },
+  {
+   "k": "Setup'ların sergilendiği ışıltılı salon.",
+   "v": "A glowing hall where setups are on show."
+  },
+  {
+   "k": "Büyük Ürün Deposu",
+   "v": "Large Storage Room"
+  },
+  {
+   "k": "Depo kapasiteni ciddi biçimde büyütür.",
+   "v": "Greatly increases your storage capacity."
+  },
+  {
+   "k": "Premium Bilgisayar Bölümü",
+   "v": "Premium PC Section"
+  },
+  {
+   "k": "Üst düzey müşterileri ağırlayan şık bölüm.",
+   "v": "A stylish section for high-end customers."
+  },
+  {
+   "k": "İkinci Kat (Asma Kat)",
+   "v": "Second Floor (Mezzanine)"
+  },
+  {
+   "k": "Merdivenle çıkılan asma kat. Mağaza yukarı doğru büyür.",
+   "v": "A mezzanine reached by stairs. The shop grows upward."
+  },
+  {
+   "k": "Özel Müşteri Odası",
+   "v": "VIP Customer Room"
+  },
+  {
+   "k": "Özel müşterilerle rahatça görüşebileceğin oda.",
+   "v": "A room where you can talk comfortably with special customers."
+  },
+  {
+   "k": "Büyük Teknoloji Mağazası",
+   "v": "Grand Tech Store"
+  },
+  {
+   "k": "Şehrin en büyük teknoloji mağazasının son parçası.",
+   "v": "The final piece of the city's largest tech store."
+  },
+  {
+   "k": "Profesyonel Tornavida Seti",
+   "v": "Professional Screwdriver Set"
+  },
+  {
+   "k": "Vidaları iki kat hızlı söker ve takar.",
+   "v": "Removes and fits screws twice as fast."
+  },
+  {
+   "k": "Elektronik Test Cihazı",
+   "v": "Electronic Tester"
+  },
+  {
+   "k": "Her parçayı ölçüp arızalı olanı kesin gösterir.",
+   "v": "Measures any part and clearly shows the faulty one."
+  },
+  {
+   "k": "Antistatik Çalışma Seti",
+   "v": "Anti-static Work Kit"
+  },
+  {
+   "k": "Yanlış takma denemeleri puan düşürmez, her işin kalitesine +4 ekler.",
+   "v": "Wrong fitting attempts cost no points, and every job gets +4 quality."
+  },
+  {
+   "k": "Basınçlı Hava Makinesi",
+   "v": "Compressed Air Machine"
+  },
+  {
+   "k": "Hava aracı daha geniş alanı, daha hızlı temizler.",
+   "v": "The air tool cleans a wider area, faster."
+  },
+  {
+   "k": "Profesyonel Temizlik Seti",
+   "v": "Professional Cleaning Kit"
+  },
+  {
+   "k": "Fırça ve bez daha az hareketle temizler.",
+   "v": "The brush and cloth clean with fewer strokes."
+  },
+  {
+   "k": "Termal Macun Araçları",
+   "v": "Thermal Paste Tools"
+  },
+  {
+   "k": "Macun göstergesinde ideal aralığı gösterir.",
+   "v": "Shows the ideal range on the paste gauge."
+  },
+  {
+   "k": "Gelişmiş Benchmark Sistemi",
+   "v": "Advanced Benchmark System"
+  },
+  {
+   "k": "Test ekranında sıcaklık, güç ve kare hızını ayrıntılı gösterir.",
+   "v": "Shows detailed temperature, power and frame rate in tests."
+  },
+  {
+   "k": "Kablo Yönetim Ekipmanı",
+   "v": "Cable Management Tools"
+  },
+  {
+   "k": "Kabloları tek seferde toplar.",
+   "v": "Tidies the cables in one go."
+  },
+  {
+   "k": "Hassas Montaj Kolu",
+   "v": "Precision Assembly Arm"
+  },
+  {
+   "k": "Taktığın parçanın vidalarını kendiliğinden sıkar.",
+   "v": "Tightens the screws of the parts you fit automatically."
+  },
+  {
+   "k": "Ucuzcu Toptan",
+   "v": "Bargain Wholesale"
+  },
+  {
+   "k": "Ucuz ama ertesi sabah gelir, arada bozuk çıkar (bedeli iade edilir).",
+   "v": "Cheap, but arrives the next morning and sometimes damaged (refunded)."
+  },
+  {
+   "k": "Kapıda Kurye",
+   "v": "Doorstep Courier"
+  },
+  {
+   "k": "Biraz pahalı, bir saate kalmadan kapında.",
+   "v": "A bit pricey, at your door within the hour."
+  },
+  {
+   "k": "TeknoDepo",
+   "v": "TechDepot"
+  },
+  {
+   "k": "Kaliteli ürünler, aynı gün teslim.",
+   "v": "Quality products, same-day delivery."
+  },
+  {
+   "k": "Zirve İthalat",
+   "v": "Summit Imports"
+  },
+  {
+   "k": "Üst seviye ve sınırlı ürünler, kusursuz teslimat.",
+   "v": "High-end and limited products, flawless delivery."
+  },
+  {
+   "k": "Yeni Ekran Kartı Günleri",
+   "v": "New Graphics Card Days"
+  },
+  {
+   "k": "Herkes yeni nesil ekran kartlarını konuşuyor.",
+   "v": "Everyone is talking about next-gen graphics cards."
+  },
+  {
+   "k": "Gaming Festivali",
+   "v": "Gaming Festival"
+  },
+  {
+   "k": "Şehirde oyun festivali var; oyuncular mağazaları dolaşıyor.",
+   "v": "There's a gaming festival in town and gamers are touring the shops."
+  },
+  {
+   "k": "Büyük İndirim Haftası",
+   "v": "Big Sale Week"
+  },
+  {
+   "k": "Herkes fırsat peşinde. Kampanya yapmanın tam zamanı.",
+   "v": "Everyone is hunting for deals. The perfect time for a campaign."
+  },
+  {
+   "k": "Okula Dönüş",
+   "v": "Back to School"
+  },
+  {
+   "k": "Öğrenciler yeni döneme hazırlanıyor.",
+   "v": "Students are getting ready for the new term."
+  },
+  {
+   "k": "Yayıncıdan Özel Sipariş",
+   "v": "Special Streamer Order"
+  },
+  {
+   "k": "Tanınmış bir yayıncı köşesini sana emanet ediyor.",
+   "v": "A famous streamer is trusting you with their corner."
+  },
+  {
+   "k": "Kurumsal Toplu Sipariş",
+   "v": "Corporate Bulk Order"
+  },
+  {
+   "k": "Bir şirket ofisini yeniliyor.",
+   "v": "A company is renewing its office."
+  },
+  {
+   "k": "Bölgenin En İyi Mağazası",
+   "v": "Best Shop in the Region"
+  },
+  {
+   "k": "Jüri gizlice mağazaları geziyor. İtibarını ve müşterilerini mutlu tut.",
+   "v": "The jury is secretly visiting shops. Keep your reputation up and customers happy."
+  }
+ ]
+}

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_15
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_15
   displayName: "Orman B\xFCy\xFCc\xFCs\xFC"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 6841150096212328867, guid: e6ea9087316fb2948a90c0cbe70d9729, type: 3}
   icon: {fileID: 2800000, guid: 40973cee9fcf7dc4fb574617cb7ac995, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: ac6ce55c19937014ca517dd9d4c382d3, type: 3}
+  - {fileID: 2800000, guid: 276dd225d0eb05041a444db5dea9dfb5, type: 3}
   genre: 7
   releaseDay: 27

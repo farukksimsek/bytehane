@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: ram_d4_8
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: ram_d4_8
   displayName: "\xC7evik 8 GB DDR4"
   brand: "\xC7evik"
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.7
   unlockLevel: 1
   supplierTier: 1
-  description: "8 GB \xB7 DDR4 \xB7 3200 MHz"
+  description: 
   tone: 0
   rgb: 0
   mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 2778581088381045948, guid: dab80e8e799f35a4fab120d7d9b089f5, type: 3}
   icon: {fileID: 2800000, guid: ab171ac9e6eb35f4a88fbcc9bf27dc4e, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 0

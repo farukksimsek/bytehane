@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: mp_white
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: mp_white
   displayName: Kayar Pad Beyaz
   brand: Kayar
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 5941126404449789019, guid: 8066e9a58aa12fc4bbda2829950afb0b, type: 3}
   icon: {fileID: 2800000, guid: 932fdbbb38cf34b49a00960d88a307a6, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

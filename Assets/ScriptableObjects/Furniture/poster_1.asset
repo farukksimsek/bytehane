@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: poster_1
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: poster_1
   displayName: 'Poster: Topla'
   kind: 8
@@ -29,3 +29,7 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 993965787317207551, guid: 954b28c79b4dffb49bcaf2c6734ea4de, type: 3}
   icon: {fileID: 2800000, guid: 243f76ab8577f3f46ae9f467f4f41c48, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 10987515dab5c74409d3fd87d7797d28, type: 3}
+  - {fileID: 2800000, guid: 689568a204d0fad45bc2b223ae28fe83, type: 3}

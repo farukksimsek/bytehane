@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: hs_white
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: hs_white
   displayName: "Yank\u0131 Beyaz"
   brand: "Yank\u0131"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 2709932701228647278, guid: 16b841b3810273f46acfd4bbd699f7f9, type: 3}
   icon: {fileID: 2800000, guid: 83a2b31f85eb9144cabfddf763af6969, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

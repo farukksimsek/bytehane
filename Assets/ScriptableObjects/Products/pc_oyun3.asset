@@ -11,10 +11,10 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: pc_oyun3
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: pc_oyun3
-  displayName: Bytehane Usta
-  brand: Bytehane
+  displayName: Rig Usta
+  brand: Rig
   category: 10
   buyPrice: 68000
   marketPrice: 84299
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 3630318954850581152, guid: 4abeb57d657ccc14fb1a248cfa243516, type: 3}
   icon: {fileID: 2800000, guid: fda24ec35f0558c48acefc3892eac600, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

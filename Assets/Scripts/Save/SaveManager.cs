@@ -4,7 +4,7 @@ using System.Security.Cryptography;
 using System.Text;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// Yerel JSON kaydı. Önce geçici dosyaya yazar, eski kaydı .bak olarak saklar,
@@ -18,8 +18,21 @@ namespace Bytehane
         public const int SlotCount = 3;
         public static string Folder = null;
         /// <summary>Kayıtlar her bilgisayarda o Windows hesabının kendi klasöründe durur; internete ya da oyun klasörüne yazılmaz.</summary>
-        public static string Dir => Folder ?? Path.Combine(Application.persistentDataPath, "saves");
-        public static void OpenFolder() { Directory.CreateDirectory(Dir); Application.OpenURL("file:///" + Dir.Replace('\\', '/')); }
+        public static string Dir => Folder ?? Own();
+        static string own;
+        /// <summary>İlk açılışta, oyunun eski adıyla (Bytehane) yapılmış kayıtlar yeni klasöre kopyalanır; eskileri silinmez.</summary>
+        static string Own()
+        {
+            if (own != null) return own; own = Path.Combine(Application.persistentDataPath, "saves");
+            try
+            {
+                string old = Path.Combine(Directory.GetParent(Application.persistentDataPath)!.Parent!.FullName, "Bytehane", "Bytehane", "saves"); if (Directory.Exists(own) || !Directory.Exists(old)) return own;
+                Directory.CreateDirectory(own); foreach (var f in Directory.GetFiles(old, "kayit*")) if (!f.EndsWith(".tmp")) File.Copy(f, Path.Combine(own, Path.GetFileName(f)), false); Debug.Log("Eski kayıtlar kopyalandı: " + old);
+            }
+            catch (Exception e) { Debug.LogWarning("Eski kayıtlar kopyalanamadı: " + e.Message); }
+            return own;
+        }
+        public static void OpenFolder() { Directory.CreateDirectory(Dir); Application.OpenURL(new Uri(Dir).AbsoluteUri); }
         public static string PathOf(int slot) => Path.Combine(Dir, $"kayit{slot}.json");
 
         public static bool Save(int slot, GameState s)
@@ -72,6 +85,7 @@ namespace Bytehane
             s.today ??= new DayReport { day = s.day };
             if (s.today.ledger == null || s.today.ledger.Length != 16) Array.Resize(ref s.today.ledger, 16);
             if (s.ownedFloors == null || s.ownedFloors.Count == 0) s.ownedFloors = new() { 0 };
+            if (s.shopName == "Bytehane") s.shopName = "Rig & Repair";
             s.day = Math.Max(1, s.day); s.shopLevel = Math.Max(1, s.shopLevel); s.playerLevel = Math.Max(1, s.playerLevel);
             s.reputation = Mathf.Clamp(s.reputation, 0, 100);
             return s;

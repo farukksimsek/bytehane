@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Setup odasında nesneleri zemine, masaya ve duvara sürükleyip yerleştirme.</summary>
     public class SetupBoard : MonoBehaviour
@@ -37,8 +37,8 @@ namespace Bytehane
         /// <summary>Katalogdan sürüklemeye başlar.</summary>
         public void StartNew(ProductDef p)
         {
-            CancelDrag(); if (p.category == Category.Desk && Desk != null) { Problem = "Odada zaten bir masa var; önce onu kaldır."; GameEvents.Play("hata"); Changed?.Invoke(); return; }
-            if (!OnFloor(p) && !OnWall(p) && Desk == null) { Problem = "Önce bir masa yerleştir."; GameEvents.Play("hata"); Changed?.Invoke(); return; }
+            CancelDrag(); if (p.category == Category.Desk && Desk != null) { Problem = Loc.T("Odada zaten bir masa var; önce onu kaldır."); GameEvents.Play("hata"); Changed?.Invoke(); return; }
+            if (!OnFloor(p) && !OnWall(p) && Desk == null) { Problem = Loc.T("Önce bir masa yerleştir."); GameEvents.Play("hata"); Changed?.Invoke(); return; }
             var s = new SetupItemState { id = p.id, rot = p.category == Category.Chair ? 180 : 0 }; drag = Spawn(s); isNew = true; grab = Vector3.zero; sel = drag; GameEvents.Play("cikar");
         }
         /// <summary>Ürünü kendi türüne uygun varsayılan konuma koyar (çift tıklama ve otomatik test).</summary>
@@ -60,18 +60,18 @@ namespace Bytehane
         static Vector2 Half(Item i) { float r = i.s.rot * Mathf.Deg2Rad, c = Mathf.Abs(Mathf.Cos(r)), s = Mathf.Abs(Mathf.Sin(r)); return new Vector2(i.half.x * c + i.half.y * s, i.half.x * s + i.half.y * c); }
         string Check(Item i)
         {
-            var h = Half(i); if (OnWall(i.p)) { foreach (var o in items) if (o != i && OnWall(o.p) && Mathf.Abs(o.s.x - i.s.x) < o.half.x + i.half.x && Mathf.Abs(o.s.y - i.s.y) < .3f) return "Duvardaki başka bir ürünle çakışıyor."; return null; }
-            if (OnFloor(i.p)) { if (Mathf.Abs(i.s.x) + h.x > RoomX || i.s.z + h.y > WallZ || i.s.z - h.y < RoomFront) return "Odanın dışına taşıyor."; }
-            else { var d = Desk; if (d == null) return "Masa yok."; var dh = Half(d); if (Mathf.Abs(i.s.x - d.s.x) + h.x * .8f > dh.x || Mathf.Abs(i.s.z - d.s.z) + h.y * .8f > dh.y) return "Masanın kenarından taşıyor."; }
+            var h = Half(i); if (OnWall(i.p)) { foreach (var o in items) if (o != i && OnWall(o.p) && Mathf.Abs(o.s.x - i.s.x) < o.half.x + i.half.x && Mathf.Abs(o.s.y - i.s.y) < .3f) return Loc.T("Duvardaki başka bir ürünle çakışıyor."); return null; }
+            if (OnFloor(i.p)) { if (Mathf.Abs(i.s.x) + h.x > RoomX || i.s.z + h.y > WallZ || i.s.z - h.y < RoomFront) return Loc.T("Odanın dışına taşıyor."); }
+            else { var d = Desk; if (d == null) return Loc.T("Masa yok."); var dh = Half(d); if (Mathf.Abs(i.s.x - d.s.x) + h.x * .8f > dh.x || Mathf.Abs(i.s.z - d.s.z) + h.y * .8f > dh.y) return Loc.T("Masanın kenarından taşıyor."); }
             if (i.p.category == Category.Webcam && i.s.y > DeskTop + .1f) return null; foreach (var o in items)
-            { if (o == i || OnWall(o.p) || OnFloor(o.p) != OnFloor(i.p) || Flat(o.p) != Flat(i.p) || o.p.category == Category.Webcam && o.s.y > DeskTop + .1f) continue; var oh = Half(o); float slack = OnFloor(i.p) ? .75f : 1; if (Mathf.Abs(o.s.x - i.s.x) < (oh.x + h.x) * slack && Mathf.Abs(o.s.z - i.s.z) < (oh.y + h.y) * slack) return $"{o.p.displayName} ile çakışıyor."; } return null;
+            { if (o == i || OnWall(o.p) || OnFloor(o.p) != OnFloor(i.p) || Flat(o.p) != Flat(i.p) || o.p.category == Category.Webcam && o.s.y > DeskTop + .1f) continue; var oh = Half(o); float slack = OnFloor(i.p) ? .75f : 1; if (Mathf.Abs(o.s.x - i.s.x) < (oh.x + h.x) * slack && Mathf.Abs(o.s.z - i.s.z) < (oh.y + h.y) * slack) return Loc.F($"{o.p.Title} ile çakışıyor."); } return null;
         }
 
         void Commit() { Problem = null; if (isNew) job.items.Add(drag.s); Paint(drag, null); drag = null; isNew = false; GameEvents.Play("yerlestir"); Cables(); Changed?.Invoke(); }
         void Discard() { if (drag == null) return; items.Remove(drag); job.items.Remove(drag.s); Destroy(drag.go); drag = sel = null; isNew = false; Cables(); Changed?.Invoke(); }
         void CancelDrag() { if (drag == null) return; if (isNew) Discard(); else { Restore(); Paint(drag, null); drag = null; } }
         void Restore() { drag.s.x = lastGood.x; drag.s.y = lastGood.y; drag.s.z = lastGood.z; drag.s.rot = lastGood.w; Apply(drag); if (drag.p.category == Category.Desk) MoveChildren(); }
-        public void RemoveSelected() { if (sel == null) return; if (sel.p.category == Category.Desk && items.Any(i => !OnFloor(i.p) && !OnWall(i.p))) { Problem = "Önce masanın üzerindekileri kaldır."; GameEvents.Play("hata"); Changed?.Invoke(); return; } drag = sel; isNew = false; GameEvents.Play("birak"); Discard(); }
+        public void RemoveSelected() { if (sel == null) return; if (sel.p.category == Category.Desk && items.Any(i => !OnFloor(i.p) && !OnWall(i.p))) { Problem = Loc.T("Önce masanın üzerindekileri kaldır."); GameEvents.Play("hata"); Changed?.Invoke(); return; } drag = sel; isNew = false; GameEvents.Play("birak"); Discard(); }
         public void RotateSelected() { var i = drag ?? sel; if (i == null || OnWall(i.p)) return; float old = i.s.rot; i.s.rot = (old + (OnFloor(i.p) ? 45 : 15)) % 360; if (i.p.category == Category.Desk) i.s.rot = (old + 90) % 360; Apply(i); if (drag == null && Check(i) is { } w) { i.s.rot = old; Apply(i); Problem = w; GameEvents.Play("hata"); } else GameEvents.Play("tik"); Changed?.Invoke(); }
         public void Tidy() { job.cableTidy = Mathf.Min(1, job.cableTidy + (Game.Upgrades.Has(EquipmentEffect.CableManage) ? .7f : .25f)); GameEvents.Play("fis"); Cables(); Changed?.Invoke(); }
 

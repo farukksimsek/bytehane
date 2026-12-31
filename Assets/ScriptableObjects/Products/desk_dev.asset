@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: desk_dev
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: desk_dev
   displayName: "Komuta Masas\u0131 180"
   brand: Marangoz
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 3
   prefab: {fileID: 5700078690546945682, guid: d6501cf37c134d748b425dc30d58840e, type: 3}
   icon: {fileID: 2800000, guid: 779e97374cb2d8c4fa94ee5db02aaa78, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

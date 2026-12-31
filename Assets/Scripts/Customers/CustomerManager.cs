@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Müşteri akışı, kasa sırası ve satışın tamamlanması.</summary>
     public class CustomerManager : GameSystem
@@ -66,12 +66,12 @@ namespace Bytehane
             if (upsell && Game.Inventory.Depot(upsell.id) > 0) { Game.State.Stock(upsell.id).depot--; c.Basket.Add(new BasketItem { product = upsell, price = Game.Products.Price(upsell) }); }
             int gross = c.Basket.Sum(b => b.price), total = Mathf.RoundToInt(gross * (100 - discountPercent) / 100f); var t = Game.State.today; foreach (var b in c.Basket) { t.costOfGoods += b.product.buyPrice; t.itemsSold++; Game.State.totalSold++; Game.Progress.Track(GoalKind.SellItems, 1); Game.Progress.Track(GoalKind.SellCategory, 1, b.product.category); }
             Game.Economy.Earn(total, LedgerType.Sales); float sat = Mathf.Clamp01(c.Satisfaction + discountPercent * .012f + c.Patience01 * .12f + Game.Progress.Skill(SkillId.Service) * .02f + Game.Store.Prestige * .0008f); Game.Jobs.Rate(sat); Game.Progress.AddReputation((sat - .6f) * 1.1f); Game.Progress.AddXp(3 + Mathf.Sqrt(total) * .12f, 2 + Mathf.Sqrt(total) * .08f); Game.Progress.UseSkill(SkillId.Sales, 2.5f);
-            if (Rng.Chance(.14f)) Game.Jobs.AddReview(c.DisplayName, sat > .85f ? 5 : sat > .7f ? 4 : 3, sat > .85f ? "İlgili çalışanlar, geniş ürün yelpazesi." : sat > .7f ? "Aradığımı buldum, teşekkürler." : "Fena değil, fiyatlar biraz daha iyi olabilir.");
-            GameEvents.Play("kasa"); GameEvents.Play("para"); GameEvents.RaiseStock(); c.Happy(); c.Leave(sat > .8f ? "Teşekkürler, yine geleceğim!" : "Teşekkürler, iyi günler.", false); return total;
+            if (Rng.Chance(.14f)) Game.Jobs.AddReview(c.DisplayName, sat > .85f ? 5 : sat > .7f ? 4 : 3, sat > .85f ? Loc.Key("İlgili çalışanlar, geniş ürün yelpazesi.") : sat > .7f ? Loc.Key("Aradığımı buldum, teşekkürler.") : Loc.Key("Fena değil, fiyatlar biraz daha iyi olabilir."));
+            GameEvents.Play("kasa"); GameEvents.Play("para"); GameEvents.RaiseStock(); c.Happy(); c.Leave(sat > .8f ? Loc.T("Teşekkürler, yine geleceğim!") : Loc.T("Teşekkürler, iyi günler."), false); return total;
         }
 
-        public int CompletePickup(CustomerAI c) { int pay = Game.Jobs.Deliver(c.Job); c.Happy(); c.Leave(JobManager.Stars(c.Job.score) >= 4 ? "Harika olmuş, çok teşekkürler!" : "Peki, teşekkürler.", false); return pay; }
-        public void AcceptOffer(CustomerAI c) { Game.Jobs.Accept(c.Job); Game.Progress.UseSkill(SkillId.Service, 5); c.Leave(c.Intent == CustomerIntent.RepairDrop ? "Size emanet, haber beklerim." : "Harika, heyecanla bekliyorum!", false); }
-        public void DeclineOffer(CustomerAI c) { Game.Progress.AddReputation(-.15f); c.Leave("Peki, başka bir yere sorarım.", false); }
+        public int CompletePickup(CustomerAI c) { int pay = Game.Jobs.Deliver(c.Job); c.Happy(); c.Leave(JobManager.Stars(c.Job.score) >= 4 ? Loc.T("Harika olmuş, çok teşekkürler!") : Loc.T("Peki, teşekkürler."), false); return pay; }
+        public void AcceptOffer(CustomerAI c) { Game.Jobs.Accept(c.Job); Game.Progress.UseSkill(SkillId.Service, 5); c.Leave(c.Intent == CustomerIntent.RepairDrop ? Loc.T("Size emanet, haber beklerim.") : Loc.T("Harika, heyecanla bekliyorum!"), false); }
+        public void DeclineOffer(CustomerAI c) { Game.Progress.AddReputation(-.15f); c.Leave(Loc.T("Peki, başka bir yere sorarım."), false); }
     }
 }

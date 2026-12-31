@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5eabd4bd2daa21e4eb44ee3b6612cffc, type: 3}
   m_Name: profesyonel
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.CustomerTypeDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.CustomerTypeDef
   id: profesyonel
   displayName: Profesyonel
   minBudget: 6000

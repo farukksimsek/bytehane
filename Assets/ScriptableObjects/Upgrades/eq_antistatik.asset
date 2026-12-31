@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 03c0af4bce5d9294b86e0cc0752aae68, type: 3}
   m_Name: eq_antistatik
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.EquipmentDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.EquipmentDef
   id: eq_antistatik
   displayName: "Antistatik \xC7al\u0131\u015Fma Seti"
   description: "Yanl\u0131\u015F takma denemeleri puan d\xFC\u015F\xFCrmez, her i\u015Fin kalitesine +4 ekler."

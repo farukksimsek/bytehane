@@ -1,14 +1,16 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     public enum EventSpecial { None, StreamerOrder, CorporateOrder, Contest, NewGpu }
 
-    [CreateAssetMenu(menuName = "Bytehane/Etkinlik")]
+    [CreateAssetMenu(menuName = "RigRepair/Etkinlik")]
     public class GameEventDef : ScriptableObject
     {
         public string id;
         public string displayName;
+        public string Title => Loc.T(displayName);
+        public string Desc => Loc.T(description);
         [TextArea] public string description;
         public int minDay = 3;
         public int minLevel = 1;

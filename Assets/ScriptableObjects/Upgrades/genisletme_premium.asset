@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
   m_Name: premium
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ExpansionDef
   id: premium
   displayName: "Premium Bilgisayar B\xF6l\xFCm\xFC"
   description: "\xDCst d\xFCzey m\xFC\u015Fterileri a\u011F\u0131rlayan \u015F\u0131k b\xF6l\xFCm."

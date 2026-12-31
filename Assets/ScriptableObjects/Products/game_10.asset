@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_10
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_10
   displayName: Mavi Pusula
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 1101067400233017344, guid: 7ad0be8c0e55fbb45a3f3d123a813e36, type: 3}
   icon: {fileID: 2800000, guid: 6a61e1320977cf240bcbbeabac99ed3f, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 5d57c82f1366107408b5fcf271295eae, type: 3}
+  - {fileID: 2800000, guid: 13d323e6b438a4c46a2b1a37106da79b, type: 3}
   genre: 2
   releaseDay: 7

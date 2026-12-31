@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
   m_Name: depo
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ExpansionDef
   id: depo
   displayName: "B\xFCy\xFCk \xDCr\xFCn Deposu"
   description: "Depo kapasiteni ciddi bi\xE7imde b\xFCy\xFCt\xFCr."

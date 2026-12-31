@@ -5,7 +5,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Arayüzün tek giriş noktası: HUD, pencere yığını, istasyon panelleri, bildirimler ve karartma.</summary>
     [RequireComponent(typeof(UIDocument))]
@@ -21,8 +21,15 @@ namespace Bytehane
         public override void Init()
         {
             root = GetComponent<UIDocument>().rootVisualElement; root.Clear(); root.Cls("root"); root.pickingMode = PickingMode.Ignore; Ui.ApplyFont(root); VisualElement Layer(string n) { var v = Ui.Box("layer").Ghost(); v.name = n; root.Add(v); return v; }
-            hudLayer = Layer("hud"); stationLayer = Layer("istasyon"); windowLayer = Layer("pencere"); toastLayer = Ui.Box("toasts").Ghost(); root.Add(toastLayer); saved = Ui.Box("saved", Ui.Icon("save", Ui.White, 20), Ui.Text("Kaydedildi")).Ghost(); root.Add(saved); shade = Ui.Box("shade").Ghost(); root.Add(shade);
-            hud = new Hud(); hudLayer.Add(hud); GameEvents.Toast += Toast; foreach (var sub in new Action<Action>[] { a => GameEvents.MoneyChanged += a, a => GameEvents.StockChanged += a, a => GameEvents.JobsChanged += a, a => GameEvents.ProgressChanged += a, a => GameEvents.LayoutChanged += a, a => GameEvents.DayStarted += a, a => GameEvents.ShopToggled += a }) sub(RefreshAll);
+            hudLayer = Layer("hud"); stationLayer = Layer("istasyon"); windowLayer = Layer("pencere"); toastLayer = Ui.Box("toasts").Ghost(); root.Add(toastLayer); saved = Ui.Box("saved", Ui.Icon("save", Ui.White, 20), Ui.Text(Loc.T("Kaydedildi"))).Ghost(); root.Add(saved); shade = Ui.Box("shade").Ghost(); root.Add(shade);
+            hud = new Hud(); hudLayer.Add(hud); Loc.Changed += LanguageChanged; GameEvents.Toast += Toast; foreach (var sub in new Action<Action>[] { a => GameEvents.MoneyChanged += a, a => GameEvents.StockChanged += a, a => GameEvents.JobsChanged += a, a => GameEvents.ProgressChanged += a, a => GameEvents.LayoutChanged += a, a => GameEvents.DayStarted += a, a => GameEvents.ShopToggled += a }) sub(RefreshAll);
+        }
+        void OnDestroy() => Loc.Changed -= LanguageChanged;
+        /// <summary>Yazıları kurulurken alan bölümleri yeni dilde baştan kurar.</summary>
+        void LanguageChanged()
+        {
+            var show = hud.style.display; hud.RemoveFromHierarchy(); hud = new Hud(); hud.style.display = show; hudLayer.Add(hud); saved.Q<Label>().text = Loc.T("Kaydedildi"); bool settings = Top is SettingsWindow, pause = windows.Any(w => w is PauseWindow);
+            CloseAll(); if (pause) Show(new PauseWindow()); if (settings) Show(new SettingsWindow()); RefreshAll();
         }
         public void RefreshAll() { hud?.MarkDirty(); foreach (var w in windows) w.MarkDirty(); station?.MarkDirty(); decor?.MarkDirty(); }
 
@@ -90,6 +97,6 @@ namespace Bytehane
     {
         readonly string text, yes; readonly Action ok; readonly bool danger;
         public ConfirmWindow(string t, string x, string y, Action a, bool d) : base(t, d ? "warn" : "chat", "w-s") { text = x; yes = y; ok = a; danger = d; }
-        protected override void Build() { body.Add(Ui.Text(text, "p")); foot.With(Ui.Grow(), Ui.Btn("Vazgeç", Close), Ui.Btn(yes, () => { Close(); ok(); }, danger ? "danger" : "primary")); }
+        protected override void Build() { body.Add(Ui.Text(text, "p")); foot.With(Ui.Grow(), Ui.Btn(Loc.T("Vazgeç"), Close), Ui.Btn(yes, () => { Close(); ok(); }, danger ? "danger" : "primary")); }
     }
 }

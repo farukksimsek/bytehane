@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: poster_3
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: poster_3
   displayName: "Poster: Daha H\u0131zl\u0131"
   kind: 8
@@ -29,3 +29,7 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 999052326840369961, guid: 35f809e0e6d75da4a9ff7a8234c93b6e, type: 3}
   icon: {fileID: 2800000, guid: 0718ace79b2dae5459e803201e3d0340, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 254e6169a4d002e478b5a512e7333d9e, type: 3}
+  - {fileID: 2800000, guid: 2cfa15e8e99e2a241b1bfd4059d1f93a, type: 3}

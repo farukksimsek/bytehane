@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Gün saati, mağazanın açılıp kapanması ve gün geçişi.</summary>
     public class DayManager : GameSystem
@@ -19,11 +19,11 @@ namespace Bytehane
 
         public void Open()
         {
-            var s = Game.State; if (s.open || s.closedToday) return; s.open = true; s.minute = Mathf.Max(s.minute, s.openHour * 60); GameEvents.Notify("Mağaza açıldı. İyi satışlar!", ToastKind.Good); GameEvents.Play("zil"); GameEvents.RaiseShopToggled();
+            var s = Game.State; if (s.open || s.closedToday) return; s.open = true; s.minute = Mathf.Max(s.minute, s.openHour * 60); GameEvents.Notify(Loc.T("Mağaza açıldı. İyi satışlar!"), ToastKind.Good); GameEvents.Play("zil"); GameEvents.RaiseShopToggled();
         }
         public void Close()
         {
-            var s = Game.State; if (!s.open) return; s.open = false; s.closedToday = true; GameEvents.Notify("Mağaza kapandı. Hazır olunca günü bitirebilirsin.", ToastKind.Info); GameEvents.Play("zil"); GameEvents.RaiseShopToggled();
+            var s = Game.State; if (!s.open) return; s.open = false; s.closedToday = true; GameEvents.Notify(Loc.T("Mağaza kapandı. Hazır olunca günü bitirebilirsin."), ToastKind.Info); GameEvents.Play("zil"); GameEvents.RaiseShopToggled();
         }
 
         /// <summary>Faturaları işler, raporu kapatır ve ekrana verir.</summary>
@@ -36,7 +36,7 @@ namespace Bytehane
         {
             var s = Game.State; s.day++; s.minute = (s.openHour - .5f) * 60; s.open = s.closedToday = false; s.today = new DayReport { day = s.day, reputationStart = s.reputation }; s.campaigns.RemoveAll(c => c.endDay < s.day);
             Game.Inventory.ReceiveDeliveries(); Game.Events.OnNewDay(); Game.Progress.NewDailyGoals(); Game.Employees.NewDay(); Game.Jobs.NewDay(); ApplySun(); GameEvents.RaiseDayStarted(); Game.Manager.Autosave();
-            foreach (var p in Game.Db.products) if (p.releaseDay == s.day && p.releaseDay > 1 && p.unlockLevel <= s.shopLevel) GameEvents.Notify($"Yeni çıktı: {p.displayName}! İlk hafta talep yüksek.", ToastKind.Level);
+            foreach (var p in Game.Db.products) if (p.releaseDay == s.day && p.releaseDay > 1 && p.unlockLevel <= s.shopLevel) GameEvents.Notify(Loc.F($"Yeni çıktı: {p.Title}! İlk hafta talep yüksek."), ToastKind.Level);
         }
 
         void ApplySun()

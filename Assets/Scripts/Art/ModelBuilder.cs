@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Gövde + cam + dokulu yüzeyler + hareketli alt parçalardan oluşan bir model kurar.</summary>
     public class ModelBuilder

@@ -6,17 +6,17 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Bytehane.EditorTools
+namespace RigRepair.EditorTools
 {
     /// <summary>Kataloğu, materyalleri, modelleri, ikonları ve ses kütüphanesini proje dosyalarına yazar.</summary>
     public static class ContentBuilder
     {
         public const string Tex = "Assets/Art/Materials/Textures/", Mats = "Assets/Art/Materials/", Data = "Assets/ScriptableObjects/", Icons = "Assets/Art/UI/Icons/";
 
-        [MenuItem("Bytehane/1. İçeriği Üret")]
+        [MenuItem("RigRepair/1. İçeriği Üret")]
         public static void BuildContent()
         {
-            ImportSettings(); FontBuilder.Build(); var art = BuildArt(); var audio = BuildAudio(); var db = BuildData(art, audio); BuildPrefabs(db); BuildIcons(db); AssetDatabase.SaveAssets(); Debug.Log($"[Bytehane] İçerik hazır: {db.products.Count} ürün, {db.furniture.Count} mobilya, {db.faults.Count} arıza.");
+            ImportSettings(); FontBuilder.Build(); var art = BuildArt(); var audio = BuildAudio(); var db = BuildData(art, audio); BuildPrefabs(db); BuildIcons(db); AssetDatabase.SaveAssets(); Debug.Log($"[RigRepair] İçerik hazır: {db.products.Count} ürün, {db.furniture.Count} mobilya, {db.faults.Count} arıza.");
         }
 
         public static void Folder(string path) { path = path.TrimEnd('/'); if (AssetDatabase.IsValidFolder(path)) return; Directory.CreateDirectory(path); AssetDatabase.Refresh(); }
@@ -40,9 +40,9 @@ namespace Bytehane.EditorTools
         // ---------------- Materyaller ----------------
         static ArtLibrary BuildArt()
         {
-            Shader lit = Shader.Find("Bytehane/Lit"), tr = Shader.Find("Bytehane/Transparent"); if (!lit || !tr) throw new Exception("Bytehane gölgelendiricileri bulunamadı.");
+            Shader lit = Shader.Find("RigRepair/Lit"), tr = Shader.Find("RigRepair/Transparent"); if (!lit || !tr) throw new Exception("RigRepair gölgelendiricileri bulunamadı.");
             Texture2D T(string n) => AssetDatabase.LoadAssetAtPath<Texture2D>(Tex + n + ".png"); Material M(string n, Shader s, Action<Material> set) { var m = new Material(s) { name = n, enableInstancing = true }; set(m); return Save(m, Mats + n + ".mat"); }
-            var a = ScriptableObject.CreateInstance<ArtLibrary>(); a.name = "ArtLibrary"; a.main = M("Ana", lit, m => { }); a.wall = M("Duvar", lit, m => m.SetFloat("_Smoothness", -.1f)); a.prints = M("Baskilar", lit, m => m.SetTexture("_BaseMap", T("baskilar"))); a.screen = M("Ekran", lit, m => { m.SetTexture("_BaseMap", T("ekran")); m.SetFloat("_EmissionBoost", .9f); });
+            var a = ScriptableObject.CreateInstance<ArtLibrary>(); a.name = "ArtLibrary"; a.main = M("Ana", lit, m => { }); a.wall = M("Duvar", lit, m => m.SetFloat("_Smoothness", -.1f)); a.prints = M("Baskilar", lit, m => m.SetTexture("_BaseMap", T("baskilar_en"))); a.printsByLang = Loc.Codes.Select(c => T("baskilar_" + c)).ToArray(); a.screen = M("Ekran", lit, m => { m.SetTexture("_BaseMap", T("ekran")); m.SetFloat("_EmissionBoost", .9f); });
             a.floorWood = Floor("ZeminParke", "zemin_parke", .5f, .05f); a.floorTile = Floor("ZeminSeramik", "zemin_seramik", .5f, .25f); a.floorCarpet = Floor("ZeminHali", "zemin_hali", .5f, -.4f); a.floorConcrete = Floor("ZeminBeton", "zemin_beton", .25f, .3f); Material Floor(string n, string t, float uv, float sm) => M(n, lit, m => { m.SetTexture("_BaseMap", T(t)); m.SetFloat("_WorldUV", uv); m.SetFloat("_Smoothness", sm); });
             a.glass = M("Cam", tr, m => { m.SetColor("_BaseColor", new Color(.72f, .88f, .95f, .13f)); m.SetFloat("_Fresnel", .55f); }); a.ghost = M("Onizleme", tr, m => { m.SetColor("_BaseColor", new Color(.35f, 1, .5f, .45f)); m.SetFloat("_Fresnel", .3f); }); a.dust = M("Toz", tr, m => { m.SetColor("_BaseColor", new Color(.62f, .58f, .52f, .9f)); m.SetFloat("_VertexTint", 1); }); return Save(a, Data + "Settings/ArtLibrary.asset");
         }
@@ -60,9 +60,9 @@ namespace Bytehane.EditorTools
             AssetDatabase.StartAssetEditing();
             try
             {
-                foreach (var p in Catalog.Products()) { string path = Data + (p.IsPart ? "PCComponents/" : "Products/") + p.id + ".asset"; var old = AssetDatabase.LoadAssetAtPath<ProductDef>(path); if (old) { p.prefab = old.prefab; p.icon = old.icon; } db.products.Add(Save(p, path)); }
+                foreach (var p in Catalog.Products()) { string path = Data + (p.IsPart ? "PCComponents/" : "Products/") + p.id + ".asset"; var old = AssetDatabase.LoadAssetAtPath<ProductDef>(path); if (old) { p.prefab = old.prefab; p.icon = old.icon; p.icons = old.icons; } db.products.Add(Save(p, path)); }
                 foreach (var c in Catalog.Customers()) db.customers.Add(Save(c, Data + "Customers/" + c.id + ".asset")); foreach (var f in Catalog.Faults()) db.faults.Add(Save(f, Data + "Jobs/" + f.id + ".asset")); foreach (var e in Catalog.Expansions()) db.expansions.Add(Save(e, Data + "Upgrades/genisletme_" + e.id + ".asset")); foreach (var e in Catalog.Equipment()) db.equipment.Add(Save(e, Data + "Upgrades/" + e.id + ".asset")); foreach (var s in Catalog.Suppliers()) db.suppliers.Add(Save(s, Data + "Suppliers/" + s.id + ".asset"));
-                foreach (var f in Catalog.Furniture()) { string path = Data + "Furniture/" + f.id + ".asset"; var old = AssetDatabase.LoadAssetAtPath<FurnitureDef>(path); if (old) { f.prefab = old.prefab; f.icon = old.icon; } db.furniture.Add(Save(f, path)); }
+                foreach (var f in Catalog.Furniture()) { string path = Data + "Furniture/" + f.id + ".asset"; var old = AssetDatabase.LoadAssetAtPath<FurnitureDef>(path); if (old) { f.prefab = old.prefab; f.icon = old.icon; f.icons = old.icons; } db.furniture.Add(Save(f, path)); }
                 foreach (var e in Catalog.Events(id => db.products.Find(p => p.id == id))) db.events.Add(Save(e, Data + "Events/" + e.id + ".asset"));
             }
             finally { AssetDatabase.StopAssetEditing(); }
@@ -88,13 +88,18 @@ namespace Bytehane.EditorTools
         }
 
         // ---------------- İkonlar ----------------
-        [MenuItem("Bytehane/İkonları Yeniden Çiz")] public static void IconsOnly() { BuildIcons(AssetDatabase.LoadAssetAtPath<GameDatabase>("Assets/Resources/GameDatabase.asset")); AssetDatabase.SaveAssets(); }
+        [MenuItem("RigRepair/İkonları Yeniden Çiz")] public static void IconsOnly() { BuildIcons(AssetDatabase.LoadAssetAtPath<GameDatabase>("Assets/Resources/GameDatabase.asset")); AssetDatabase.SaveAssets(); }
         static void BuildIcons(GameDatabase db)
         {
             Folder(Icons); const int N = 256; RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Trilight; RenderSettings.ambientSkyColor = new Color(.72f, .76f, .84f); RenderSettings.ambientEquatorColor = new Color(.62f, .6f, .58f); RenderSettings.ambientGroundColor = new Color(.42f, .4f, .38f);
             var rt = new RenderTexture(N * 2, N * 2, 24, RenderTextureFormat.ARGB32, RenderTextureReadWrite.sRGB) { antiAliasing = 4 }; var cg = new GameObject("ikon_kamera"); var cam = cg.AddComponent<Camera>(); cam.enabled = false; cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = Color.clear; cam.fieldOfView = 22; cam.targetTexture = rt; cam.cullingMask = 1 << Layers.Thumb; cam.allowHDR = false; cam.nearClipPlane = .01f; cam.farClipPlane = 60;
             var lg = new GameObject("ikon_isik"); var li = lg.AddComponent<Light>(); li.type = LightType.Directional; li.intensity = 1.35f; li.color = new Color(1, .96f, .9f); li.transform.rotation = Quaternion.Euler(42, 34, 0); li.cullingMask = 1 << Layers.Thumb; var paths = new List<(Object o, string p)>();
             void Shot(Object def, string id, GameObject prefab, Vector3 view, float zoom)
+            {   // Üzerinde baskı (yazı) olan ürünlerin simgesi her dilde ayrı çizilir.
+                if (!prefab.GetComponentsInChildren<Renderer>(true).Any(r => r.sharedMaterials.Contains(db.art.prints))) { Draw(def, id, prefab, view, zoom); return; }
+                for (int l = 0; l < Loc.Codes.Length; l++) { db.art.prints.SetTexture("_BaseMap", db.art.printsByLang[l]); Draw(def, l == 0 ? id : id + "_" + Loc.Codes[l], prefab, view, zoom); } db.art.prints.SetTexture("_BaseMap", db.art.printsByLang[0]);
+            }
+            void Draw(Object def, string id, GameObject prefab, Vector3 view, float zoom)
             {
                 var g = Object.Instantiate(prefab); g.transform.position = new Vector3(0, 500, 0); ModelUtil.SetLayer(g, Layers.Thumb); foreach (var l in g.GetComponentsInChildren<Light>()) l.enabled = false; var b = ModelUtil.LocalBounds(g); var rot = Quaternion.Euler(view.x, view.y, 0); float ex = 0, ey = 0;
                 for (int i = 0; i < 8; i++) { var c = Quaternion.Inverse(rot) * Vector3.Scale(b.extents, new Vector3((i & 1) * 2 - 1, (i & 2) - 1, (i & 4) / 2 - 1)); ex = Mathf.Max(ex, Mathf.Abs(c.x)); ey = Mathf.Max(ey, Mathf.Abs(c.y)); }
@@ -105,7 +110,7 @@ namespace Bytehane.EditorTools
             foreach (var p in db.products) { bool flat = p.category is Category.Motherboard or Category.Cpu or Category.Ssd or Category.Hdd or Category.Fan or Category.Ram or Category.Game or Category.GameCode; Shot(p, p.id, p.prefab, p.category switch { Category.Ram => new Vector3(12, 62, 0), Category.Keyboard or Category.Mousepad or Category.Mouse => new Vector3(52, 24, 0), Category.Gpu => new Vector3(-32, 28, 0), _ when flat => new Vector3(14, 24, 0), _ => new Vector3(20, 32, 0) }, 1); }
             foreach (var f in db.furniture) Shot(f, f.id, f.prefab, f.kind == FurnitureKind.Rug ? new Vector3(58, 25, 0) : f.kind == FurnitureKind.WallDecor ? new Vector3(8, 18, 0) : new Vector3(24, 32, 0), 1);
             Object.DestroyImmediate(cg); Object.DestroyImmediate(lg); rt.Release(); AssetDatabase.Refresh();
-            foreach (var (o, p) in paths) { var ti = (TextureImporter)AssetImporter.GetAtPath(p); if (!ti.alphaIsTransparency || ti.wrapMode != TextureWrapMode.Clamp) { ti.alphaIsTransparency = true; ti.mipmapEnabled = true; ti.wrapMode = TextureWrapMode.Clamp; ti.maxTextureSize = 256; ti.textureCompression = TextureImporterCompression.CompressedHQ; ti.SaveAndReimport(); } var t = AssetDatabase.LoadAssetAtPath<Texture2D>(p); if (o is ProductDef pd) pd.icon = t; else if (o is FurnitureDef fd) fd.icon = t; EditorUtility.SetDirty(o); }
+            foreach (var (o, p) in paths) { var ti = (TextureImporter)AssetImporter.GetAtPath(p); if (!ti.alphaIsTransparency || ti.wrapMode != TextureWrapMode.Clamp) { ti.alphaIsTransparency = true; ti.mipmapEnabled = true; ti.wrapMode = TextureWrapMode.Clamp; ti.maxTextureSize = 256; ti.textureCompression = TextureImporterCompression.CompressedHQ; ti.SaveAndReimport(); } var t = AssetDatabase.LoadAssetAtPath<Texture2D>(p); int li2 = Array.FindIndex(Loc.Codes, c => p.EndsWith("_" + c + ".png")); if (o is ProductDef pd) { if (li2 < 0) { pd.icon = t; pd.icons = null; } else (pd.icons ??= new Texture2D[Loc.Codes.Length])[li2] = t; } else if (o is FurnitureDef fd) { if (li2 < 0) { fd.icon = t; fd.icons = null; } else (fd.icons ??= new Texture2D[Loc.Codes.Length])[li2] = t; } EditorUtility.SetDirty(o); }
         }
     }
 }

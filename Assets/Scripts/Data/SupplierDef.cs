@@ -1,12 +1,14 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
-    [CreateAssetMenu(menuName = "Bytehane/Tedarikçi")]
+    [CreateAssetMenu(menuName = "RigRepair/Tedarikçi")]
     public class SupplierDef : ScriptableObject
     {
         public string id;
         public string displayName;
+        public string Title => Loc.T(displayName);
+        public string Desc => Loc.T(description);
         [TextArea] public string description;
         public int tier = 1;
         public int shopLevel = 1;

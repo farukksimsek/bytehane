@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: mic_basic
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: mic_basic
   displayName: "F\u0131s\u0131lt\u0131 USB"
   brand: "F\u0131s\u0131lt\u0131"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 8779166766679211993, guid: 9fe1b021607b6074987aa8a8884d7464, type: 3}
   icon: {fileID: 2800000, guid: e915f9508f9f0fb438e85e035cb7e0e0, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

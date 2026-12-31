@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Üstten, hafif izometrik takip kamerası; yumuşak zoom, harita sınırı ve odaklanma.</summary>
     [RequireComponent(typeof(Camera))]

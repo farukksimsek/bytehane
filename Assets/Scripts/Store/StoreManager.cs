@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// Mağaza binası: açılmış alanlardan zemin/duvar üretir, mobilyaları yerleştirir,
@@ -188,8 +188,9 @@ namespace Bytehane
         void BuildOutside()
         {
             outside = new GameObject("Sokak").transform; outside.SetParent(transform); var art = Game.Art; var k = new MeshKit();
-            k.Paint(ModelUtil.Hex("A9C48B"), .05f).Box(10, -.16f, 8, 90, .2f, 60, 0); k.Paint(ModelUtil.Hex("CFC7BA"), .15f).Box(10, -.06f, -1.62f, 64, .1f, 3.0f, .01f); k.Paint(ModelUtil.Hex("B7AE9F"), .15f); for (int i = 0; i < 43; i++) k.Box(-21 + i * 1.5f, -.0095f, -1.62f, .02f, .004f, 3, 0); k.Box(10, -.0095f, -1.62f, 64, .004f, .02f, 0);
-            k.Paint(ModelUtil.Hex("E8E1D4"), .2f).Box(10, -.05f, -3.2f, 64, .12f, .2f, .02f); k.Paint(ModelUtil.Hex("565C68"), .1f).Box(10, -.12f, -6.3f, 64, .12f, 6f, 0); k.Paint(ModelUtil.Hex("F2EFE6"), .1f); for (int i = 0; i < 22; i++) k.Box(-20 + i * 3f, -.058f, -6.3f, 1.5f, .006f, .12f, 0); for (int i = 0; i < 6; i++) k.Box(3.4f + i * .62f, -.058f, -6.3f, .34f, .006f, 5.2f, 0); k.Paint(ModelUtil.Hex("CFC7BA"), .15f).Box(10, -.06f, -10.6f, 64, .12f, 2.6f, .01f);
+            k.Paint(ModelUtil.Hex("A9C48B"), .05f).Box(10, -.16f, 17.4f, 90, .2f, 41.2f, 0).Box(10, -.16f, -16.75f, 90, .2f, 10.5f, 0); // Çimen yolun altına girmez: aynı yükseklikte iki yüzey titrer.
+            k.Paint(ModelUtil.Hex("CFC7BA"), .15f).Box(10, -.06f, -1.62f, 90, .1f, 3.0f, .01f); k.Paint(ModelUtil.Hex("B7AE9F"), .15f); for (int i = 0; i < 59; i++) k.Box(-34.5f + i * 1.5f, -.009f, -1.62f, .02f, .01f, 3, 0); k.Box(10, -.009f, -1.62f, 90, .01f, .02f, 0);
+            k.Paint(ModelUtil.Hex("E8E1D4"), .2f).Box(10, -.05f, -3.2f, 90, .12f, .2f, .02f); k.Paint(ModelUtil.Hex("565C68"), .1f).Box(10, -.12f, -6.3f, 90, .12f, 6.1f, 0); k.Paint(ModelUtil.Hex("F2EFE6"), .1f); for (int i = 0; i < 30; i++) if (i is not (12 or 13)) k.Box(-34 + i * 3f, -.057f, -6.3f, 1.5f, .012f, .12f, 0); for (int i = 0; i < 6; i++) k.Box(3.4f + i * .62f, -.057f, -6.3f, .34f, .012f, 5.2f, 0); k.Paint(ModelUtil.Hex("CFC7BA"), .15f).Box(10, -.06f, -10.6f, 90, .12f, 2.6f, .01f);
             Mesh("zemin", k, art.main, outside, true); Collider(outside, new Vector3(10, -.055f, -1.6f), new Vector3(40, .1f, 3.2f), Layers.Floor);
             foreach (var x in new[] { -9.9f, 29.9f }) Collider(outside, new Vector3(x, 1, -1.6f), new Vector3(.2f, 2, 3.6f), 2); Collider(outside, new Vector3(10, 1, -3.3f), new Vector3(40, 2, .2f), 2);
             void Put(ModelBuilder b, float x, float z, float ry = 0, float s = 1) { var g = b.Create(art, outside); g.transform.SetPositionAndRotation(new Vector3(x, 0, z), Quaternion.Euler(0, ry, 0)); g.transform.localScale = Vector3.one * s; }

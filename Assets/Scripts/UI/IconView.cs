@@ -3,7 +3,7 @@ using System.Globalization;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>
     /// Vektör ikon. 24x24 ızgarada kısa bir yol diliyle tanımlanır:

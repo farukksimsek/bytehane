@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 03c0af4bce5d9294b86e0cc0752aae68, type: 3}
   m_Name: eq_hava
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.EquipmentDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.EquipmentDef
   id: eq_hava
   displayName: "Bas\u0131n\xE7l\u0131 Hava Makinesi"
   description: "Hava arac\u0131 daha geni\u015F alan\u0131, daha h\u0131zl\u0131 temizler."

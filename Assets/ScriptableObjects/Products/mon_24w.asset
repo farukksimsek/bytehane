@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: mon_24w
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: mon_24w
   displayName: Berrak 24" Beyaz
   brand: Berrak
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 2202189253029394567, guid: 7c1d763766d708b4daa392adcb618b85, type: 3}
   icon: {fileID: 2800000, guid: 97fafc52975a2af4faba89fed41091f0, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

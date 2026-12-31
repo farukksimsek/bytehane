@@ -5,6 +5,15 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
 ROOT = Path(__file__).resolve().parent.parent; OUT = ROOT / "Assets/Art/Materials/Textures"; F = "C:/Windows/Fonts/"
 S = 512; K = 2; N = S * K
+# Türkçe yazı → (İngilizce, İspanyolca). Her dil için ayrı atlas üretilir.
+LANG = "tr"
+TXT = {
+    "PC OYUNU": ("PC GAME", "JUEGO DE PC"), "AKSİYON": ("ACTION", "ACCIÓN"), "MACERA": ("ADVENTURE", "AVENTURA"), "YARIŞ": ("RACING", "CARRERAS"), "SPOR": ("SPORTS", "DEPORTES"), "STRATEJİ": ("STRATEGY", "ESTRATEGIA"), "SİMÜLASYON": ("SIMULATION", "SIMULACIÓN"), "KORKU": ("HORROR", "TERROR"),
+    "NEON AVCISI": ("NEON HUNTER",) * 2, "KAYIP VADİ": ("LOST VALLEY",) * 2, "ASFALT RÜZGÂRI": ("ASPHALT WIND",) * 2, "SAHA 27": ("PITCH 27",) * 2, "YILDIZLAR LİGİ": ("LEAGUE OF STARS",) * 2, "KALE VE TAÇ": ("CASTLE & CROWN",) * 2, "ÇİFTLİK GÜNLERİ": ("FARM DAYS",) * 2, "EJDER YEMİNİ": ("WYRM'S OATH",) * 2, "SESSİZ KÖŞK": ("SILENT MANOR",) * 2, "GÖK FİLOSU": ("SKY FLEET",) * 2, "MAVİ PUSULA": ("BLUE COMPASS",) * 2, "TOZ RALLİSİ": ("DUST RALLY",) * 2, "POTA KRALLARI": ("HOOP KINGS",) * 2, "YILDIZ KOLONİSİ": ("STAR COLONY",) * 2, "TATLI DÜKKÂN": ("SWEET SHOP",) * 2, "ORMAN BÜYÜCÜSÜ": ("FOREST MAGE",) * 2, "13. KAPI": ("THE 13TH DOOR",) * 2,
+    "TOPLA": ("BUILD", "MONTA"), "KENDİ PC'Nİ KUR": ("BUILD YOUR OWN PC", "MONTA TU PROPIO PC"), "OYUN GECESİ": ("GAME NIGHT", "NOCHE GAMER"), "HER CUMA": ("EVERY FRIDAY", "CADA VIERNES"), "DAHA HIZLI": ("FASTER", "MÁS RÁPIDO"), "HER ZAMAN": ("EVERY TIME", "SIEMPRE"),
+    "AÇIK!": ("OPEN!", "¡ABIERTO!"), "Tamir": ("Repairs", "Reparaciones"), "PC toplama": ("Custom PCs", "PC a medida"), "Oyunlar": ("Games", "Juegos"), "buyurun, bakın": ("come on in", "pasen y vean"), "SATILIK": ("FOR SALE", "EN VENTA"), "Mağazanı büyüt": ("Expand your shop", "Amplía tu tienda"), "Yönetim > Geliştirmeler": ("Manage > Upgrades", "Gestión > Mejoras"),
+    "RPG": ("RPG",) * 2, "BYTE": ("BYTE",) * 2, "ARCADE": ("ARCADE",) * 2, "RIG & REPAIR": ("RIG & REPAIR",) * 2,
+}
 def font(n, s): return ImageFont.truetype(F + n, int(s * K))
 def rgb(h): return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 def grad(a, b, c=None):
@@ -21,6 +30,7 @@ class Art:
     def glow(s, x, y, r, c, a=.8):
         g = Image.new("L", (N, N), 0); ImageDraw.Draw(g).ellipse([(x - r) * K, (y - r) * K, (x + r) * K, (y + r) * K], fill=int(255 * a)); g = g.filter(ImageFilter.GaussianBlur(r * K * .45)); s.im.paste(Image.new("RGB", (N, N), rgb(c)), (0, 0), g); s.d = ImageDraw.Draw(s.im)
     def T(s, t, y, size, c, f="impact.ttf", sh="000000", x=256, maxw=470):
+        if LANG != "tr": t = TXT[t][0 if LANG == "en" else 1]
         ft = font(f, size)
         while ft.getlength(t) > maxw * K: size -= 2; ft = font(f, size)
         if sh: s.d.text((x * K + 4 * K, y * K + 4 * K), t, font=ft, fill=rgb(sh), anchor="mm")
@@ -69,14 +79,14 @@ def posters():
     a = Art("F7C59F", "EF6F6C", "5B2A6F"); a.E(256, 250, 120, 120, "FFE9B8"); a.R(160, 260, 192, 86, "20242C", 40); a.E(200, 330, 40, 46, "20242C"); a.E(312, 330, 40, 46, "20242C"); a.R(196, 282, 14, 40, "FFFFFF", 3); a.R(183, 295, 40, 14, "FFFFFF", 3); a.E(306, 288, 9, 9, "F2C14E"); a.E(328, 304, 9, 9, "2BB3A3"); a.T("OYUN GECESİ", 90, 80, "FFFFFF"); a.T("HER CUMA", 450, 52, "FFE9B8", "bahnschrift.ttf"); o.append(a.done())
     a = Art("16213E", "3B5BA5", "9AD1F2"); [a.R(76 + i * 62, 360 - h, 46, h, c, 6) for i, (h, c) in enumerate(((70, "2BB3A3"), (110, "4CC29A"), (150, "F2C14E"), (200, "F28C4B"), (240, "EF6F6C"), (170, "B58CFF")))]; a.T("DAHA HIZLI", 430, 70, "FFFFFF"); a.T("HER ZAMAN", 485, 36, "D6ECFA", "bahnschrift.ttf", None); o.append(a.done())
     a = Art("1A0F2E", "5B1E7A", "F25CA2"); [a.L([(0, 330 + i * i * 7), (512, 330 + i * i * 7)], "FF9AD5", 2) for i in range(6)]; [a.L([(256, 330), (256 + i * 110, 512)], "FF9AD5", 2) for i in range(-5, 6)]; a.E(256, 240, 90, 90, "FFD166"); a.T("BYTE", 120, 130, "7FF2FF"); a.T("ARCADE", 405, 104, "FFFFFF"); o.append(a.done())
-    a = Art("232A36", "232A36"); a.R(22, 22, 468, 468, "F8F4EB", 26); a.T("AÇIK!", 120, 120, "1F9E90", "impact.ttf", None); a.T("Tamir", 220, 52, "232A36", "segoeuib.ttf", None); a.T("PC toplama", 290, 52, "232A36", "segoeuib.ttf", None); a.T("Oyunlar", 360, 52, "232A36", "segoeuib.ttf", None); a.T("buyurun, bakın", 440, 38, "E8833A", "segoeprb.ttf", None); o.append(a.done())
+    a = Art("232A36", "232A36"); a.R(22, 22, 468, 468, "F8F4EB", 26); a.T("AÇIK!", 120, 120, "1F9E90", "impact.ttf", None, 256, 420); a.T("Tamir", 220, 52, "232A36", "segoeuib.ttf", None); a.T("PC toplama", 290, 52, "232A36", "segoeuib.ttf", None); a.T("Oyunlar", 360, 52, "232A36", "segoeuib.ttf", None); a.T("buyurun, bakın", 440, 38, "E8833A", "segoeprb.ttf", None); o.append(a.done())
     a = Art("E8833A", "D9652B"); a.R(26, 26, 460, 460, "FFF6E6", 20); a.T("SATILIK", 190, 118, "D6493F", "impact.ttf", None); a.T("Mağazanı büyüt", 300, 50, "232A36", "segoeuib.ttf", None); a.T("Yönetim > Geliştirmeler", 375, 34, "6F747E", "segoeuib.ttf", None); o.append(a.done())
-    a = Art("1E2430", "1E2430"); a.T("BYTEHANE", 256, 92, "FFFFFF", "bahnschrift.ttf", None, 256, 490); o.append(a.done())
+    a = Art("1E2430", "1E2430"); a.T("RIG & REPAIR", 256, 92, "FFFFFF", "bahnschrift.ttf", None, 256, 490); o.append(a.done())
     return o
 def atlas():
     cells = covers() + posters(); assert len(cells) == 23, len(cells); im = Image.new("RGB", (S * 5, S * 5), (30, 36, 48))
     for i, c in enumerate(cells): im.paste(c, ((i % 5) * S, (4 - i // 5) * S))   # Unity'de v aşağıdan yukarı
-    im.save(OUT / "baskilar.png", optimize=True)
+    im.save(OUT / f"baskilar_{LANG}.png", optimize=True)
 def noise(n, scale, seed):
     r = np.random.default_rng(seed); g = r.random((scale, scale)); im = Image.fromarray((np.pad(g, 1, mode="wrap") * 255).astype("uint8")); return np.asarray(im.resize((n + 2 * n // scale,) * 2, Image.BICUBIC).crop((n // scale, n // scale, n // scale + n, n // scale + n)), float) / 255
 def floors():
@@ -99,4 +109,6 @@ def floors():
     b = np.ones((n, n, 3)) * np.array([.66, .67, .68]) * (1 + ((noise(n, 8, 1) - .5) * .16 + (noise(n, 32, 7) - .5) * .07)[..., None]); Image.fromarray((np.clip(b, 0, 1) * 255).astype("uint8")).save(OUT / "zemin_beton.png")
 def screen():
     a = Art("0F2A4A", "1F6F8F", "F2A65C"); a.P([(0, 512), (0, 340), (140, 240), (260, 330), (380, 210), (512, 330), (512, 512)], "123A52"); a.P([(0, 512), (0, 420), (200, 350), (512, 440), (512, 512)], "0B2536"); a.E(390, 150, 36, 36, "FFE9B8"); a.R(0, 474, 512, 38, "10161F"); [a.R(190 + i * 28, 482, 20, 22, c, 5) for i, c in enumerate(("2BB3A3", "F28C4B", "F2C14E", "5C8FD6", "EF6F6C"))]; [a.R(20, 30 + i * 62, 34, 34, c, 8) for i, c in enumerate(("F2C14E", "2BB3A3", "EF6F6C"))]; a.done().save(OUT / "ekran.png")
-OUT.mkdir(parents=True, exist_ok=True); atlas(); floors(); screen(); print("tamam")
+OUT.mkdir(parents=True, exist_ok=True)
+for LANG in ("en", "tr", "es"): atlas()
+floors(); screen(); print("tamam")

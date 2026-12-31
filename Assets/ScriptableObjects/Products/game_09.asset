@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_09
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_09
   displayName: "G\xF6k Filosu"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 3742787491297966457, guid: 716058828574044419acba4782267e84, type: 3}
   icon: {fileID: 2800000, guid: 4d5a0b0f4e8b0bb439b90a1ce0405e78, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: a112e8e8508b1bf42968f8b1f49c86fa, type: 3}
+  - {fileID: 2800000, guid: 5899bbc5ecb96c943987aedb7e292819, type: 3}
   genre: 1
   releaseDay: 4

@@ -1,7 +1,7 @@
 using UnityEngine;
-using static Bytehane.ModelUtil;
+using static RigRepair.ModelUtil;
 
-namespace Bytehane
+namespace RigRepair
 {
     public struct CharacterLook
     {

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_16
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_16
   displayName: "13. Kap\u0131"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 6708446014115231484, guid: a1acff4f2cba18a48b0bf54da4f6fde9, type: 3}
   icon: {fileID: 2800000, guid: d67620125ee1ba0428d297bc834d6e15, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 45f3be3ea56493f418193edecbc4ccd0, type: 3}
+  - {fileID: 2800000, guid: 37140ebb82e4eba47b57df5d0a9dd66b, type: 3}
   genre: 8
   releaseDay: 32

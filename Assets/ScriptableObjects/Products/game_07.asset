@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_07
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_07
   displayName: Ejder Yemini
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 7161245679187280798, guid: a4628afafe0e68d479f8d6814027790f, type: 3}
   icon: {fileID: 2800000, guid: 3c0cc69a992dde64e97d7113c57b588c, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: ef5342a40ab4df74281977d837c12c55, type: 3}
+  - {fileID: 2800000, guid: aa91ea12d561741499ef44428ad1cade, type: 3}
   genre: 7
   releaseDay: 0

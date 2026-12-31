@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: raf_parca
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: raf_parca
   displayName: "Par\xE7a Raf\u0131"
   kind: 0
@@ -38,3 +38,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 5177687097528171919, guid: bb76c4657f1d83747acf55cedfabd60d, type: 3}
   icon: {fileID: 2800000, guid: 97519100b16e4c147b288bb004b88283, type: 3}
+  icons: []

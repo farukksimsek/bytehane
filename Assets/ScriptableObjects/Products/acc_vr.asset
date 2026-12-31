@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: acc_vr
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: acc_vr
   displayName: "Ufuk VR Ba\u015Fl\u0131\u011F\u0131"
   brand: Ufuk
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 2
   prefab: {fileID: 7142609500231197709, guid: 697f647072976b84db4086e411c7bc16, type: 3}
   icon: {fileID: 2800000, guid: f499de6aa5dd70148be355541189a50a, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

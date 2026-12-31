@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: ms_white
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: ms_white
   displayName: "S\xFCrg\xFC Beyaz"
   brand: "S\xFCrg\xFC"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 693104003134516240, guid: 224376b9214e4e04782caf2c449d8b06, type: 3}
   icon: {fileID: 2800000, guid: 13a341df29c69854ca2eb80c69a16849, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

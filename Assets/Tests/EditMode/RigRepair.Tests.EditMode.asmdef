@@ -1,0 +1,1 @@
+{ "name": "RigRepair.Tests.EditMode", "rootNamespace": "RigRepair.Tests", "references": ["RigRepair.Runtime", "RigRepair.Editor", "UnityEngine.TestRunner", "UnityEditor.TestRunner"], "includePlatforms": ["Editor"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: setup_masasi
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: setup_masasi
   displayName: "Setup Tasar\u0131m Masas\u0131"
   kind: 4
@@ -29,3 +29,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 9137381952267151812, guid: 9d8d33395419b1b4998b7d0054df3c45, type: 3}
   icon: {fileID: 2800000, guid: 447c0cdae06636545a288d4fc145b0c8, type: 3}
+  icons: []

@@ -8,23 +8,23 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
-namespace Bytehane.EditorTools
+namespace RigRepair.EditorTools
 {
     /// <summary>Proje ayarları, URP kalite seviyeleri, tek tuşla kurulum ve Windows build.</summary>
     public static class ProjectSetup
     {
-        const string Dir = "Assets/Settings/"; public const string BuildPath = "Build/Bytehane/Bytehane.exe";
+        const string Dir = "Assets/Settings/"; public const string BuildPath = "Build/RigRepair/RigRepair.exe";
 
-        [MenuItem("Bytehane/0. Her Şeyi Kur (ayar + içerik + sahneler)")] public static void All() { Settings(); ContentBuilder.BuildContent(); SceneBuilder.BuildScenes(); }
+        [MenuItem("RigRepair/0. Her Şeyi Kur (ayar + içerik + sahneler)")] public static void All() { Settings(); ContentBuilder.BuildContent(); SceneBuilder.BuildScenes(); }
 
-        [MenuItem("Bytehane/Sahneleri Yenile ve Build Al")] public static void Rebuild() { ContentBuilder.BuildContent(); SceneBuilder.BuildScenes(); Build(); }
-        [MenuItem("Bytehane/Proje Ayarlarını Uygula")]
+        [MenuItem("RigRepair/Sahneleri Yenile ve Build Al")] public static void Rebuild() { ContentBuilder.BuildContent(); SceneBuilder.BuildScenes(); Build(); }
+        [MenuItem("RigRepair/Proje Ayarlarını Uygula")]
         public static void Settings()
         {
-            PlayerSettings.companyName = "Bytehane"; PlayerSettings.productName = "Bytehane"; PlayerSettings.bundleVersion = "1.0.0"; PlayerSettings.colorSpace = ColorSpace.Linear; PlayerSettings.defaultScreenWidth = 1920; PlayerSettings.defaultScreenHeight = 1080; PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow; PlayerSettings.resizableWindow = true; PlayerSettings.runInBackground = true; PlayerSettings.SetScriptingBackend(NamedBuildTarget.Standalone, ScriptingImplementation.Mono2x);
+            PlayerSettings.companyName = "farukksimsek"; PlayerSettings.productName = "Rig & Repair"; PlayerSettings.bundleVersion = "1.1.0"; PlayerSettings.colorSpace = ColorSpace.Linear; PlayerSettings.defaultScreenWidth = 1920; PlayerSettings.defaultScreenHeight = 1080; PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow; PlayerSettings.resizableWindow = true; PlayerSettings.runInBackground = true; PlayerSettings.SetScriptingBackend(NamedBuildTarget.Standalone, ScriptingImplementation.Mono2x);
             var ps = new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/ProjectSettings.asset")[0]); var ih = ps.FindProperty("activeInputHandler"); if (ih != null) ih.intValue = 1; ps.ApplyModifiedPropertiesWithoutUndo();
             var tm = new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/TagManager.asset")[0]); var ly = tm.FindProperty("layers"); foreach (var (i, n) in new[] { (Layers.Floor, "Zemin"), (Layers.Furniture, "Mobilya"), (Layers.Character, "Karakter"), (Layers.Wall, "Duvar"), (Layers.Bench, "Tezgah"), (Layers.Thumb, "Yardimci") }) ly.GetArrayElementAtIndex(i).stringValue = n; tm.ApplyModifiedPropertiesWithoutUndo();
-            Pipelines(); AssetDatabase.SaveAssets(); Debug.Log("[Bytehane] Proje ayarları uygulandı.");
+            Pipelines(); AssetDatabase.SaveAssets(); Debug.Log("[RigRepair] Proje ayarları uygulandı.");
         }
 
         static void Pipelines()
@@ -55,11 +55,11 @@ namespace Bytehane.EditorTools
         }
 
         public static void FontAndBuild() { FontBuilder.Build(); Build(); }
-        [MenuItem("Bytehane/3. Windows Build Al")]
+        [MenuItem("RigRepair/3. Windows Build Al")]
         public static void Build()
         {
             Directory.CreateDirectory(Path.GetDirectoryName(BuildPath)); var r = BuildPipeline.BuildPlayer(new BuildPlayerOptions { scenes = SceneBuilder.Scenes, locationPathName = BuildPath, target = BuildTarget.StandaloneWindows64, options = BuildOptions.None });
-            Debug.Log($"[Bytehane] Build: {r.summary.result}, {r.summary.totalErrors} hata, {r.summary.totalSize / 1048576} MB, {r.summary.totalTime.TotalSeconds:0} sn"); if (r.summary.result != BuildResult.Succeeded && Application.isBatchMode) EditorApplication.Exit(3);
+            Debug.Log($"[RigRepair] Build: {r.summary.result}, {r.summary.totalErrors} hata, {r.summary.totalSize / 1048576} MB, {r.summary.totalTime.TotalSeconds:0} sn"); if (r.summary.result != BuildResult.Succeeded && Application.isBatchMode) EditorApplication.Exit(3);
         }
     }
 }

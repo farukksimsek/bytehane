@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: game_06
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: game_06
   displayName: "\xC7iftlik G\xFCnleri"
   brand: PC Oyunu
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 5490450878926910690, guid: b752815e307c8e041af990e9283c57c5, type: 3}
   icon: {fileID: 2800000, guid: 190311d80227dde46ab07ee539d8136a, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 3a9d43faec6ffce4b9dcac648ac7b81c, type: 3}
+  - {fileID: 2800000, guid: 136b4b5407f74514687b09fa5aea8938, type: 3}
   genre: 6
   releaseDay: 0

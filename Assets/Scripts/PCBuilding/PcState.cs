@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Bytehane
+namespace RigRepair
 {
     public enum Slot { Motherboard, Cpu, Cooler, RamA1, RamA2, RamB1, RamB2, Ssd, Psu, Gpu, FanFront, FanRear }
 
@@ -59,8 +59,8 @@ namespace Bytehane
 
         public static string SlotName(Slot s) => s switch
         {
-            Slot.Motherboard => "Anakart", Slot.Cpu => "İşlemci", Slot.Cooler => "Soğutucu", Slot.Ssd => "Disk", Slot.Psu => "Güç kaynağı",
-            Slot.Gpu => "Ekran kartı", Slot.FanFront => "Ön fan", Slot.FanRear => "Arka fan", _ => "RAM " + s.ToString().Substring(3)
+            Slot.Motherboard => Loc.T("Anakart"), Slot.Cpu => Loc.T("İşlemci"), Slot.Cooler => Loc.T("Soğutucu"), Slot.Ssd => Loc.T("Disk"), Slot.Psu => Loc.T("Güç kaynağı"),
+            Slot.Gpu => Loc.T("Ekran kartı"), Slot.FanFront => Loc.T("Ön fan"), Slot.FanRear => Loc.T("Arka fan"), _ => Loc.T("RAM ") + s.ToString().Substring(3)
         };
 
         /// <summary>Slotta bağlanması gereken bir kablo var mı?</summary>
@@ -83,27 +83,27 @@ namespace Bytehane
 
         // ---- İşlem kuralları: null = olur, değilse oyuncuya gösterilecek açıklama ----
 
-        public string CanRemovePanel() => !panelOn ? "Kapak zaten açık." : panelScrews != 0 ? "Önce kapağın vidalarını sök." : null;
+        public string CanRemovePanel() => !panelOn ? Loc.T("Kapak zaten açık.") : panelScrews != 0 ? Loc.T("Önce kapağın vidalarını sök.") : null;
 
-        public string CanTouchInside() => panelOn ? "Önce kasa kapağını aç." : null;
+        public string CanTouchInside() => panelOn ? Loc.T("Önce kasa kapağını aç.") : null;
 
         public static bool OnMotherboard(Slot s) => s is Slot.Cpu or Slot.Cooler or Slot.Ssd or Slot.Gpu || IsRam(s);
         /// <summary>Büyük anakartlarda M.2 yuvası ekran kartının altında kalır.</summary>
-        string UnderGpu(Slot s, PcPartDef p, GameDatabase db) => s == Slot.Ssd && Has(Slot.Gpu) && p != null && p.category == Category.Ssd && Part(Slot.Motherboard, db) is { } mb && mb.formFactor != FormFactor.ITX ? "M.2 yuvası ekran kartının altında. Önce ekran kartını çıkar." : null;
+        string UnderGpu(Slot s, PcPartDef p, GameDatabase db) => s == Slot.Ssd && Has(Slot.Gpu) && p != null && p.category == Category.Ssd && Part(Slot.Motherboard, db) is { } mb && mb.formFactor != FormFactor.ITX ? Loc.T("M.2 yuvası ekran kartının altında. Önce ekran kartını çıkar.") : null;
 
         public string CanScrew(Slot s, GameDatabase db)
         {
             if (CanTouchInside() is { } m) return m;
             if (UnderGpu(s, Part(s, db), db) is { } u) return u;
-            return Has(s) ? null : "Bu yuvada parça yok.";
+            return Has(s) ? null : Loc.T("Bu yuvada parça yok.");
         }
 
         public string CanToggleCable(Slot s, GameDatabase db)
         {
             if (CanTouchInside() is { } m) return m;
-            if (!NeedsCable(s, db)) return "Bu parçanın kablosu yok.";
-            if (!this[s].cable && s is Slot.Motherboard or Slot.Gpu && !this[s].cable && !Has(Slot.Psu)) return "Önce güç kaynağını tak.";
-            if (!this[s].cable && s is Slot.Cooler or Slot.FanFront or Slot.FanRear && !this[s].cable && !Has(Slot.Motherboard)) return "Önce anakartı tak.";
+            if (!NeedsCable(s, db)) return Loc.T("Bu parçanın kablosu yok.");
+            if (!this[s].cable && s is Slot.Motherboard or Slot.Gpu && !this[s].cable && !Has(Slot.Psu)) return Loc.T("Önce güç kaynağını tak.");
+            if (!this[s].cable && s is Slot.Cooler or Slot.FanFront or Slot.FanRear && !this[s].cable && !Has(Slot.Motherboard)) return Loc.T("Önce anakartı tak.");
             return null;
         }
 
@@ -111,49 +111,49 @@ namespace Bytehane
         {
             if (CanTouchInside() is { } m) return m;
             var st = this[s];
-            if (!st.Filled) return "Bu yuva boş.";
+            if (!st.Filled) return Loc.T("Bu yuva boş.");
             if (UnderGpu(s, Part(s, db), db) is { } u) return u;
-            if (st.cable && NeedsCable(s, db)) return s == Slot.Gpu ? "Önce ekran kartının güç kablosunu çıkar." : "Önce kablosunu çıkar.";
-            if (st.screws != 0) return "Önce vidalarını sök.";
-            if (s == Slot.Cpu && Has(Slot.Cooler)) return "Önce soğutucuyu sök.";
-            if (s == Slot.Psu && (this[Slot.Motherboard].cable || this[Slot.Gpu].cable)) return "Önce güç kablolarını çıkar (anakart ve ekran kartı).";
+            if (st.cable && NeedsCable(s, db)) return s == Slot.Gpu ? Loc.T("Önce ekran kartının güç kablosunu çıkar.") : Loc.T("Önce kablosunu çıkar.");
+            if (st.screws != 0) return Loc.T("Önce vidalarını sök.");
+            if (s == Slot.Cpu && Has(Slot.Cooler)) return Loc.T("Önce soğutucuyu sök.");
+            if (s == Slot.Psu && (this[Slot.Motherboard].cable || this[Slot.Gpu].cable)) return Loc.T("Önce güç kablolarını çıkar (anakart ve ekran kartı).");
             if (s == Slot.Motherboard)
                 foreach (var o in slots)
-                    if (o.Filled && o.slot is not (Slot.Motherboard or Slot.Psu or Slot.FanFront or Slot.FanRear)) return "Önce anakartın üzerindeki parçaları sök.";
+                    if (o.Filled && o.slot is not (Slot.Motherboard or Slot.Psu or Slot.FanFront or Slot.FanRear)) return Loc.T("Önce anakartın üzerindeki parçaları sök.");
             return null;
         }
 
         public string CanInstall(Slot s, PcPartDef p, GameDatabase db)
         {
             if (CanTouchInside() is { } m) return m;
-            if (p == null) return "Parça bulunamadı.";
-            if (Has(s)) return "Bu yuva dolu.";
+            if (p == null) return Loc.T("Parça bulunamadı.");
+            if (Has(s)) return Loc.T("Bu yuva dolu.");
             bool diskOk = s == Slot.Ssd && p.category is Category.Ssd or Category.Hdd;
-            if (!(s == Slot.Ssd ? diskOk : p.category == CategoryOf(s))) return $"{CategoryInfo.Name(p.category)} buraya takılmaz.";
+            if (!(s == Slot.Ssd ? diskOk : p.category == CategoryOf(s))) return Loc.F($"{CategoryInfo.Name(p.category)} buraya takılmaz.");
             var mb = Part(Slot.Motherboard, db); var cs = db.Part(caseId); var cpu = Part(Slot.Cpu, db);
             switch (s)
             {
                 case Slot.Motherboard: return Compatibility.CaseBoard(cs, p);
                 case Slot.Psu: return null;
                 case Slot.FanFront: case Slot.FanRear:
-                    return cs != null && cs.fanSlots < (s == Slot.FanFront ? 2 : 1) ? "Kasada bu fan için yer yok." : null;
+                    return cs != null && cs.fanSlots < (s == Slot.FanFront ? 2 : 1) ? Loc.T("Kasada bu fan için yer yok.") : null;
             }
-            if (mb == null) return "Önce anakartı kasaya tak.";
+            if (mb == null) return Loc.T("Önce anakartı kasaya tak.");
             if (UnderGpu(s, p, db) is { } u) return u;
             if (IsRam(s))
             {
-                if (mb.ramSlots < 4 && s is Slot.RamA1 or Slot.RamB1 && mb.ramSlots < 4) return "Bu anakartta o yuva yok.";
+                if (mb.ramSlots < 4 && s is Slot.RamA1 or Slot.RamB1 && mb.ramSlots < 4) return Loc.T("Bu anakartta o yuva yok.");
                 if (Compatibility.BoardRam(mb, p) is { } r) return r;
-                if (s is not Slot.RamA2 && !Has(Slot.RamA2)) return "Yanlış yuva! İlk RAM işlemciden sayınca 2. yuvaya (A2) takılmalı.";
-                if (s is Slot.RamA1 or Slot.RamB1 && !Has(Slot.RamB2)) return "Yanlış yuva! Çift kanal için ikinci RAM B2 yuvasına takılmalı.";
+                if (s is not Slot.RamA2 && !Has(Slot.RamA2)) return Loc.T("Yanlış yuva! İlk RAM işlemciden sayınca 2. yuvaya (A2) takılmalı.");
+                if (s is Slot.RamA1 or Slot.RamB1 && !Has(Slot.RamB2)) return Loc.T("Yanlış yuva! Çift kanal için ikinci RAM B2 yuvasına takılmalı.");
                 return null;
             }
             switch (s)
             {
-                case Slot.Cpu: return Has(Slot.Cooler) ? "Önce soğutucuyu sök." : Compatibility.BoardCpu(mb, p);
+                case Slot.Cpu: return Has(Slot.Cooler) ? Loc.T("Önce soğutucuyu sök.") : Compatibility.BoardCpu(mb, p);
                 case Slot.Cooler:
-                    if (cpu == null) return "Önce işlemciyi tak.";
-                    if (oldPaste > .15f) return "Eski termal macunu temizlemeden soğutucu takılmaz.";
+                    if (cpu == null) return Loc.T("Önce işlemciyi tak.");
+                    if (oldPaste > .15f) return Loc.T("Eski termal macunu temizlemeden soğutucu takılmaz.");
                     return Compatibility.CpuCooler(cpu, p) ?? Compatibility.CaseCooler(cs, p);
                 case Slot.Gpu: return Compatibility.CaseGpu(cs, p);
             }

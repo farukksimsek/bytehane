@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
   m_Name: satis
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ExpansionDef
   id: satis
   displayName: "B\xFCy\xFCk Sat\u0131\u015F Alan\u0131"
   description: "Yeni raflar ve vitrinler i\xE7in geni\u015F, ayd\u0131nl\u0131k bir alan."

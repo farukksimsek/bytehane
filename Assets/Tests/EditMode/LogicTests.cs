@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using Bytehane.EditorTools;
+using RigRepair.EditorTools;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace Bytehane.Tests
+namespace RigRepair.Tests
 {
     /// <summary>Sahne açmadan çalışan kural testleri.</summary>
     public class LogicTests
@@ -27,6 +27,19 @@ namespace Bytehane.Tests
             foreach (Category c in Enum.GetValues(typeof(Category))) Assert.IsTrue(db.products.Any(p => p.category == c), c + " kategorisi boş");
             foreach (FaultKind k in Enum.GetValues(typeof(FaultKind))) Assert.IsTrue(db.faults.Any(f => f.kind == k), k + " arızası tanımsız"); foreach (EquipmentEffect e in Enum.GetValues(typeof(EquipmentEffect))) Assert.IsTrue(db.equipment.Any(x => x.effect == e), e + " ekipmanı yok"); Assert.AreEqual(10, db.expansions.Count); Assert.AreEqual(6, db.customers.Count);
             foreach (Genre g in Enum.GetValues(typeof(Genre))) if (g != Genre.None) Assert.IsTrue(db.products.Any(p => p.genre == g && p.category == Category.Game), g + " türünde oyun yok");
+        }
+
+        [Test] public void Ceviriler_TamVeYerTutucularAyni()
+        {
+            string Holes(string x) => string.Join(",", System.Text.RegularExpressions.Regex.Matches(x, @"\{(\d+)").Cast<System.Text.RegularExpressions.Match>().Select(m => m.Groups[1].Value).Distinct().OrderBy(v => v));
+            var cat = db.products.SelectMany(p => new[] { p.displayName, p.description, p.brand }).Concat(db.furniture.SelectMany(f => new[] { f.displayName })).Concat(db.faults.SelectMany(f => f.complaints.Concat(new[] { f.complaintTitle, f.diagnosisName, f.hint }))).Concat(db.customers.SelectMany(c => c.greetings.Concat(c.shelfQuestions).Append(c.displayName))).Concat(db.expansions.SelectMany(e => new[] { e.displayName, e.description })).Concat(db.equipment.SelectMany(e => new[] { e.displayName, e.description })).Concat(db.suppliers.SelectMany(e => new[] { e.displayName, e.description })).Concat(db.events.SelectMany(e => new[] { e.displayName, e.description })).Where(x => !string.IsNullOrWhiteSpace(x)).Distinct().ToList();
+            var code = Directory.GetFiles("Assets/Scripts", "*.cs", SearchOption.AllDirectories).Where(f => !f.Contains("Testing") && !f.EndsWith("Loc.cs")).SelectMany(f => System.Text.RegularExpressions.Regex.Matches(File.ReadAllText(f), @"Loc\.(?:T|Key)\(""((?:[^""\\]|\\.)*)""").Cast<System.Text.RegularExpressions.Match>().Select(m => m.Groups[1].Value.Replace("\\n", "\n").Replace("\\\"", "\""))).Distinct().ToList(); Assert.Greater(code.Count, 400);
+            int keep = Loc.Index; try
+            {
+                foreach (int l in new[] { 0, 2 }) { Loc.Set(l, false); Loc.Missing.Clear(); foreach (var k in cat.Concat(code)) { var v = Loc.T(k); Assert.IsFalse(string.IsNullOrWhiteSpace(v), k); Assert.AreEqual(Holes(k), Holes(v), k); } Assert.IsEmpty(Loc.Missing, Loc.Codes[l] + ": " + string.Join(" | ", Loc.Missing)); }
+                Loc.Set(0, false); int n = 1; Assert.AreEqual("1 day", Loc.F($"{n} gün")); n = 3; Assert.AreEqual("3 days", Loc.F($"{n} gün")); Loc.Set(2, false); Assert.AreEqual("3 días", Loc.F($"{n} gün"));
+            }
+            finally { Loc.Set(keep, false); }
         }
 
         [Test] public void YeniOyun_BaslangicStokuVeYerlesimGecerli()
@@ -52,6 +65,10 @@ namespace Bytehane.Tests
         }
 
         [Test] public void Uyumluluk_YanlisParcalarReddedilir()
+        {
+            int keep = Loc.Index; Loc.Set(1, false); try { UyumlulukDenetle(); } finally { Loc.Set(keep, false); } // Mesajlar Türkçe aranır.
+        }
+        void UyumlulukDenetle()
         {
             Assert.IsNotNull(Compatibility.BoardCpu(P("mb_v_m"), P("cpu_a4_5"))); Assert.IsNull(Compatibility.BoardCpu(P("mb_a4_m"), P("cpu_a4_5"))); Assert.IsNotNull(Compatibility.BoardRam(P("mb_v_m"), P("ram_d4_8"))); Assert.IsNotNull(Compatibility.CaseBoard(P("case_mini"), P("mb_v_atx"))); Assert.IsNotNull(Compatibility.CaseGpu(P("case_ofis"), P("gpu_p_50"))); Assert.IsNull(Compatibility.CaseGpu(P("case_zirve"), P("gpu_p_50"))); Assert.IsNotNull(Compatibility.CpuCooler(P("cpu_v_9"), P("cool_temel"))); Assert.IsNotNull(Compatibility.CpuCooler(P("cpu_a4_3"), P("cool_dev")));
             var r = Compatibility.Check(new[] { P("mb_v_m"), P("cpu_v_9"), P("gpu_p_50"), P("psu_550"), P("case_zirve") }); Assert.IsTrue(r.Any(x => x.Contains("Güç kaynağı"))); Assert.IsTrue(Compatibility.Check(new[] { P("mb_a4_m"), P("cpu_a4_5") }).Any(x => x.Contains("dahili grafik")));
@@ -101,7 +118,7 @@ namespace Bytehane.Tests
 
         [Test] public void Kayit_GidisDonusVeBozukDosyaYedegeDoner()
         {
-            string dir = Path.Combine(Path.GetTempPath(), "bytehane_test_" + Guid.NewGuid().ToString("N")); SaveManager.Folder = dir; int last = PlayerPrefs.GetInt("lastSlot", -1);
+            string dir = Path.Combine(Path.GetTempPath(), "rigrepair_test_" + Guid.NewGuid().ToString("N")); SaveManager.Folder = dir; int last = PlayerPrefs.GetInt("lastSlot", -1);
             try
             {
                 var s = NewGame.Create(db, "Deneme"); s.money = 12345; s.jobs.Add(new JobData { id = 9, title = "Test", pc = PcFactory.Random(db, 1) }); Assert.IsTrue(SaveManager.Save(1, s)); s.money = 99999; Assert.IsTrue(SaveManager.Save(1, s)); var r = SaveManager.Load(1, out bool bak); Assert.IsFalse(bak); Assert.AreEqual(99999, r.money); Assert.AreEqual("Deneme", r.shopName); Assert.AreEqual(s.furniture.Count, r.furniture.Count); Assert.AreEqual(s.jobs[0].pc.slots.Count, r.jobs[0].pc.slots.Count);

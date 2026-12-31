@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: mb_v_m
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: mb_v_m
   displayName: Temel V610M
   brand: Devrel
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.35
   unlockLevel: 1
   supplierTier: 1
-  description: "VX1 \xB7 DDR5 \xB7 mATX \xB7 2 RAM yuvas\u0131"
+  description: 
   tone: 0
   rgb: 0
   mainColor: {r: 0.1254902, g: 0.2509804, b: 0.36862746, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 6129378790693929959, guid: 86709b343f67d544195086134daf21cd, type: 3}
   icon: {fileID: 2800000, guid: 6ad76f4a58cead347b49a79dfa705503, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 0

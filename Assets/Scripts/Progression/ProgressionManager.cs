@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Mağaza/oyuncu seviyesi, itibar, yetenekler ve görevler.</summary>
     public class ProgressionManager : GameSystem
@@ -18,8 +18,8 @@ namespace Bytehane
         public void AddXp(float shop, float player)
         {
             var s = Game.State; s.shopXp += shop; s.playerXp += player; bool up = false;
-            while (s.shopXp >= ShopXpNeed(s.shopLevel)) { s.shopXp -= ShopXpNeed(s.shopLevel); s.shopLevel++; up = true; int n = Game.Db.products.Count(p => p.unlockLevel == s.shopLevel); GameEvents.Notify($"Mağaza seviyesi {s.shopLevel}!" + (n > 0 ? $" {n} yeni ürün açıldı." : ""), ToastKind.Level); }
-            while (s.playerXp >= PlayerXpNeed(s.playerLevel)) { s.playerXp -= PlayerXpNeed(s.playerLevel); s.playerLevel++; s.skillPoints++; up = true; GameEvents.Notify($"Oyuncu seviyesi {s.playerLevel}! 1 yetenek puanı kazandın.", ToastKind.Level); }
+            while (s.shopXp >= ShopXpNeed(s.shopLevel)) { s.shopXp -= ShopXpNeed(s.shopLevel); s.shopLevel++; up = true; int n = Game.Db.products.Count(p => p.unlockLevel == s.shopLevel); GameEvents.Notify(Loc.F($"Mağaza seviyesi {s.shopLevel}!") + (n > 0 ? Loc.F($" {n} yeni ürün açıldı.") : ""), ToastKind.Level); }
+            while (s.playerXp >= PlayerXpNeed(s.playerLevel)) { s.playerXp -= PlayerXpNeed(s.playerLevel); s.playerLevel++; s.skillPoints++; up = true; GameEvents.Notify(Loc.F($"Oyuncu seviyesi {s.playerLevel}! 1 yetenek puanı kazandın."), ToastKind.Level); }
             if (up) GameEvents.Play("seviye"); GameEvents.RaiseProgress();
         }
 
@@ -29,7 +29,7 @@ namespace Bytehane
         public void UseSkill(SkillId id, float xp)
         {
             var s = Game.State; int i = (int)id; if (s.skills[i] >= MaxSkill) return; s.skillXp[i] += xp; float need = SkillXpNeed(s.skills[i]); if (s.skillXp[i] < need) return;
-            s.skillXp[i] -= need; s.skills[i]++; GameEvents.Notify($"{SkillName(id)} becerin {s.skills[i]}. seviyeye çıktı.", ToastKind.Level); GameEvents.Play("seviye"); GameEvents.RaiseProgress();
+            s.skillXp[i] -= need; s.skills[i]++; GameEvents.Notify(Loc.F($"{SkillName(id)} becerin {s.skills[i]}. seviyeye çıktı."), ToastKind.Level); GameEvents.Play("seviye"); GameEvents.RaiseProgress();
         }
         public static float SkillXpNeed(int level) => 60 + level * 70;
         public bool SpendPoint(SkillId id)
@@ -39,15 +39,15 @@ namespace Bytehane
 
         public static string SkillName(SkillId s) => s switch
         {
-            SkillId.Diagnosis => "Arıza Tespiti", SkillId.Cleaning => "Bilgisayar Temizliği", SkillId.PartSwap => "Parça Değiştirme", SkillId.Assembly => "Bilgisayar Montajı", SkillId.Thermal => "Termal Bakım", SkillId.AdvancedRepair => "İleri Seviye Tamir",
-            SkillId.Sales => "Satış", SkillId.Service => "Müşteri Memnuniyeti", SkillId.Pricing => "Fiyatlandırma", SkillId.Stock => "Stok Yönetimi", _ => "Pazarlama"
+            SkillId.Diagnosis => Loc.T("Arıza Tespiti"), SkillId.Cleaning => Loc.T("Bilgisayar Temizliği"), SkillId.PartSwap => Loc.T("Parça Değiştirme"), SkillId.Assembly => Loc.T("Bilgisayar Montajı"), SkillId.Thermal => Loc.T("Termal Bakım"), SkillId.AdvancedRepair => Loc.T("İleri Seviye Tamir"),
+            SkillId.Sales => Loc.T("Satış"), SkillId.Service => Loc.T("Müşteri Memnuniyeti"), SkillId.Pricing => Loc.T("Fiyatlandırma"), SkillId.Stock => Loc.T("Stok Yönetimi"), _ => Loc.T("Pazarlama")
         };
         public static string SkillEffect(SkillId s) => s switch
         {
-            SkillId.Diagnosis => "Her seviye teşhis listesinden bir yanlış seçeneği eler.", SkillId.Cleaning => "Fırça ve hava üfleyici alanı seviye başına %15 büyür.", SkillId.PartSwap => "Tamir işçilik ücreti seviye başına %4 artar.",
-            SkillId.Assembly => "PC toplama ücreti seviye başına %5 artar.", SkillId.Thermal => "Doğru macun miktarı aralığı genişler.", SkillId.AdvancedRepair => "Çift arızalı, yüksek ücretli işler gelir.",
-            SkillId.Sales => "Satın alma ihtimali seviye başına %2 artar.", SkillId.Service => "Müşteriler daha sabırlı, puanlar daha yüksek.", SkillId.Pricing => "Müşteri biraz daha yüksek fiyatı kabul eder.",
-            SkillId.Stock => "Depo %6 genişler, alışlar %1,2 ucuzlar.", _ => "Kampanyalar ucuzlar, müşteri trafiği artar."
+            SkillId.Diagnosis => Loc.T("Her seviye teşhis listesinden bir yanlış seçeneği eler."), SkillId.Cleaning => Loc.T("Fırça ve hava üfleyici alanı seviye başına %15 büyür."), SkillId.PartSwap => Loc.T("Tamir işçilik ücreti seviye başına %4 artar."),
+            SkillId.Assembly => Loc.T("PC toplama ücreti seviye başına %5 artar."), SkillId.Thermal => Loc.T("Doğru macun miktarı aralığı genişler."), SkillId.AdvancedRepair => Loc.T("Çift arızalı, yüksek ücretli işler gelir."),
+            SkillId.Sales => Loc.T("Satın alma ihtimali seviye başına %2 artar."), SkillId.Service => Loc.T("Müşteriler daha sabırlı, puanlar daha yüksek."), SkillId.Pricing => Loc.T("Müşteri biraz daha yüksek fiyatı kabul eder."),
+            SkillId.Stock => Loc.T("Depo %6 genişler, alışlar %1,2 ucuzlar."), _ => Loc.T("Kampanyalar ucuzlar, müşteri trafiği artar.")
         };
 
         // ---------------- Görevler ----------------
@@ -72,14 +72,14 @@ namespace Bytehane
             foreach (var g in Game.State.goals.ToList())
             {
                 if (g.done || g.kind != kind || kind == GoalKind.SellCategory && g.category != cat) continue; g.progress = Mathf.Min(g.target, g.progress + amount); any = true; if (g.progress < g.target) continue;
-                g.done = true; Game.State.money += g.rewardMoney; Game.State.today.ledger[(int)LedgerType.Reward] += g.rewardMoney; GameEvents.RaiseMoney(); GameEvents.Notify($"Hedef tamam: {GoalText(g)} (+{Fmt.Money(g.rewardMoney)})", ToastKind.Good); AddXp(g.rewardXp, g.rewardXp * .5f);
+                g.done = true; Game.State.money += g.rewardMoney; Game.State.today.ledger[(int)LedgerType.Reward] += g.rewardMoney; GameEvents.RaiseMoney(); GameEvents.Notify(Loc.F($"Hedef tamam: {GoalText(g)} (+{Fmt.Money(g.rewardMoney)})"), ToastKind.Good); AddXp(g.rewardXp, g.rewardXp * .5f);
             }
             if (any) GameEvents.RaiseProgress();
         }
         public static string GoalText(GoalData g) => g.kind switch
         {
-            GoalKind.SellItems => $"{g.target} ürün sat", GoalKind.SellCategory => $"{g.target} adet {CategoryInfo.Name(g.category)} sat", GoalKind.EarnMoney => $"{Fmt.Money(g.target)} ciro yap", GoalKind.Repairs => $"{g.target} tamir tamamla",
-            GoalKind.Builds => $"{g.target} bilgisayar topla", GoalKind.Setups => $"{g.target} setup tasarla", _ => $"{g.target} müşteriyi çok memnun et"
+            GoalKind.SellItems => Loc.F($"{g.target} ürün sat"), GoalKind.SellCategory => Loc.F($"{g.target} adet {CategoryInfo.Name(g.category)} sat"), GoalKind.EarnMoney => Loc.F($"{Fmt.Money(g.target)} ciro yap"), GoalKind.Repairs => Loc.F($"{g.target} tamir tamamla"),
+            GoalKind.Builds => Loc.F($"{g.target} bilgisayar topla"), GoalKind.Setups => Loc.F($"{g.target} setup tasarla"), _ => Loc.F($"{g.target} müşteriyi çok memnun et")
         };
     }
 }

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: mon_27w
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: mon_27w
   displayName: Berrak 27" Kar
   brand: Berrak
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 1
   prefab: {fileID: 5169006964976817075, guid: 7a56c854064f5ab49aa42aa3c7a59be1, type: 3}
   icon: {fileID: 2800000, guid: 776cda42f0f6c9747b25baf331f9e728, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

@@ -1,7 +1,7 @@
 using UnityEngine;
-using static Bytehane.ModelUtil;
+using static RigRepair.ModelUtil;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Ürün modelleri. Birim metre; ön yüz -Z, taban y = 0.</summary>
     public static class ProductModels

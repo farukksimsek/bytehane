@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: ms_basic
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: ms_basic
   displayName: "S\xFCrg\xFC Temel"
   brand: "S\xFCrg\xFC"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 5575283342708654825, guid: f0e603e33c2bf3c4ca492601627ac4cb, type: 3}
   icon: {fileID: 2800000, guid: 56ff8a0cae708774e8fc1c8dc762f17a, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

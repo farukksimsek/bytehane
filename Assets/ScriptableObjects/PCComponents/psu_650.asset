@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: psu_650
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: psu_650
   displayName: "Diren\xE7 650W Bronz"
   brand: "Diren\xE7"
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.5
   unlockLevel: 2
   supplierTier: 1
-  description: 650W
+  description: 
   tone: 0
   rgb: 0
   mainColor: {r: 0.13725491, g: 0.14901961, b: 0.1764706, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 6836084810213810508, guid: d8d6fa824cbb700418c41c602dce632d, type: 3}
   icon: {fileID: 2800000, guid: 64055a7373361f340b766677fe2d31df, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 0

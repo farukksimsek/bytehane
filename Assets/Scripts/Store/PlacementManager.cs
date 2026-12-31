@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Dekorasyon modu: ızgaraya hizalı sürükle-bırak, döndürme, yeşil/kırmızı önizleme.</summary>
     public class PlacementManager : GameSystem
@@ -26,20 +26,20 @@ namespace Bytehane
             var f = FurnitureInstance.Footprint(d, r); why = null; ExpansionDef area = null;
             for (int i = 0; i < f.x; i++) for (int j = 0; j < f.y; j++)
             {
-                var a = Game.Store.AreaAtCell(cx + i, cz + j); if (a == null) { why = "Mağaza alanının dışında."; return false; }
-                if (area != null && a.elevation != area.elevation) { why = "Kat farkının üzerine konamaz."; return false; } area = a;
-                if (a.elevation > 0) { var s = StoreManager.StairRect(a); if (s.Contains(new Vector2Int(Mathf.FloorToInt((cx + i) * .5f), Mathf.FloorToInt((cz + j) * .5f)))) { why = "Merdiveni kapatıyor."; return false; } }
+                var a = Game.Store.AreaAtCell(cx + i, cz + j); if (a == null) { why = Loc.T("Mağaza alanının dışında."); return false; }
+                if (area != null && a.elevation != area.elevation) { why = Loc.T("Kat farkının üzerine konamaz."); return false; } area = a;
+                if (a.elevation > 0) { var s = StoreManager.StairRect(a); if (s.Contains(new Vector2Int(Mathf.FloorToInt((cx + i) * .5f), Mathf.FloorToInt((cz + j) * .5f)))) { why = Loc.T("Merdiveni kapatıyor."); return false; } }
             }
-            if (d.kind == FurnitureKind.WallDecor) { if (!OnWall(f, cx, cz, r)) { why = "Duvara yaslanmalı (arka veya sağ duvar)."; return false; } }
-            if (d.Blocks && cx < 12 && cx + f.x > 8 && cz < 3) { why = "Kapının önü açık kalmalı."; return false; }
+            if (d.kind == FurnitureKind.WallDecor) { if (!OnWall(f, cx, cz, r)) { why = Loc.T("Duvara yaslanmalı (arka veya sağ duvar)."); return false; } }
+            if (d.Blocks && cx < 12 && cx + f.x > 8 && cz < 3) { why = Loc.T("Kapının önü açık kalmalı."); return false; }
             var mine = new RectInt(cx, cz, f.x, f.y);
             foreach (var o in Game.State.furniture)
             {
                 if (o.uid == ignoreUid) continue; var od = Game.Db.Furniture(o.def); if (!od) continue;
                 bool clash = d.kind == FurnitureKind.Rug ? od.kind == FurnitureKind.Rug : d.kind == FurnitureKind.WallDecor ? od.kind == FurnitureKind.WallDecor || od.height > 1.25f && od.Blocks : od.Blocks || od.kind == FurnitureKind.WallDecor && d.height > 1.25f; if (!clash) continue;
-                var of = FurnitureInstance.Footprint(od, o.rot); if (mine.Overlaps(new RectInt(o.x, o.z, of.x, of.y))) { why = $"{od.displayName} ile çakışıyor."; return false; }
+                var of = FurnitureInstance.Footprint(od, o.rot); if (mine.Overlaps(new RectInt(o.x, o.z, of.x, of.y))) { why = Loc.F($"{od.Title} ile çakışıyor."); return false; }
             }
-            if (d.Blocks && !PathsOpen(d, cx, cz, r, ignoreUid)) { why = "Yolu kapatıyor: müşteriler ulaşamaz."; return false; }
+            if (d.Blocks && !PathsOpen(d, cx, cz, r, ignoreUid)) { why = Loc.T("Yolu kapatıyor: müşteriler ulaşamaz."); return false; }
             return true;
         }
 
@@ -88,7 +88,7 @@ namespace Bytehane
             else
             {
                 if (Game.State.ownedFurniture.Contains(Held.id)) Game.State.ownedFurniture.Remove(Held.id);
-                else if (!Game.Economy.Spend(Held.price, LedgerType.Furniture, Held.displayName)) return false;
+                else if (!Game.Economy.Spend(Held.price, LedgerType.Furniture, Held.Title)) return false;
                 Place(Held, cx, cz, r); if (!Game.State.ownedFurniture.Contains(Held.id) && Game.State.money < Held.price) Drop();
             }
             dirty = true; GameEvents.Play("yerlestir"); GameEvents.RaiseLayout(); return true;
@@ -99,7 +99,7 @@ namespace Bytehane
         /// <summary>Mobilyayı envantere kaldırır; raftaki ürünler depoya döner.</summary>
         public bool Store(FurnitureInstance f)
         {
-            if (f.Def.essential && Game.Store.Items.Count(i => i.Def.kind == f.Def.kind) <= 1) { GameEvents.Notify($"{f.Def.displayName} kaldırılamaz: mağazada en az bir tane olmalı.", ToastKind.Bad); return false; }
+            if (f.Def.essential && Game.Store.Items.Count(i => i.Def.kind == f.Def.kind) <= 1) { GameEvents.Notify(Loc.F($"{f.Def.Title} kaldırılamaz: mağazada en az bir tane olmalı."), ToastKind.Bad); return false; }
             if (moving == f) Drop(); foreach (var s in f.Data.slots) if (s.count > 0) Game.State.Stock(s.id).depot += s.count;
             Game.State.furniture.Remove(f.Data); Game.State.ownedFurniture.Add(f.Def.id); Game.Store.Remove(f); Selected = null; dirty = true; GameEvents.RaiseStock(); GameEvents.RaiseLayout(); return true;
         }

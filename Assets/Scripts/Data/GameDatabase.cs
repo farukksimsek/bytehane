@@ -2,10 +2,10 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Tüm ScriptableObject verisinin merkezi dizini. Resources/GameDatabase olarak yüklenir.</summary>
-    [CreateAssetMenu(menuName = "Bytehane/Veritabanı")]
+    [CreateAssetMenu(menuName = "RigRepair/Veritabanı")]
     public class GameDatabase : ScriptableObject
     {
         public GameConfig config;
@@ -24,7 +24,10 @@ namespace Bytehane
         Dictionary<string, FurnitureDef> furnitureMap;
 
         static GameDatabase cached;
-        public static GameDatabase Load() => cached ? cached : cached = Resources.Load<GameDatabase>("GameDatabase");
+        public static GameDatabase Load()
+        {
+            if (cached) return cached; cached = Resources.Load<GameDatabase>("GameDatabase"); if (cached && cached.art && Application.isPlaying) { cached.art.ApplyLanguage(); Loc.Changed += cached.art.ApplyLanguage; } return cached;
+        }
 
         public ProductDef Product(string id)
         {

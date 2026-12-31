@@ -4,39 +4,39 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Ana menü: yeni oyun, devam et, kayıt yuvaları, ayarlar, çıkış. Arkada küçük bir mağaza sahnesi döner.</summary>
     [RequireComponent(typeof(UIDocument))]
     public class MainMenu : MonoBehaviour
     {
-        public Camera cam; VisualElement root, panel, shade; string page = "ana", shopName = "Bytehane"; int overwrite = -1; float t; bool leaving; bool redraw;
+        public Camera cam; VisualElement root, panel, shade; Label version; string page = "ana", shopName = "Rig & Repair"; int overwrite = -1; float t; bool leaving; bool redraw;
 
         void Awake() { GameEvents.Reset(); Game.State = null; GameInput.Enable(); Time.timeScale = 1; }
         void Start()
         {
-            var audio = GetComponent<AudioManager>(); if (!audio) audio = gameObject.AddComponent<AudioManager>(); audio.Init(); Diorama(); root = GetComponent<UIDocument>().rootVisualElement; root.Clear(); root.Cls("root menu"); Ui.ApplyFont(root); panel = Ui.Box("menu-panel"); shade = Ui.Box("shade").Ghost(); root.Add(panel); root.Add(Ui.Text("Sürüm " + Application.version, "version")); root.Add(shade); Draw();
+            var audio = GetComponent<AudioManager>(); if (!audio) audio = gameObject.AddComponent<AudioManager>(); audio.Init(); Diorama(); root = GetComponent<UIDocument>().rootVisualElement; root.Clear(); root.Cls("root menu"); Ui.ApplyFont(root); panel = Ui.Box("menu-panel"); shade = Ui.Box("shade").Ghost(); root.Add(panel); root.Add(version = Ui.Text("", "version")); root.Add(shade); Draw();
         }
 
         void Draw()
         {
-            panel.Clear(); int last = SaveManager.LastSlot(); panel.EnableInClassList("wide", page != "ana");
+            panel.Clear(); version.text = Loc.T("Sürüm ") + Application.version; int last = SaveManager.LastSlot(); panel.EnableInClassList("wide", page != "ana");
             if (page == "ana")
             {
-                panel.With(Ui.Text("BYTEHANE", "logo"), Ui.Text("PC Store & Tech Simulator", "logo-sub")); if (last >= 0) { var i = SaveManager.Info(last).state; panel.Add(Ui.Btn("Devam Et", () => Load(last), "primary huge", "play")); panel.Add(Ui.Text($"{i.shopName} · {i.day}. gün · {Fmt.Money(i.money)}", "muted menu-note")); }
-                panel.With(Ui.Btn("Yeni Oyun", () => Go("yuva"), "huge" + (last < 0 ? " primary" : ""), "plus"), Ui.Btn("Ayarlar", () => { SettingsView.Reset(); Go("ayar"); }, "huge", "gear"), Ui.Btn("Oyundan Çık", Application.Quit, "huge", "door")); return;
+                panel.With(Ui.Text("RIG & REPAIR", "logo"), Ui.Text(Loc.T("PC Store & Tech Simulator"), "logo-sub")); if (last >= 0) { var i = SaveManager.Info(last).state; panel.Add(Ui.Btn(Loc.T("Devam Et"), () => Load(last), "primary huge", "play")); panel.Add(Ui.Text(Loc.F($"{i.shopName} · {i.day}. gün · {Fmt.Money(i.money)}"), "muted menu-note")); }
+                panel.With(Ui.Btn(Loc.T("Yeni Oyun"), () => Go("yuva"), "huge" + (last < 0 ? " primary" : ""), "plus"), Ui.Btn(Loc.T("Ayarlar"), () => { SettingsView.Reset(); Go("ayar"); }, "huge", "gear"), Ui.Btn(Loc.T("Oyundan Çık"), Application.Quit, "huge", "door")); var langs = Ui.Box("row menu-langs"); for (int i = 0; i < Loc.Codes.Length; i++) { int k = i; langs.Add(Ui.Btn(Loc.LangNames[i], () => { Loc.Set(k); redraw = true; }, "small pill" + (Loc.Index == i ? " on" : ""))); } panel.Add(langs); return;
             }
-            panel.Add(Ui.Row(Ui.Btn("", () => { overwrite = -1; Go("ana"); }, "small", "back"), Ui.Text(page == "ayar" ? "Ayarlar" : "Kayıt yuvası seç", "h1"))); if (page == "ayar") { panel.Add(SettingsView.Build(() => redraw = true)); return; }
-            var name = new TextField { value = shopName, maxLength = 18 }.Cls("field"); name.RegisterValueChangedCallback(e => shopName = e.newValue); panel.Add(Ui.Box("setting", Ui.Text("Mağazanın adı", "setting-name"), name));
+            panel.Add(Ui.Row(Ui.Btn("", () => { overwrite = -1; Go("ana"); }, "small", "back"), Ui.Text(page == "ayar" ? Loc.T("Ayarlar") : Loc.T("Kayıt yuvası seç"), "h1"))); if (page == "ayar") { panel.Add(SettingsView.Build(() => redraw = true)); return; }
+            var name = new TextField { value = shopName, maxLength = 18 }.Cls("field"); name.RegisterValueChangedCallback(e => shopName = e.newValue); panel.Add(Ui.Box("setting", Ui.Text(Loc.T("Mağazanın adı"), "setting-name"), name));
             for (int i = 0; i < SaveManager.SlotCount; i++)
             {
-                int k = i; var info = SaveManager.Info(i); var s = info.state; var c = Ui.Box("card slot-row", Ui.Box("num", Ui.Text((i + 1).ToString(), "h2")), Ui.Col(Ui.Text(s != null ? s.shopName : info.corrupt ? "Kayıt okunamadı" : "Boş yuva", "h3"), Ui.Text(s != null ? $"{s.day}. gün · Seviye {s.shopLevel} · {Fmt.Money(s.money)} · {s.savedAt}" : info.corrupt ? "Dosya bozuk ve yedeği de açılamıyor." : "Yeni bir mağaza aç", "muted")).Cls("grow"));
-                if (overwrite == i) c.With(Ui.Text("Bu kayıt silinecek!", "bad"), Ui.Btn("Vazgeç", () => { overwrite = -1; Draw(); }, "small"), Ui.Btn("Sil ve başla", () => New(k), "danger small")); else { if (s != null) c.Add(Ui.Btn("Yükle", () => Load(k), "primary", "play")); c.Add(Ui.Btn("Yeni oyun", () => { if (info.exists) { overwrite = k; Draw(); } else New(k); }, s == null ? "primary" : "", "plus")); } panel.Add(c);
+                int k = i; var info = SaveManager.Info(i); var s = info.state; var c = Ui.Box("card slot-row", Ui.Box("num", Ui.Text((i + 1).ToString(), "h2")), Ui.Col(Ui.Text(s != null ? s.shopName : info.corrupt ? Loc.T("Kayıt okunamadı") : Loc.T("Boş yuva"), "h3"), Ui.Text(s != null ? Loc.F($"{s.day}. gün · Seviye {s.shopLevel} · {Fmt.Money(s.money)} · {s.savedAt}") : info.corrupt ? Loc.T("Dosya bozuk ve yedeği de açılamıyor.") : Loc.T("Yeni bir mağaza aç"), "muted")).Cls("grow"));
+                if (overwrite == i) c.With(Ui.Text(Loc.T("Bu kayıt silinecek!"), "bad"), Ui.Btn(Loc.T("Vazgeç"), () => { overwrite = -1; Draw(); }, "small"), Ui.Btn(Loc.T("Sil ve başla"), () => New(k), "danger small")); else { if (s != null) c.Add(Ui.Btn(Loc.T("Yükle"), () => Load(k), "primary", "play")); c.Add(Ui.Btn(Loc.T("Yeni oyun"), () => { if (info.exists) { overwrite = k; Draw(); } else New(k); }, s == null ? "primary" : "", "plus")); } panel.Add(c);
             }
-            panel.Add(Ui.Text("Kayıtlar bu bilgisayarda saklanır, internet gerekmez.", "muted"));
+            panel.Add(Ui.Text(Loc.T("Kayıtlar bu bilgisayarda saklanır, internet gerekmez."), "muted"));
         }
         void Go(string p) { page = p; Draw(); }
-        void New(int slot) { SaveManager.Delete(slot); Game.Slot = slot; Game.State = NewGame.Create(GameDatabase.Load(), string.IsNullOrWhiteSpace(shopName) ? "Bytehane" : shopName.Trim()); SaveManager.Save(slot, Game.State); StartCoroutine(Enter()); }
+        void New(int slot) { SaveManager.Delete(slot); Game.Slot = slot; Game.State = NewGame.Create(GameDatabase.Load(), string.IsNullOrWhiteSpace(shopName) ? "Rig & Repair" : shopName.Trim()); SaveManager.Save(slot, Game.State); StartCoroutine(Enter()); }
         void Load(int slot) { var s = SaveManager.Load(slot, out _); if (s == null) { Draw(); return; } Game.Slot = slot; Game.State = s; StartCoroutine(Enter()); }
         IEnumerator Enter() { if (leaving) yield break; leaving = true; shade.AddToClassList("on"); yield return new WaitForSecondsRealtime(.35f); SceneManager.LoadScene("Shop"); }
 

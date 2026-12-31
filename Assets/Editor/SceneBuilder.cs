@@ -5,9 +5,9 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.UIElements;
-using static Bytehane.ModelUtil;
+using static RigRepair.ModelUtil;
 
-namespace Bytehane.EditorTools
+namespace RigRepair.EditorTools
 {
     /// <summary>Beş sahneyi kurar: ana menü, mağaza ve üç iş istasyonu.</summary>
     public static class SceneBuilder
@@ -16,17 +16,17 @@ namespace Bytehane.EditorTools
         public static readonly string[] Scenes = { Dir + "MainMenu/MainMenu.unity", Dir + "Shop/Shop.unity", Dir + "Workshop/Workshop.unity", Dir + "PCAssembly/PCAssembly.unity", Dir + "SetupDesign/SetupDesign.unity" };
         static GameDatabase db; static ArtLibrary art; static PanelSettings panel; static VolumeProfile volume;
 
-        [MenuItem("Bytehane/2. Sahneleri Kur")]
+        [MenuItem("RigRepair/2. Sahneleri Kur")]
         public static void BuildScenes()
         {
             db = AssetDatabase.LoadAssetAtPath<GameDatabase>("Assets/Resources/GameDatabase.asset"); art = db.art; panel = Panel(); volume = Volumes(); MainMenu(); Shop(); Workshop("Workshop", Hex("2F6F6A"), Hex("DCE9E6"), true); Workshop("PCAssembly", Hex("35507E"), Hex("DCE3F0"), false); Setup();
-            var l = new List<EditorBuildSettingsScene>(); foreach (var s in Scenes) l.Add(new EditorBuildSettingsScene(s, true)); EditorBuildSettings.scenes = l.ToArray(); AssetDatabase.SaveAssets(); Debug.Log("[Bytehane] Sahneler hazır.");
+            var l = new List<EditorBuildSettingsScene>(); foreach (var s in Scenes) l.Add(new EditorBuildSettingsScene(s, true)); EditorBuildSettings.scenes = l.ToArray(); AssetDatabase.SaveAssets(); Debug.Log("[RigRepair] Sahneler hazır.");
         }
 
         static PanelSettings Panel()
         {
-            const string path = "Assets/UI/BytehanePanel.asset"; var p = AssetDatabase.LoadAssetAtPath<PanelSettings>(path); if (!p) { p = ScriptableObject.CreateInstance<PanelSettings>(); AssetDatabase.CreateAsset(p, path); }
-            p.themeStyleSheet = AssetDatabase.LoadAssetAtPath<ThemeStyleSheet>("Assets/UI/BytehaneTheme.tss"); p.scaleMode = PanelScaleMode.ScaleWithScreenSize; p.referenceResolution = new Vector2Int(1920, 1080); p.screenMatchMode = PanelScreenMatchMode.MatchWidthOrHeight; p.match = .5f; p.clearColor = false; EditorUtility.SetDirty(p); if (!p.themeStyleSheet) throw new System.Exception("Arayüz teması yüklenemedi."); return p;
+            const string path = "Assets/UI/RigRepairPanel.asset"; var p = AssetDatabase.LoadAssetAtPath<PanelSettings>(path); if (!p) { p = ScriptableObject.CreateInstance<PanelSettings>(); AssetDatabase.CreateAsset(p, path); }
+            p.themeStyleSheet = AssetDatabase.LoadAssetAtPath<ThemeStyleSheet>("Assets/UI/RigRepairTheme.tss"); p.scaleMode = PanelScaleMode.ScaleWithScreenSize; p.referenceResolution = new Vector2Int(1920, 1080); p.screenMatchMode = PanelScreenMatchMode.MatchWidthOrHeight; p.match = .5f; p.clearColor = false; EditorUtility.SetDirty(p); if (!p.themeStyleSheet) throw new System.Exception("Arayüz teması yüklenemedi."); return p;
         }
 
         static VolumeProfile Volumes()

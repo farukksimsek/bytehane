@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.AI;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>WASD ile yumuşak hareket; uzaktaki bir nesneye tıklanınca oraya yürür.</summary>
     [RequireComponent(typeof(CharacterController))]

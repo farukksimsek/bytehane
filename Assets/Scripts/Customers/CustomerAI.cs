@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 
-namespace Bytehane
+namespace RigRepair
 {
     public class BasketItem { public ProductDef product; public int price; }
 
@@ -35,7 +35,7 @@ namespace Bytehane
             agent = gameObject.AddComponent<NavMeshAgent>(); agent.radius = .24f; agent.height = 1.5f; agent.speed = Rng.Range(1.35f, 1.75f); agent.acceleration = 7; agent.angularSpeed = 0; agent.updateRotation = false; agent.stoppingDistance = .08f; agent.avoidancePriority = Rng.Range(30, 70); agent.obstacleAvoidanceType = ObstacleAvoidanceType.HighQualityObstacleAvoidance;
             var col = gameObject.AddComponent<CapsuleCollider>(); col.radius = .26f; col.height = 1.6f; col.center = Vector3.up * .8f; col.isTrigger = true; rig = CharacterRig.Create(CharacterLook.FromSeed(look, type.outfitColors), Game.Art, transform);
             maxPatience = patience = type.patienceSeconds * (1 + Game.Progress.Skill(SkillId.Service) * .12f); visits = Rng.Range(2, 5);
-            ask = gameObject.AddComponent<Interactable>(); ask.labelHeight = 1.95f; ask.radius = 1.6f; ask.priority = 3; ask.Prompt = () => $"{DisplayName}: soru soruyor"; ask.Available = () => Mode == State.Asking && !Serving; ask.OnInteract = () => Game.UI.OpenQuestion(this);
+            ask = gameObject.AddComponent<Interactable>(); ask.labelHeight = 1.95f; ask.radius = 1.6f; ask.priority = 3; ask.Prompt = () => Loc.F($"{DisplayName}: soru soruyor"); ask.Available = () => Mode == State.Asking && !Serving; ask.OnInteract = () => Game.UI.OpenQuestion(this);
             Mode = State.Entering; Go(Game.Store.DoorPoint + new Vector3(Rng.Range(-.4f, .4f), 0, .7f));
         }
 
@@ -49,13 +49,13 @@ namespace Bytehane
             if (!Arrived) { stuck = agent.velocity.sqrMagnitude < .01f ? stuck + dt : 0; if (stuck > 5) { stuck = 0; if (Mode == State.Leaving) { Game.Customers.Remove(this); return; } agent.ResetPath(); if (Mode is State.ToShelf or State.Entering) NextStep(); else if (Mode is State.ToQueue or State.InQueue) Go(Game.Customers.QueuePoint(Game.Customers.QueueIndex(this))); } }
             // Kapanıştan sonra kimse içeride takılı kalmaz; gün her zaman bitirilebilir.
             if (Mode == State.Leaving) { if ((leaving += dt) > LeaveLimit) { Game.Customers.Remove(this); return; } }
-            else if (Game.State.closedToday && !Serving && (closing += dt) > ClosingWait) { ReturnBasket(); Leave("Kapanıyorsunuz, yarın uğrarım.", false); return; }
+            else if (Game.State.closedToday && !Serving && (closing += dt) > ClosingWait) { ReturnBasket(); Leave(Loc.T("Kapanıyorsunuz, yarın uğrarım."), false); return; }
             switch (Mode)
             {
-                case State.Entering: if (Arrived) { if (Rng.Chance(.4f) || Intent != CustomerIntent.Shop) Say(Rng.Pick(Type.greetings)); NextStep(); } break;
+                case State.Entering: if (Arrived) { if (Rng.Chance(.4f) || Intent != CustomerIntent.Shop) Say(Loc.T(Rng.Pick(Type.greetings))); NextStep(); } break;
                 case State.ToShelf: if (Arrived) { Mode = State.Inspecting; timer = Rng.Range(1.8f, 3.6f); rig.pose = CharacterRig.Pose.Browse; lookAt = shelf ? shelf.transform.position : transform.position; } break;
                 case State.Inspecting: if ((timer -= dt) <= 0) Decide(); break;
-                case State.Asking: if (Serving) break; if ((timer -= dt) <= 0) { Say("Neyse, ben biraz daha bakayım."); Satisfaction -= .05f; Finish(false); } else if (Game.Employees.Sales(out int sk) && timer < 14 - sk) { Answered(.12f + sk * .02f); Say("Danışman yardımcı oldu, teşekkürler!"); } break;
+                case State.Asking: if (Serving) break; if ((timer -= dt) <= 0) { Say(Loc.T("Neyse, ben biraz daha bakayım.")); Satisfaction -= .05f; Finish(false); } else if (Game.Employees.Sales(out int sk) && timer < 14 - sk) { Answered(.12f + sk * .02f); Say(Loc.T("Danışman yardımcı oldu, teşekkürler!")); } break;
                 case State.ToQueue: case State.InQueue: Queue(dt); break;
                 case State.Leaving: if (Arrived) Game.Customers.Remove(this); break;
             }
@@ -69,10 +69,10 @@ namespace Bytehane
         void NextStep()
         {
             rig.pose = CharacterRig.Pose.Normal; if (Intent != CustomerIntent.Shop) { JoinQueue(); return; }
-            int spent = Basket.Sum(b => b.price); if (Game.State.closedToday || visits-- <= 0 || Basket.Count >= 3 || spent > Budget * .75f) { if (Basket.Count > 0) JoinQueue(); else Leave(emptyVisits > 1 ? "Aradığımı bulamadım." : "Şimdilik bakınıyordum, kolay gelsin!", emptyVisits > 1); return; }
+            int spent = Basket.Sum(b => b.price); if (Game.State.closedToday || visits-- <= 0 || Basket.Count >= 3 || spent > Budget * .75f) { if (Basket.Count > 0) JoinQueue(); else Leave(emptyVisits > 1 ? Loc.T("Aradığımı bulamadım.") : Loc.T("Şimdilik bakınıyordum, kolay gelsin!"), emptyVisits > 1); return; }
             var options = new List<(FurnitureInstance f, int slot, ProductDef p, float w)>();
             foreach (var f in Game.Store.Shelves) for (int i = 0; i < f.Data.slots.Count; i++) { var s = f.Data.slots[i]; if (s.count <= 0 || rejected.Contains(s.id)) continue; var p = Game.Db.Product(s.id); if (!p || Basket.Any(b => b.product == p)) continue; float w = Interest(p.category) * Game.Products.Demand(p); if (Game.Products.Price(p) > Budget - spent) w *= .06f; options.Add((f, i, p, w)); }
-            if (options.Count == 0) { emptyVisits++; var any = Rng.Pick(Game.Store.Shelves.ToList()); if (!any || visits < 1) { if (Basket.Count > 0) JoinQueue(); else Leave("Raflar boşmuş, sonra uğrarım.", true); return; } shelf = any; slot = 0; Mode = State.ToShelf; Go(any.SlotPoint(Rng.Range(0, Mathf.Max(1, any.Data.slots.Count)))); return; }
+            if (options.Count == 0) { emptyVisits++; var any = Rng.Pick(Game.Store.Shelves.ToList()); if (!any || visits < 1) { if (Basket.Count > 0) JoinQueue(); else Leave(Loc.T("Raflar boşmuş, sonra uğrarım."), true); return; } shelf = any; slot = 0; Mode = State.ToShelf; Go(any.SlotPoint(Rng.Range(0, Mathf.Max(1, any.Data.slots.Count)))); return; }
             var pick = Rng.Weighted(options, o => o.w); if (!pick.f) pick = Rng.Pick(options); shelf = pick.f; slot = pick.slot; Mode = State.ToShelf; Go(shelf.SlotPoint(slot));
         }
         float Interest(Category c) { foreach (var i in Type.interests) if (i.category == c) return i.weight; return .08f; }
@@ -81,7 +81,7 @@ namespace Bytehane
         {
             if (!shelf || slot >= shelf.Data.slots.Count || shelf.Data.slots[slot].count <= 0) { emptyVisits++; NextStep(); return; }
             AskedProduct = Game.Db.Product(shelf.Data.slots[slot].id); if (!AskedProduct) { NextStep(); return; }
-            if (bonus == 0 && Rng.Chance(.2f)) { Question = Rng.Pick(Type.shelfQuestions); Mode = State.Asking; timer = 22; Say(Question, 22); GameEvents.Play("soru"); return; } Finish(true);
+            if (bonus == 0 && Rng.Chance(.2f)) { Question = Loc.T(Rng.Pick(Type.shelfQuestions)); Mode = State.Asking; timer = 22; Say(Question, 22); GameEvents.Play("soru"); return; } Finish(true);
         }
 
         /// <summary>Danışmanın cevabı satın alma ihtimalini değiştirir.</summary>
@@ -91,8 +91,8 @@ namespace Bytehane
         {
             rig.pose = CharacterRig.Pose.Normal; var p = AskedProduct; int spent = Basket.Sum(b => b.price), price = p ? Game.Products.Price(p) : 0;
             if (consider && p && shelf && price <= Budget - spent && Rng.Chance(Game.Products.BuyChance(p, Type, bonus)) && Game.Inventory.TakeFromShelf(shelf, slot, p.id))
-            { Basket.Add(new BasketItem { product = p, price = price }); rig.Play(CharacterRig.Pose.Interact, .6f); Satisfaction = Mathf.Clamp01(Satisfaction + (p.quality - 2.5f) * .02f); if (Basket.Count == 1) rig.SetCarry(WorldModels.CardboardBox(Look).Create(Game.Art, null, Layers.Character)); if (Rng.Chance(.3f)) Say("Bunu alıyorum."); }
-            else if (p) { rejected.Add(p.id); float ratio = price / (float)Mathf.Max(1, p.marketPrice); if (ratio > 1.18f) { Say(Rng.Pick(new[] { "Biraz pahalı geldi.", "Bu fiyata almam.", "Başka yerde daha ucuzdu." })); Satisfaction -= .08f; if (ratio > 1.4f) Game.Progress.AddReputation(-.12f); } }
+            { Basket.Add(new BasketItem { product = p, price = price }); rig.Play(CharacterRig.Pose.Interact, .6f); Satisfaction = Mathf.Clamp01(Satisfaction + (p.quality - 2.5f) * .02f); if (Basket.Count == 1) rig.SetCarry(WorldModels.CardboardBox(Look).Create(Game.Art, null, Layers.Character)); if (Rng.Chance(.3f)) Say(Loc.T("Bunu alıyorum.")); }
+            else if (p) { rejected.Add(p.id); float ratio = price / (float)Mathf.Max(1, p.marketPrice); if (ratio > 1.18f) { Say(Rng.Pick(new[] { Loc.T("Biraz pahalı geldi."), Loc.T("Bu fiyata almam."), Loc.T("Başka yerde daha ucuzdu.") })); Satisfaction -= .08f; if (ratio > 1.4f) Game.Progress.AddReputation(-.12f); } }
             bonus = 0; Mode = State.ToShelf; NextStep();
         }
 
@@ -100,9 +100,9 @@ namespace Bytehane
         int lastIndex = -1;
         void Queue(float dt)
         {
-            int i = Game.Customers.QueueIndex(this); if (i != lastIndex) { lastIndex = i; Go(Game.Customers.QueuePoint(i)); Mode = State.ToQueue; } if (Mode == State.ToQueue && Arrived) { Mode = State.InQueue; if (i == 0 && Intent != CustomerIntent.Shop && Intent != CustomerIntent.Pickup) Say(Intent switch { CustomerIntent.RepairDrop => Job.request, _ => "Merhaba, bir sipariş vermek istiyorum." }, 6); }
+            int i = Game.Customers.QueueIndex(this); if (i != lastIndex) { lastIndex = i; Go(Game.Customers.QueuePoint(i)); Mode = State.ToQueue; } if (Mode == State.ToQueue && Arrived) { Mode = State.InQueue; if (i == 0 && Intent != CustomerIntent.Shop && Intent != CustomerIntent.Pickup) Say(Intent switch { CustomerIntent.RepairDrop => Job.Request, _ => Loc.T("Merhaba, bir sipariş vermek istiyorum.") }, 6); }
             var c = Game.Store.First(FurnitureKind.Counter); if (c) lookAt = c.transform.position; if (Serving || Mode != State.InQueue) return; patience -= dt * (i == 0 ? 1 : .6f);
-            if (patience <= 0) { if (Intent == CustomerIntent.Pickup) { patience = 20; Satisfaction -= .1f; return; } ReturnBasket(); Game.Progress.AddReputation(-.5f); Leave("Çok bekledim, gidiyorum.", true); }
+            if (patience <= 0) { if (Intent == CustomerIntent.Pickup) { patience = 20; Satisfaction -= .1f; return; } ReturnBasket(); Game.Progress.AddReputation(-.5f); Leave(Loc.T("Çok bekledim, gidiyorum."), true); }
         }
 
         void ReturnBasket() { foreach (var b in Basket) Game.Inventory.ReturnToDepot(b.product.id); Basket.Clear(); }

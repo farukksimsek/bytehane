@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0fe663c3d77440e4c9830107acd5b7b5, type: 3}
   m_Name: okul
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameEventDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.GameEventDef
   id: okul
   displayName: "Okula D\xF6n\xFC\u015F"
   description: "\xD6\u011Frenciler yeni d\xF6neme haz\u0131rlan\u0131yor."

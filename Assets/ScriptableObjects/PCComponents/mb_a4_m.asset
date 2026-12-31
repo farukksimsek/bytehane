@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: mb_a4_m
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: mb_a4_m
   displayName: Temel A420M
   brand: Devrel
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.35
   unlockLevel: 1
   supplierTier: 1
-  description: "AS4 \xB7 DDR4 \xB7 mATX \xB7 2 RAM yuvas\u0131"
+  description: 
   tone: 0
   rgb: 0
   mainColor: {r: 0.12156863, g: 0.3019608, b: 0.22745098, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 6850955215458196365, guid: 98a022c313c48494fa36037cc9505f86, type: 3}
   icon: {fileID: 2800000, guid: eb7e62737e0af4244809aa2357097168, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 0

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: hali_yuvarlak
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: hali_yuvarlak
   displayName: "Yuvarlak Hal\u0131"
   kind: 7
@@ -29,3 +29,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 9167910385879316141, guid: acc8a7bb095f307438cc5faaac780233, type: 3}
   icon: {fileID: 2800000, guid: b21160a157950f74ead52027a160c81e, type: 3}
+  icons: []

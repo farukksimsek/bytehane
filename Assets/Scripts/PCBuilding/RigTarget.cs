@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     public enum RigKind { Panel, PanelScrew, Screw, Part, Cable, Tray, Cpu }
 

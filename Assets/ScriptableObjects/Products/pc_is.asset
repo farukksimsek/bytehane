@@ -11,10 +11,10 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: pc_is
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: pc_is
-  displayName: "Bytehane \u0130stasyon"
-  brand: Bytehane
+  displayName: "Rig \u0130stasyon"
+  brand: Rig
   category: 10
   buyPrice: 79000
   marketPrice: 97949
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 3574424276130655043, guid: e97d355bcd24d02449f7815430311112, type: 3}
   icon: {fileID: 2800000, guid: 823256bf20acc3744a23df296f357223, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

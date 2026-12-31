@@ -4,9 +4,9 @@ using UnityEngine;
 using UnityEngine.TextCore.Text;
 using UnityEngine.UIElements;
 
-namespace Bytehane
+namespace RigRepair
 {
-    /// <summary>Arayüz öğelerini kuran küçük yardımcılar. Görünüm UI/Bytehane.uss dosyasındadır.</summary>
+    /// <summary>Arayüz öğelerini kuran küçük yardımcılar. Görünüm UI/RigRepair.uss dosyasındadır.</summary>
     public static class Ui
     {
         public static readonly Color Ink = ModelUtil.Hex("232A36"), Muted = ModelUtil.Hex("7A7F88"), Teal = ModelUtil.Hex("1F9E90"), Orange = ModelUtil.Hex("E8833A"), Red = ModelUtil.Hex("D6493F"), Green = ModelUtil.Hex("3E9B4F"), Gold = ModelUtil.Hex("F0B429"), White = Color.white, Cream = ModelUtil.Hex("F8F4EB");
@@ -29,7 +29,7 @@ namespace Bytehane
         /// <summary>Koşul sağlanmıyorsa nedeni düğmenin üstünde yazar.</summary>
         public static Button BtnWhy(string label, string why, Action click, string cls = "primary", string icon = null) => Btn(why ?? label, click, why == null ? cls : cls.Replace("primary", "") + " why", why == null ? icon : "lock", why == null);
 
-        public static VisualElement Thumb(ProductDef p, float size) => Thumb(p ? p.icon : null, size, p ? Glyph(p.category) : "box");
+        public static VisualElement Thumb(ProductDef p, float size) => Thumb(p ? p.Icon : null, size, p ? Glyph(p.category) : "box");
         public static VisualElement Thumb(Texture2D t, float size, string glyph = "box")
         {
             var v = Box("thumb"); v.style.width = v.style.height = size; if (t) v.style.backgroundImage = new StyleBackground(t); else v.Add(Icon(glyph, Muted, size * .5f)); v.pickingMode = PickingMode.Ignore; return v;
@@ -38,7 +38,7 @@ namespace Bytehane
 
         public static VisualElement Bar(float v, Color c, string cls = "") { var b = Box("bar " + cls); var f = Box("bar-fill"); f.style.width = Length.Percent(Mathf.Clamp01(v) * 100); f.style.backgroundColor = c; b.Add(f); return b.Ghost(); }
         public static VisualElement Stars(int n, float size = 20) { var r = Row(); for (int i = 0; i < 5; i++) r.Add(Icon("star", i < n ? Gold : new Color(0, 0, 0, .14f), size)); return r; }
-        public static VisualElement Quality(int q) => Stars(q, 15);
+        public static VisualElement Quality(int q) => Stars(q, 13);
         public static VisualElement Badge(string t, string cls = "") => Box("badge " + cls, Text(t)).Ghost();
         public static VisualElement Stat(string name, string val, string cls = "") => Box("stat", Text(name, "muted"), Text(val, "stat-val " + cls));
         public static VisualElement Line(string name, string val, string cls = "") => Box("line", Text(name, "line-name"), Text(val, "line-val " + cls));
@@ -59,7 +59,7 @@ namespace Bytehane
         public static VisualElement Choice(string name, string val, Action<int> step) => Box("setting", Text(name, "setting-name"), Btn("", () => step(-1), "small", "back"), Text(val, "choice-val"), Btn("", () => step(1), "small", "next"));
 
         // ---------------- Yazı tipi ----------------
-        public const string FontResource = "BytehaneYazi";
+        public const string FontResource = "GameFont";
         static FontAsset font; public static FontAsset Font => font;
         /// <summary>Oyunun içine gömülü yazı tipini kullanır; Windows'taki yazı tiplerine bağlı değildir.</summary>
         public static void ApplyFont(VisualElement root)

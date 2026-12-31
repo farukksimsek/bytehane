@@ -2,7 +2,7 @@ using System;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Oyuncu tercihleri: görüntü, kalite, kare hızı ve ses. PlayerPrefs'te saklanır.</summary>
     public static class GameSettings

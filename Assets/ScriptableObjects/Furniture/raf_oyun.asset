@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: raf_oyun
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: raf_oyun
   displayName: "Oyun Raf\u0131"
   kind: 0
@@ -44,3 +44,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 7535899223426187210, guid: 593d044cf95c7fc43949d7eb5bb8707f, type: 3}
   icon: {fileID: 2800000, guid: 40979502a582ddb48bf20eecb7c1fc2b, type: 3}
+  icons: []

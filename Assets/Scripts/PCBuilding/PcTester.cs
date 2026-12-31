@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Bytehane
+namespace RigRepair
 {
     public class TestIssue { public string symptom; public string cause; public bool fatal; }
 
@@ -28,35 +28,35 @@ namespace Bytehane
             var gpu = s.Part(Slot.Gpu, db); var cooler = s.Part(Slot.Cooler, db); var disk = s.Part(Slot.Ssd, db);
 
             // Güç
-            if (psu == null || s[Slot.Psu].faulty) Issue("Güç düğmesine basınca hiçbir tepki yok.", psu == null ? "Güç kaynağı takılı değil." : "Güç kaynağı arızalı.", true);
-            if (mb == null) Issue("Hiçbir tepki yok.", "Anakart takılı değil.", true);
-            else if (!s[Slot.Motherboard].cable) Issue("Hiçbir tepki yok.", "Anakart güç kablosu bağlı değil.", true);
+            if (psu == null || s[Slot.Psu].faulty) Issue(Loc.T("Güç düğmesine basınca hiçbir tepki yok."), psu == null ? Loc.T("Güç kaynağı takılı değil.") : Loc.T("Güç kaynağı arızalı."), true);
+            if (mb == null) Issue(Loc.T("Hiçbir tepki yok."), Loc.T("Anakart takılı değil."), true);
+            else if (!s[Slot.Motherboard].cable) Issue(Loc.T("Hiçbir tepki yok."), Loc.T("Anakart güç kablosu bağlı değil."), true);
             if (r.issues.Count > 0) { r.post = "GÜÇ YOK"; return r; }
 
             var parts = s.slots.Where(x => x.Filled).Select(x => db.Part(x.part)).ToList();
             r.loadWatts = Compatibility.LoadWatts(parts); r.psuWatts = psu.watts;
 
             // POST
-            if (cpu == null) Issue("Fanlar dönüyor, görüntü yok. Hata kodu 00.", "İşlemci takılı değil.", true);
+            if (cpu == null) Issue(Loc.T("Fanlar dönüyor, görüntü yok. Hata kodu 00."), Loc.T("İşlemci takılı değil."), true);
             var rams = s.RamSlots().Where(s.Has).ToList();
-            if (rams.Count == 0) Issue("Üç uzun bip sesi. Hata kodu 55.", "RAM takılı değil.", true);
-            else if (rams.Any(x => s[x].faulty)) Issue("Aralıklı bip sesi, rastgele mavi ekran. Hata kodu 53.", "RAM modülü arızalı.", true);
+            if (rams.Count == 0) Issue(Loc.T("Üç uzun bip sesi. Hata kodu 55."), Loc.T("RAM takılı değil."), true);
+            else if (rams.Any(x => s[x].faulty)) Issue(Loc.T("Aralıklı bip sesi, rastgele mavi ekran. Hata kodu 53."), Loc.T("RAM modülü arızalı."), true);
             if (gpu != null)
             {
-                if (s[Slot.Gpu].loose) Issue("Bir uzun iki kısa bip. Görüntü yok.", "Ekran kartı yuvasına tam oturmamış.", true);
-                else if (s.NeedsCable(Slot.Gpu, db) && !s[Slot.Gpu].cable) Issue("Ekranda uyarı: ekran kartı güç kablosunu bağlayın.", "Ekran kartının güç kablosu takılı değil.", true);
-                else if (s[Slot.Gpu].faulty) Issue("Ekranda renkli bozulmalar, ardından görüntü kayboluyor.", "Ekran kartı arızalı.", true);
+                if (s[Slot.Gpu].loose) Issue(Loc.T("Bir uzun iki kısa bip. Görüntü yok."), Loc.T("Ekran kartı yuvasına tam oturmamış."), true);
+                else if (s.NeedsCable(Slot.Gpu, db) && !s[Slot.Gpu].cable) Issue(Loc.T("Ekranda uyarı: ekran kartı güç kablosunu bağlayın."), Loc.T("Ekran kartının güç kablosu takılı değil."), true);
+                else if (s[Slot.Gpu].faulty) Issue(Loc.T("Ekranda renkli bozulmalar, ardından görüntü kayboluyor."), Loc.T("Ekran kartı arızalı."), true);
             }
-            else if (cpu != null && !cpu.integratedGraphics) Issue("Sistem açılıyor ama görüntü yok.", "Ekran kartı takılı değil.", true);
-            if (cooler == null && cpu != null) Issue("Birkaç saniye sonra ısı korumasıyla kapanıyor.", "İşlemci soğutucusu takılı değil.", true);
+            else if (cpu != null && !cpu.integratedGraphics) Issue(Loc.T("Sistem açılıyor ama görüntü yok."), Loc.T("Ekran kartı takılı değil."), true);
+            if (cooler == null && cpu != null) Issue(Loc.T("Birkaç saniye sonra ısı korumasıyla kapanıyor."), Loc.T("İşlemci soğutucusu takılı değil."), true);
             if (r.issues.Any(i => i.fatal)) { r.post = "POST HATASI"; return r; }
 
             // Disk
-            if (disk == null) Issue("\"Önyüklenebilir aygıt bulunamadı.\"", "Disk takılı değil.", true);
-            else if (s[Slot.Ssd].faulty) Issue("\"Önyükleme aygıtı okunamıyor\", diskten hata geliyor.", "SSD arızalı.", true);
-            if (r.issues.Count > 0) { r.post = "ÖNYÜKLEME HATASI"; return r; }
+            if (disk == null) Issue(Loc.T("\"Önyüklenebilir aygıt bulunamadı.\""), Loc.T("Disk takılı değil."), true);
+            else if (s[Slot.Ssd].faulty) Issue(Loc.T("\"Önyükleme aygıtı okunamıyor\", diskten hata geliyor."), Loc.T("SSD arızalı."), true);
+            if (r.issues.Count > 0) { r.post = Loc.T("ÖNYÜKLEME HATASI"); return r; }
 
-            r.boots = true; r.post = "SİSTEM AÇILDI";
+            r.boots = true; r.post = Loc.T("SİSTEM AÇILDI");
             r.ramGb = rams.Sum(x => db.Part(s[x].part).capacityGb);
             r.dualChannel = s.Has(Slot.RamA2) && s.Has(Slot.RamB2);
 
@@ -77,18 +77,18 @@ namespace Bytehane
             if (gpu != null) r.gpuTemp = (int)Math.Round(Math.Min(98, 42 + gpu.watts * .07f + s.dustGpu * 22 - fans * 2 + (deadFan ? 6 : 0)));
 
             if (r.cpuTemp >= 88)
-                Issue($"İşlemci {r.cpuTemp}°C'ye çıkıyor, hız düşürüyor.", s.oldPaste > .15f ? "Termal macun kurumuş." : s.paste < .3f ? "Termal macun yok ya da çok az."
-                    : !s[Slot.Cooler].cable ? "Soğutucu fanının kablosu bağlı değil." : !s.Screwed(Slot.Cooler) ? "Soğutucu vidaları gevşek." : "Soğutma yetersiz ya da tozlu.");
-            else if (s.oldPaste > .15f) Issue("Boşta bile sıcaklık yüksek.", "Termal macun kurumuş.");
-            if (Math.Max(Math.Max(s.dustBoard, s.dustCooler), Math.Max(s.dustFan, s.dustGpu)) > .3f) Issue("Fanlar uğulduyor, içeriden toz kokusu geliyor.", "Kasa içi çok tozlu.");
-            if (deadFan) Issue("Kasa fanından tıkırtı geliyor, sonra duruyor.", "Kasa fanı arızalı.");
-            foreach (var f in new[] { Slot.FanFront, Slot.FanRear }) if (s.Has(f) && !s[f].faulty && !s[f].cable) Issue("Kasa fanlarından biri dönmüyor.", $"{PcState.SlotName(f)} kablosu bağlı değil.");
-            if (psu.watts < r.loadWatts * 1.1f) Issue("Yük altında aniden yeniden başlıyor.", "Güç kaynağı bu sisteme yetmiyor.");
-            if (disk.category == Category.Hdd) Issue("Açılış iki dakika sürüyor, disk kullanımı %100.", "Eski HDD sistemi yavaşlatıyor.");
-            if (r.ramGb < 16 || !r.dualChannel) if (r.ramGb < 16) Issue($"Bellek kullanımı %97 ({r.ramGb} GB), takılmalar var.", "RAM kapasitesi yetersiz.");
-            if (s.malware.Count > 0) Issue("Tarayıcı kendi kendine açılıyor, işlemci boşta %80.", "Zararlı yazılım var.");
-            if (s.driversOld) Issue("Sürücü uyarıları çıkıyor.", "Sürücüler güncel değil.");
-            foreach (var st in s.slots) if (st.Filled && st.slot is not Slot.Cooler && !s.Screwed(st.slot)) Issue($"{PcState.SlotName(st.slot)} yerinde oynuyor.", $"{PcState.SlotName(st.slot)} vidaları eksik.");
+                Issue(Loc.F($"İşlemci {r.cpuTemp}°C'ye çıkıyor, hız düşürüyor."), s.oldPaste > .15f ? Loc.T("Termal macun kurumuş.") : s.paste < .3f ? Loc.T("Termal macun yok ya da çok az.")
+                    : !s[Slot.Cooler].cable ? Loc.T("Soğutucu fanının kablosu bağlı değil.") : !s.Screwed(Slot.Cooler) ? Loc.T("Soğutucu vidaları gevşek.") : Loc.T("Soğutma yetersiz ya da tozlu."));
+            else if (s.oldPaste > .15f) Issue(Loc.T("Boşta bile sıcaklık yüksek."), Loc.T("Termal macun kurumuş."));
+            if (Math.Max(Math.Max(s.dustBoard, s.dustCooler), Math.Max(s.dustFan, s.dustGpu)) > .3f) Issue(Loc.T("Fanlar uğulduyor, içeriden toz kokusu geliyor."), Loc.T("Kasa içi çok tozlu."));
+            if (deadFan) Issue(Loc.T("Kasa fanından tıkırtı geliyor, sonra duruyor."), Loc.T("Kasa fanı arızalı."));
+            foreach (var f in new[] { Slot.FanFront, Slot.FanRear }) if (s.Has(f) && !s[f].faulty && !s[f].cable) Issue(Loc.T("Kasa fanlarından biri dönmüyor."), Loc.F($"{PcState.SlotName(f)} kablosu bağlı değil."));
+            if (psu.watts < r.loadWatts * 1.1f) Issue(Loc.T("Yük altında aniden yeniden başlıyor."), Loc.T("Güç kaynağı bu sisteme yetmiyor."));
+            if (disk.category == Category.Hdd) Issue(Loc.T("Açılış iki dakika sürüyor, disk kullanımı %100."), Loc.T("Eski HDD sistemi yavaşlatıyor."));
+            if (r.ramGb < 16 || !r.dualChannel) if (r.ramGb < 16) Issue(Loc.F($"Bellek kullanımı %97 ({r.ramGb} GB), takılmalar var."), Loc.T("RAM kapasitesi yetersiz."));
+            if (s.malware.Count > 0) Issue(Loc.T("Tarayıcı kendi kendine açılıyor, işlemci boşta %80."), Loc.T("Zararlı yazılım var."));
+            if (s.driversOld) Issue(Loc.T("Sürücü uyarıları çıkıyor."), Loc.T("Sürücüler güncel değil."));
+            foreach (var st in s.slots) if (st.Filled && st.slot is not Slot.Cooler && !s.Screwed(st.slot)) Issue(Loc.F($"{PcState.SlotName(st.slot)} yerinde oynuyor."), Loc.F($"{PcState.SlotName(st.slot)} vidaları eksik."));
 
             Benchmark(r, cpu, gpu, disk);
             return r;

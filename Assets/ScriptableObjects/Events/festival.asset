@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0fe663c3d77440e4c9830107acd5b7b5, type: 3}
   m_Name: festival
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.GameEventDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.GameEventDef
   id: festival
   displayName: Gaming Festivali
   description: "\u015Eehirde oyun festivali var; oyuncular ma\u011Fazalar\u0131 dola\u015F\u0131yor."

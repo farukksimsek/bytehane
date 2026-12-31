@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: hs_pro
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: hs_pro
   displayName: "Yank\u0131 St\xFCdyo"
   brand: "Yank\u0131"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 1
   prefab: {fileID: 5918475440418080627, guid: 01b12d2c70d44d74389226409b20d16a, type: 3}
   icon: {fileID: 2800000, guid: cac1ff0e8470ba54b88e4516b1a87535, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

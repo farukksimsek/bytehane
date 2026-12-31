@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Mağazaya yerleştirilmiş bir mobilya: model, çarpışma, raf içeriği ve etkileşim.</summary>
     public class FurnitureInstance : MonoBehaviour
@@ -43,8 +43,7 @@ namespace Bytehane
                 while (visuals.Count <= i) { visuals.Add(null); shown.Add(""); }
                 var s = Data.slots[i]; string key = s.count > 0 ? s.id + ":" + Mathf.Min(s.count, 3) : ""; if (shown[i] == key) continue;
                 if (visuals[i]) Destroy(visuals[i]); visuals[i] = null; shown[i] = key; if (key == "" || i >= Def.slotPositions.Length) continue;
-                var p = Game.Db.Product(s.id); if (!p) continue; var root = new GameObject(s.id); root.transform.SetParent(transform, false); root.transform.localPosition = Def.slotPositions[i]; int n = Mathf.Min(s.count, 3);
-                for (int k = 0; k < n; k++) { var g = ShelfDisplay.Create(p, root.transform, new Vector3(fit.x * (n > 1 ? .82f : 1), fit.y, fit.z / Mathf.Max(1, n * .62f))); g.transform.localPosition += new Vector3((k - (n - 1) / 2f) * .035f, 0, fit.z * (n == 1 ? 0 : (k / (float)(n - 1) - .5f) * .62f)); }
+                var p = Game.Db.Product(s.id); if (!p) continue; var root = new GameObject(s.id); root.transform.SetParent(transform, false); root.transform.localPosition = Def.slotPositions[i]; ShelfDisplay.Fill(p, root.transform, fit, Mathf.Min(s.count, 3));
                 ModelUtil.SetLayer(root, Layers.Furniture); visuals[i] = root;
             }
         }
@@ -63,9 +62,28 @@ namespace Bytehane
         public static GameObject Create(ProductDef p, Transform parent, Vector3 box)
         {
             var root = new GameObject("sergi"); root.transform.SetParent(parent, false); bool small = p.category is Category.Cpu or Category.Ram or Category.Ssd or Category.Hdd;
-            if (small) { var rb = ProductModels.RetailBox(p).Create(Game.Art, root.transform); Fit(rb, box, Vector3.zero, Quaternion.identity); var it = Make(p, root.transform); Fit(it, new Vector3(box.x * .36f, box.y * .42f, .03f), new Vector3(.01f, box.y * .34f, -.075f * rb.transform.localScale.z), p.category == Category.Ram ? Quaternion.Euler(0, 90, 90) : p.category == Category.Hdd ? Quaternion.Euler(-90, 0, 0) : Quaternion.identity, true); }
+            if (small) { var rb = ProductModels.RetailBox(p).Create(Game.Art, root.transform); Fit(rb, new Vector3(box.x, box.y, box.z - .03f), Vector3.zero, Quaternion.identity); var bb = ModelUtil.LocalBounds(root); var it = Make(p, root.transform); Fit(it, new Vector3(box.x * .36f, box.y * .42f, .03f), new Vector3(.01f, box.y * .34f, -.075f * rb.transform.localScale.z), p.category == Category.Ram ? Quaternion.Euler(0, 90, 90) : p.category == Category.Hdd ? Quaternion.Euler(-90, 0, 0) : Quaternion.identity, true); var h = it.transform.parent; float back = float.MinValue; foreach (var r in it.GetComponentsInChildren<Renderer>()) { var rbn = LocalZMax(r, root.transform); if (rbn > back) back = rbn; } h.localPosition += Vector3.back * (back - bb.min.z); /* kutunun camının önünde durur */ }
             else Fit(Make(p, root.transform), box, Vector3.zero, Rot(p.category));
             return root;
+        }
+        static float LocalZMax(Renderer r, Transform root) { var b = r.localBounds; float z = float.MinValue; for (int i = 0; i < 8; i++) z = Mathf.Max(z, root.InverseTransformPoint(r.transform.TransformPoint(b.center + Vector3.Scale(b.extents, new Vector3((i & 1) * 2 - 1, (i & 2) - 1, (i & 4) / 2 - 1)))).z); return z; }
+        /// <summary>
+        /// Bir göze en çok n kopya dizer. Kopyalar yan yana, sığmazsa arka arkaya durur; birbirine ya da rafa girmez.
+        /// Yer açmak için ürün biraz küçülebilir, yine sığmayan kopya gösterilmez.
+        /// </summary>
+        public static void Fill(ProductDef p, Transform root, Vector3 box, int n)
+        {
+            const float gap = .012f; var first = Create(p, root, box); var b = ModelUtil.LocalBounds(first); float fit = Mathf.Min(1, box.x / b.size.x, box.y / b.size.y, box.z / b.size.z), scale = fit; int cols = 1, show = 1;
+            for (int want = n; want > 1 && show == 1; want--) for (float f = fit; f >= fit * .66f; f -= fit * .04f)
+            {
+                int c = Mathf.FloorToInt((box.x + gap) / (b.size.x * f + gap)), r = Mathf.FloorToInt((box.z + gap) / (b.size.z * f + gap)); if (c * r < want) continue; show = want; scale = f; cols = Mathf.Min(c, want); break;
+            }
+            int rows = Mathf.CeilToInt(show / (float)cols); float sx = b.size.x * scale + gap, sz = b.size.z * scale + gap;
+            for (int k = 0; k < show; k++)
+            {
+                var g = k == 0 ? first : Object.Instantiate(first, root); int row = k / cols, inRow = Mathf.Min(cols, show - row * cols); g.transform.localScale = Vector3.one * scale;
+                g.transform.localPosition = new Vector3((k % cols - (inRow - 1) / 2f) * sx, 0, (row - (rows - 1) / 2f) * sz) - new Vector3(b.center.x, b.min.y, b.center.z) * scale;
+            }
         }
         public static GameObject Make(ProductDef p, Transform parent) => p.prefab ? Object.Instantiate(p.prefab, parent) : ProductModels.Create(p, Game.Art, parent);
         /// <summary>Ürünün en tanınır yüzünü öne çeviren duruş.</summary>
@@ -77,7 +95,7 @@ namespace Bytehane
         public static void Fit(GameObject g, Vector3 box, Vector3 baseCenter, Quaternion rot, bool centerY = false)
         {
             var wrap = g.transform; wrap.localPosition = Vector3.zero; wrap.localRotation = rot; wrap.localScale = Vector3.one; var holder = new GameObject("olcek"); holder.transform.SetParent(wrap.parent, false); wrap.SetParent(holder.transform, false);
-            var b = ModelUtil.LocalBounds(holder); float s = Mathf.Min(box.x / Mathf.Max(.001f, b.size.x), Mathf.Min(box.y / Mathf.Max(.001f, b.size.y), box.z / Mathf.Max(.001f, b.size.z) * 1.6f)); s = Mathf.Min(s, 4.5f);
+            var b = ModelUtil.LocalBounds(holder); float s = Mathf.Min(box.x / Mathf.Max(.001f, b.size.x), Mathf.Min(box.y / Mathf.Max(.001f, b.size.y), box.z / Mathf.Max(.001f, b.size.z))); s = Mathf.Min(s, 4.5f);
             holder.transform.localScale = Vector3.one * s; holder.transform.localPosition = baseCenter - new Vector3(b.center.x, centerY ? b.center.y : b.min.y, b.center.z) * s;
         }
     }

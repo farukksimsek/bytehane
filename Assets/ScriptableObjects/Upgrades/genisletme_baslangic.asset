@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
   m_Name: baslangic
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ExpansionDef
   id: baslangic
   displayName: "K\xFC\xE7\xFCk Bilgisayar Ma\u011Fazas\u0131"
   description: "Her \u015Feyin ba\u015Flad\u0131\u011F\u0131 yer."

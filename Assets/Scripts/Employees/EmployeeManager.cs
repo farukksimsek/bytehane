@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>İşe alım, maaş ve çalışanların otomatik işleri.</summary>
     public class EmployeeManager : GameSystem
@@ -17,10 +17,10 @@ namespace Bytehane
             var c = Game.State.candidates; c.Clear(); foreach (EmployeeRole r in System.Enum.GetValues(typeof(EmployeeRole))) { int sk = Mathf.Clamp(Rng.Range(1, 3) + Game.State.shopLevel / 6, 1, 5); c.Add(new EmployeeData { uid = Game.State.NewId(), name = Names.Person(), role = r, skill = sk, salary = Salary(r, sk), look = Rng.Range(1, 9999) }); }
         }
         public static int Salary(EmployeeRole r, int skill) => (r switch { EmployeeRole.Cashier => 380, EmployeeRole.Stocker => 340, EmployeeRole.Sales => 420, EmployeeRole.Technician => 620, _ => 780 }) + skill * 90;
-        public static string Duty(EmployeeRole r) => r switch { EmployeeRole.Cashier => "Kasadaki satışları ve teslimatları kendi başına yapar.", EmployeeRole.Sales => "Müşteri sorularını yanıtlar, satış ihtimalini artırır.", EmployeeRole.Technician => "Bekleyen tamir işlerini sırayla tamamlar.", EmployeeRole.Stocker => "Boşalan rafları depodan doldurur.", _ => "Gün sonunda azalan ürünleri sipariş eder, ekibi hızlandırır." };
+        public static string Duty(EmployeeRole r) => r switch { EmployeeRole.Cashier => Loc.T("Kasadaki satışları ve teslimatları kendi başına yapar."), EmployeeRole.Sales => Loc.T("Müşteri sorularını yanıtlar, satış ihtimalini artırır."), EmployeeRole.Technician => Loc.T("Bekleyen tamir işlerini sırayla tamamlar."), EmployeeRole.Stocker => Loc.T("Boşalan rafları depodan doldurur."), _ => Loc.T("Gün sonunda azalan ürünleri sipariş eder, ekibi hızlandırır.") };
 
-        public string WhyNot(EmployeeData e) => !Unlocked ? $"Mağaza seviyesi {UnlockLevel} gerekli" : Game.State.employees.Count >= MaxStaff ? "Kadro dolu; mağazayı büyüt" : e.role == EmployeeRole.Manager && Game.State.shopLevel < 8 ? "Mağaza seviyesi 8 gerekli" : e.role != EmployeeRole.Technician && e.role != EmployeeRole.Stocker && Game.State.employees.Any(x => x.role == e.role) ? "Bu görevde biri var" : null;
-        public bool Hire(EmployeeData e) { if (WhyNot(e) != null) return false; Game.State.candidates.Remove(e); Game.State.employees.Add(e); SpawnAI(e); GameEvents.Notify($"{e.name} ekibe katıldı ({CategoryInfo.RoleName(e.role)}).", ToastKind.Good); GameEvents.RaiseProgress(); return true; }
+        public string WhyNot(EmployeeData e) => !Unlocked ? Loc.F($"Mağaza seviyesi {UnlockLevel} gerekli") : Game.State.employees.Count >= MaxStaff ? Loc.T("Kadro dolu; mağazayı büyüt") : e.role == EmployeeRole.Manager && Game.State.shopLevel < 8 ? Loc.T("Mağaza seviyesi 8 gerekli") : e.role != EmployeeRole.Technician && e.role != EmployeeRole.Stocker && Game.State.employees.Any(x => x.role == e.role) ? Loc.T("Bu görevde biri var") : null;
+        public bool Hire(EmployeeData e) { if (WhyNot(e) != null) return false; Game.State.candidates.Remove(e); Game.State.employees.Add(e); SpawnAI(e); GameEvents.Notify(Loc.F($"{e.name} ekibe katıldı ({CategoryInfo.RoleName(e.role)})."), ToastKind.Good); GameEvents.RaiseProgress(); return true; }
         public void Fire(EmployeeData e) { Game.State.employees.Remove(e); var a = Staff.Find(s => s.Data == e); if (a) { Staff.Remove(a); a.Release(); Destroy(a.gameObject); } GameEvents.RaiseProgress(); }
         void SpawnAI(EmployeeData e) { var g = new GameObject("Calisan_" + e.name); g.transform.SetParent(transform); g.transform.position = Game.Store.DoorPoint + Vector3.forward; var a = g.AddComponent<EmployeeAI>(); a.Setup(e); Staff.Add(a); }
 
@@ -29,7 +29,7 @@ namespace Bytehane
 
         public void EndOfDay()
         {
-            foreach (var e in Game.State.employees) { e.xp += 10; if (e.skill < 5 && e.xp >= e.skill * 60) { e.xp = 0; e.skill++; e.salary = Salary(e.role, e.skill); GameEvents.Notify($"{e.name} gelişti: beceri {e.skill}. Yeni maaş {Fmt.Money(e.salary)}/gün.", ToastKind.Good); } }
+            foreach (var e in Game.State.employees) { e.xp += 10; if (e.skill < 5 && e.xp >= e.skill * 60) { e.xp = 0; e.skill++; e.salary = Salary(e.role, e.skill); GameEvents.Notify(Loc.F($"{e.name} gelişti: beceri {e.skill}. Yeni maaş {Fmt.Money(e.salary)}/gün."), ToastKind.Good); } }
             if (Game.State.employees.Any(e => e.role == EmployeeRole.Manager) && Game.State.autoRestock) AutoRestock();
         }
 

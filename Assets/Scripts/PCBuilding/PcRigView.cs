@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>PcState'in 3B karşılığı. Durumu değiştirmez, yalnızca gösterir ve animasyonları oynatır.</summary>
     public class PcRigView : MonoBehaviour
@@ -83,10 +83,10 @@ namespace Bytehane
         // ---------------- Toz ----------------
         void MakeDust()
         {
-            dust.Add(new DustZone("Anakart ve kasa içi", () => State.dustBoard, v => State.dustBoard = v, null).Quad(caseRoot, new Vector3(-.8f, 2.72f, .76f), Quaternion.identity, new Vector2(2.4f, 3f), art).Quad(caseRoot, new Vector3(-.3f, 1.1f, -.05f), Quaternion.Euler(90, 0, 0), new Vector2(3.2f, 1.7f), art));
-            if (State.Has(Slot.Cooler)) { var p = State.Part(Slot.Cooler, db); float h = p.sizeMm / 100f; dust.Add(new DustZone("Soğutucu", () => State.dustCooler, v => State.dustCooler = v, Slot.Cooler).Quad(caseRoot, SlotPos(Slot.Cooler) + Vector3.back * (h + .05f), Quaternion.identity, new Vector2(1.1f, 1.25f), art).Quad(caseRoot, SlotPos(Slot.Cooler) + new Vector3(0, .63f, -h * .6f), Quaternion.Euler(90, 0, 0), new Vector2(.9f, h * .9f), art)); }
-            var fan = State.Has(Slot.FanRear) ? Slot.FanRear : Slot.FanFront; if (State.Has(fan)) dust.Add(new DustZone("Kasa fanı", () => State.dustFan, v => State.dustFan = v, fan).Quad(caseRoot, SlotPos(fan) + new Vector3(fan == Slot.FanRear ? .15f : -.15f, 0, 0), Quaternion.Euler(0, fan == Slot.FanRear ? -90 : 90, 0), new Vector2(1.15f, 1.15f), art).Quad(caseRoot, SlotPos(fan) + new Vector3(0, 0, -.62f), Quaternion.identity, new Vector2(.3f, 1.2f), art));
-            if (State.Has(Slot.Gpu)) { var p = State.Part(Slot.Gpu, db); float l = p.sizeMm / 100f; dust.Add(new DustZone("Ekran kartı", () => State.dustGpu, v => State.dustGpu = v, Slot.Gpu).Quad(caseRoot, SlotPos(Slot.Gpu) + new Vector3(l / 2, .09f, -.72f), Quaternion.Euler(90, 0, 0), new Vector2(l * .97f, 1.18f), art).Quad(caseRoot, SlotPos(Slot.Gpu) + new Vector3(l / 2, -.22f, -1.37f), Quaternion.identity, new Vector2(l * .97f, .42f), art)); }
+            dust.Add(new DustZone(Loc.Key("Anakart ve kasa içi"), () => State.dustBoard, v => State.dustBoard = v, null).Quad(caseRoot, new Vector3(-.8f, 2.72f, .76f), Quaternion.identity, new Vector2(2.4f, 3f), art).Quad(caseRoot, new Vector3(-.3f, 1.1f, -.05f), Quaternion.Euler(90, 0, 0), new Vector2(3.2f, 1.7f), art));
+            if (State.Has(Slot.Cooler)) { var p = State.Part(Slot.Cooler, db); float h = p.sizeMm / 100f; dust.Add(new DustZone(Loc.Key("Soğutucu"), () => State.dustCooler, v => State.dustCooler = v, Slot.Cooler).Quad(caseRoot, SlotPos(Slot.Cooler) + Vector3.back * (h + .05f), Quaternion.identity, new Vector2(1.1f, 1.25f), art).Quad(caseRoot, SlotPos(Slot.Cooler) + new Vector3(0, .63f, -h * .6f), Quaternion.Euler(90, 0, 0), new Vector2(.9f, h * .9f), art)); }
+            var fan = State.Has(Slot.FanRear) ? Slot.FanRear : Slot.FanFront; if (State.Has(fan)) dust.Add(new DustZone(Loc.Key("Kasa fanı"), () => State.dustFan, v => State.dustFan = v, fan).Quad(caseRoot, SlotPos(fan) + new Vector3(fan == Slot.FanRear ? .15f : -.15f, 0, 0), Quaternion.Euler(0, fan == Slot.FanRear ? -90 : 90, 0), new Vector2(1.15f, 1.15f), art).Quad(caseRoot, SlotPos(fan) + new Vector3(0, 0, -.62f), Quaternion.identity, new Vector2(.3f, 1.2f), art));
+            if (State.Has(Slot.Gpu)) { var p = State.Part(Slot.Gpu, db); float l = p.sizeMm / 100f; dust.Add(new DustZone(Loc.Key("Ekran kartı"), () => State.dustGpu, v => State.dustGpu = v, Slot.Gpu).Quad(caseRoot, SlotPos(Slot.Gpu) + new Vector3(l / 2, .09f, -.72f), Quaternion.Euler(90, 0, 0), new Vector2(l * .97f, 1.18f), art).Quad(caseRoot, SlotPos(Slot.Gpu) + new Vector3(l / 2, -.22f, -1.37f), Quaternion.identity, new Vector2(l * .97f, .42f), art)); }
         }
 
         // ---------------- Animasyon ----------------

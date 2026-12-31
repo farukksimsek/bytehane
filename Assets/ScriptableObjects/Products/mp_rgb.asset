@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: mp_rgb
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: mp_rgb
   displayName: Kayar Pad RGB
   brand: Kayar
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 1210740115967490969, guid: b30385f3582710948a92af0c478d4eb4, type: 3}
   icon: {fileID: 2800000, guid: fd3b4abea55c0064a9c2d5b29a7420e8, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

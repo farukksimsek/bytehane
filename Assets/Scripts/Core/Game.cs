@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Sistemlere tek noktadan erişim. Mağaza sahnesi açılırken GameManager doldurur.</summary>
     public static class Game

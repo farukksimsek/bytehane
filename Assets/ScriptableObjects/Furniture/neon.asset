@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: neon
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: neon
   displayName: Neon Tabela
   kind: 8
@@ -29,3 +29,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 6488996166931962034, guid: 59820ae1a83708948bf0eea824c1e00b, type: 3}
   icon: {fileID: 2800000, guid: 4a368ffc2c9a2174baa3fb9477ea7289, type: 3}
+  icons: []

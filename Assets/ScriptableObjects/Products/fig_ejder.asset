@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: fig_ejder
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: fig_ejder
   displayName: "Ejder Yemini Heykelci\u011Fi"
   brand: Raf Dostu
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 1
   prefab: {fileID: 4252363878291327864, guid: 12df9947e981b9a4ab43ce561a9ff9f2, type: 3}
   icon: {fileID: 2800000, guid: 0c4f2f7b6ec6e8449ba788b5a9b3f143, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

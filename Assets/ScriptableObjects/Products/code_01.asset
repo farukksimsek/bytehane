@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: code_01
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: code_01
   displayName: "Dijital Kod: Neon Avc\u0131s\u0131"
   brand: ByteStore
@@ -31,5 +31,9 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 7397165132388742644, guid: a36bab0e9d8463f47823b08d3b2d974b, type: 3}
   icon: {fileID: 2800000, guid: d753f576f1fb49b49b0d2037d1787514, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 2faedd12046699946963abf6aab93c4f, type: 3}
+  - {fileID: 2800000, guid: d4988c47171524c4597b06dd6224cdd5, type: 3}
   genre: 1
   releaseDay: 0

@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Depo, raflar, tedarikçi siparişleri ve işler için parça çıkışı.</summary>
     public class InventoryManager : GameSystem
@@ -28,13 +28,13 @@ namespace Bytehane
         public bool Order(SupplierDef s, List<DeliveryLine> lines)
         {
             lines = lines.Where(l => l.count > 0).ToList(); if (lines.Count == 0) return false;
-            if (lines.Any(l => Game.Db.Product(l.id).supplierTier > s.tier)) { GameEvents.Notify("Bu tedarikçi seçilen ürünlerden birini getirmiyor.", ToastKind.Bad); return false; }
-            int vol = lines.Sum(l => l.count * Vol(l.id)); if (DepotUsed + Incoming + vol > DepotCapacity) { GameEvents.Notify($"Depoda yer yok: {vol} birim gerekiyor, {Mathf.Max(0, DepotCapacity - DepotUsed - Incoming)} boş.", ToastKind.Bad); GameEvents.Play("hata"); return false; }
+            if (lines.Any(l => Game.Db.Product(l.id).supplierTier > s.tier)) { GameEvents.Notify(Loc.T("Bu tedarikçi seçilen ürünlerden birini getirmiyor."), ToastKind.Bad); return false; }
+            int vol = lines.Sum(l => l.count * Vol(l.id)); if (DepotUsed + Incoming + vol > DepotCapacity) { GameEvents.Notify(Loc.F($"Depoda yer yok: {vol} birim gerekiyor, {Mathf.Max(0, DepotCapacity - DepotUsed - Incoming)} boş."), ToastKind.Bad); GameEvents.Play("hata"); return false; }
             int cost = OrderCost(s, lines); if (!Game.Economy.Spend(cost, LedgerType.Stock)) return false;
             var d = new Delivery { supplier = s.id, cost = cost, lines = lines.Select(l => new DeliveryLine { id = l.id, count = l.count }).ToList() };
             float at = Mathf.Max(Game.State.minute, Game.State.openHour * 60) + s.deliveryMinutes; bool today = s.deliveryMinutes > 0 && at < Game.State.closeHour * 60 && !Game.State.closedToday;
             d.day = today ? Game.State.day : Game.State.day + 1; d.minute = today ? at : 0; Game.State.deliveries.Add(d); Game.Progress.UseSkill(SkillId.Stock, 6);
-            GameEvents.Notify(today ? $"Sipariş verildi, {Fmt.Clock(at)} civarı gelecek." : "Sipariş verildi, yarın sabah depoda.", ToastKind.Good); GameEvents.RaiseStock(); return true;
+            GameEvents.Notify(today ? Loc.F($"Sipariş verildi, {Fmt.Clock(at)} civarı gelecek.") : Loc.T("Sipariş verildi, yarın sabah depoda."), ToastKind.Good); GameEvents.RaiseStock(); return true;
         }
 
         void Update() { if (Game.State != null && Game.State.deliveries.Count > 0) ReceiveDeliveries(); }
@@ -47,7 +47,7 @@ namespace Bytehane
                 var d = s.deliveries[i]; if (d.day > s.day || d.day == s.day && d.minute > s.minute) continue; s.deliveries.RemoveAt(i); any = true; var sup = Game.Db.Supplier(d.supplier); int n = 0, bad = 0, refund = 0;
                 foreach (var l in d.lines) for (int k = 0; k < l.count; k++) if (sup && Rng.Chance(sup.defectRate)) { bad++; refund += UnitCost(Game.Db.Product(l.id), sup); } else { s.Stock(l.id).depot++; n++; }
                 if (refund > 0) { s.money += refund; s.today.ledger[(int)LedgerType.Stock] -= refund; GameEvents.RaiseMoney(); }
-                GameEvents.Notify($"Teslimat geldi: {n} ürün depoda." + (bad > 0 ? $" {bad} hasarlı ürün iade edildi (+{Fmt.Money(refund)})." : ""), ToastKind.Good); GameEvents.Play("koli");
+                GameEvents.Notify(Loc.F($"Teslimat geldi: {n} ürün depoda.") + (bad > 0 ? Loc.F($" {bad} hasarlı ürün iade edildi (+{Fmt.Money(refund)}).") : ""), ToastKind.Good); GameEvents.Play("koli");
             }
             if (any) GameEvents.RaiseStock();
         }

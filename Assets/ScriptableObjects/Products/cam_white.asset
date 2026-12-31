@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: cam_white
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: cam_white
   displayName: "G\xF6z 1080p Beyaz"
   brand: "G\xF6z"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 1232835182568720965, guid: c1dfc402cc9478a4bbb5c163f7d2f4df, type: 3}
   icon: {fileID: 2800000, guid: 1cba1b0709e2c6e47bcd8e9e1934f714, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

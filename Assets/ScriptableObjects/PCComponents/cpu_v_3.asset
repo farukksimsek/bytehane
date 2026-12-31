@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: cpu_v_3
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: cpu_v_3
   displayName: Volta V3
   brand: Volta
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 9180324619791091912, guid: 35257d688324bf842ba32ac2a7ef1a67, type: 3}
   icon: {fileID: 2800000, guid: b2e7abed6a7aa1848be5675ac183a0f5, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 42

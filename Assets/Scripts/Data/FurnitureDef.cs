@@ -1,12 +1,13 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
-    [CreateAssetMenu(menuName = "Bytehane/Mobilya")]
+    [CreateAssetMenu(menuName = "RigRepair/Mobilya")]
     public class FurnitureDef : ScriptableObject
     {
         public string id;
         public string displayName;
+        public string Title => Loc.T(displayName);
         public FurnitureKind kind;
         [Tooltip("Izgara hücresi (0,5 m) cinsinden taban")] public Vector2Int size = Vector2Int.one;
         public float height = 1;
@@ -22,6 +23,8 @@ namespace Bytehane
         public Color mainColor = Color.white;
         public GameObject prefab;
         public Texture2D icon;
+        [Tooltip("Üzerinde yazı olanların öteki dillerdeki simgeleri (Loc.Codes sırası); boşsa ilk simge kullanılır")] public Texture2D[] icons;
+        public Texture2D Icon => icons != null && Loc.Index < icons.Length && icons[Loc.Index] ? icons[Loc.Index] : icon;
 
         public bool Blocks => kind != FurnitureKind.Rug && kind != FurnitureKind.WallDecor;
         public bool Interactive => kind is FurnitureKind.Shelf or FurnitureKind.Counter or FurnitureKind.RepairBench

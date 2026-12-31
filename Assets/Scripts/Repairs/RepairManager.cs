@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Tamir oturumu: teşhis, parça alma, test ve teslim.</summary>
     public class RepairManager : GameSystem
@@ -14,7 +14,7 @@ namespace Bytehane
 
         public void Open(JobData j)
         {
-            if (j.assignedTo != 0) { GameEvents.Notify("Bu işle teknik uzman ilgileniyor.", ToastKind.Info); return; }
+            if (j.assignedTo != 0) { GameEvents.Notify(Loc.T("Bu işle teknik uzman ilgileniyor."), ToastKind.Info); return; }
             Job = j; Report = null; j.status = JobStatus.InProgress; Game.Manager.EnterStation("Workshop", root => { Bench = PcBench.Create(root, j.pc); Game.UI.OpenRepair(); });
         }
 
@@ -39,7 +39,7 @@ namespace Bytehane
 
         public bool BuyPart(ProductDef p)
         {
-            if (Job.pc.tray.Count >= 12) { GameEvents.Notify("Tezgâhta yer kalmadı.", ToastKind.Bad); return false; }
+            if (Job.pc.tray.Count >= 12) { GameEvents.Notify(Loc.T("Tezgâhta yer kalmadı."), ToastKind.Bad); return false; }
             int cost = Game.Inventory.TakeForJob(p); if (cost < 0) return false; Job.partsUsed.Add(p.id); Job.partsCharge += p.marketPrice; Job.partsCost += cost; Bench.AddToTray(p.id); GameEvents.Play("koli"); return true;
         }
 

@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Mağaza sahnesinin giriş noktası: durumu yükler, sistemleri başlatır, sahne geçişlerini yönetir.</summary>
     [DefaultExecutionOrder(-100)]
@@ -28,7 +28,7 @@ namespace Bytehane
         }
 
         void Update() { if (!Ready || Game.Day.Paused) return; autosave += Time.deltaTime; if (autosave > 120) Autosave(); }
-        public void Autosave() { autosave = 0; if (SaveManager.Save(Game.Slot, Game.State)) Game.UI.ShowSaved(); else GameEvents.Notify("Kayıt yazılamadı! Diskte boş yer olduğunu denetle.", ToastKind.Bad); }
+        public void Autosave() { autosave = 0; if (SaveManager.Save(Game.Slot, Game.State)) Game.UI.ShowSaved(); else GameEvents.Notify(Loc.T("Kayıt yazılamadı! Diskte boş yer olduğunu denetle."), ToastKind.Bad); }
 
         // ---------------- İş istasyonu sahneleri ----------------
         public void EnterStation(string scene, Action<StationRoot> ready) { if (!InStation) StartCoroutine(Enter(scene, ready)); }

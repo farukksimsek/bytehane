@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: kb_white
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: kb_white
   displayName: "T\u0131k\u0131r Beyaz"
   brand: "T\u0131k\u0131r"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 1
   prefab: {fileID: 2310328421264932514, guid: 35451b231ac4f7145aac823c09e17148, type: 3}
   icon: {fileID: 2800000, guid: 08cf881f95d2600449f7616d57201524, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

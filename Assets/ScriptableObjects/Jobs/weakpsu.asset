@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c9bb15e029fc77b448c833fe02e6e424, type: 3}
   m_Name: weakpsu
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FaultDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FaultDef
   id: weakpsu
   kind: 1
   diagnosisName: "Yetersiz g\xFC\xE7 kayna\u011F\u0131"

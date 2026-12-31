@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Fiyat, indirim, kampanya ve müşteri talebi hesapları.</summary>
     public class ProductManager : GameSystem
@@ -42,7 +42,7 @@ namespace Bytehane
         {
             int cost = CampaignCost(percent, days); if (!Game.Economy.Spend(cost, LedgerType.Marketing)) return false;
             Game.State.campaigns.RemoveAll(c => c.group == g); Game.State.campaigns.Add(new Campaign { group = g, percent = percent, endDay = Game.State.day + days - 1 }); Game.Progress.UseSkill(SkillId.Marketing, 12);
-            GameEvents.Notify($"{CategoryInfo.GroupName(g)} kampanyası başladı: %{percent}, {days} gün.", ToastKind.Good); GameEvents.RaiseStock(); return true;
+            GameEvents.Notify(Loc.F($"{CategoryInfo.GroupName(g)} kampanyası başladı: %{percent}, {days} gün."), ToastKind.Good); GameEvents.RaiseStock(); return true;
         }
         public int CampaignCost(int percent, int days) => Mathf.RoundToInt((300 + percent * 12) * days * (1 - Game.Progress.Skill(SkillId.Marketing) * .06f));
         public float CampaignTraffic => 1 + Game.State.campaigns.Where(c => c.endDay >= Game.State.day).Sum(c => .06f + c.percent * .006f);

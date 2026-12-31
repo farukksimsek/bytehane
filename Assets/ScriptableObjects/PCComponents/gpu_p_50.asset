@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: gpu_p_50
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: gpu_p_50
   displayName: Pixelon P50 Zirve
   brand: Pixelon
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 6096016527501841252, guid: c6876039c2db1f34190e48f2d8ccf637, type: 3}
   icon: {fileID: 2800000, guid: 6f2d3bdf29367ba489bf92f06c78be62, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 130

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34ba9dec5eff7964f9e7e0356fe825bc, type: 3}
   m_Name: mb_v_atx
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.PcPartDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.PcPartDef
   id: mb_v_atx
   displayName: Kale V790 Gaming
   brand: Kale
@@ -22,7 +22,7 @@ MonoBehaviour:
   demand: 0.35
   unlockLevel: 4
   supplierTier: 2
-  description: "VX1 \xB7 DDR5 \xB7 ATX \xB7 4 RAM yuvas\u0131"
+  description: 
   tone: 0
   rgb: 1
   mainColor: {r: 0.10980392, g: 0.12156863, b: 0.14901961, a: 1}
@@ -31,6 +31,7 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 3683975376170318766, guid: 1240713315728ef48beb0b31c518c539, type: 3}
   icon: {fileID: 2800000, guid: 0c954debae2e76a44a48448cbad1b792, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0
   score: 0

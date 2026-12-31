@@ -1,9 +1,9 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>PC toplama ve tamirde kullanılan parçaların teknik özellikleri.</summary>
-    [CreateAssetMenu(menuName = "Bytehane/PC Parçası")]
+    [CreateAssetMenu(menuName = "RigRepair/PC Parçası")]
     public class PcPartDef : ProductDef
     {
         [Header("Performans / güç")]
@@ -27,19 +27,19 @@ namespace Bytehane
 
         public override string SpecLine => category switch
         {
-            Category.Cpu => $"{socket} · {watts}W · Güç {score}" + (integratedGraphics ? " · Dahili grafik" : ""),
-            Category.Gpu => $"Güç {score} · {watts}W · {sizeMm} mm",
-            Category.Motherboard => $"{socket} · {ramType} · {FormName(formFactor)} · {ramSlots} RAM yuvası",
-            Category.Ram => $"{capacityGb} GB · {ramType} · {speed} MHz",
-            Category.Ssd or Category.Hdd => $"{CapacityText(capacityGb)} · {speed} MB/s",
+            Category.Cpu => Loc.F($"{socket} · {watts}W · Güç {score}") + (integratedGraphics ? Loc.T(" · Dahili grafik") : ""),
+            Category.Gpu => Loc.F($"Güç {score} · {watts}W · {sizeMm} mm"),
+            Category.Motherboard => Loc.F($"{socket} · {ramType} · {FormName(formFactor)} · {ramSlots} RAM yuvası"),
+            Category.Ram => Loc.F($"{capacityGb} GB · {ramType} · {speed} MHz"),
+            Category.Ssd or Category.Hdd => Loc.F($"{CapacityText(capacityGb)} · {speed} MB/s"),
             Category.Psu => $"{watts}W",
-            Category.Case => $"{FormName(formFactor)}'e kadar · GPU {maxGpuMm} mm · Soğutucu {maxCoolerMm} mm",
-            Category.Cooler => $"{watts}W'a kadar · {sizeMm} mm",
-            Category.Fan => $"{speed} RPM",
-            _ => description
+            Category.Case => Loc.F($"{FormName(formFactor)}'e kadar · GPU {maxGpuMm} mm · Soğutucu {maxCoolerMm} mm"),
+            Category.Cooler => Loc.F($"{watts}W'a kadar · {sizeMm} mm"),
+            Category.Fan => Loc.F($"{speed} RPM"),
+            _ => Desc
         };
 
         public static string FormName(FormFactor f) => f == FormFactor.MATX ? "mATX" : f == FormFactor.ITX ? "Mini-ITX" : "ATX";
-        public static string CapacityText(int gb) => gb >= 1000 ? $"{gb / 1000} TB" : $"{gb} GB";
+        public static string CapacityText(int gb) => gb >= 1000 ? Loc.F($"{gb / 1000} TB") : Loc.F($"{gb} GB");
     }
 }

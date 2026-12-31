@@ -1,12 +1,12 @@
 using System;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Yanına gelince E ya da tıklama ile çalışan her nesnenin ortak bileşeni.</summary>
     public class Interactable : MonoBehaviour
     {
-        public Func<string> Prompt = () => "Etkileşim";
+        public Func<string> Prompt = () => Loc.T("Etkileşim");
         public Func<bool> Available = () => true;
         public Action OnInteract;
         /// <summary>Oyuncunun duracağı nokta; boşsa nesnenin kendisi.</summary>

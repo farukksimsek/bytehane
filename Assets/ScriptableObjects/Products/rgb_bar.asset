@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: rgb_bar
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: rgb_bar
   displayName: "I\u015F\u0131k \xC7ubu\u011Fu"
   brand: Fener
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 823784932595258618, guid: db00de94ec66f804f95bbea9c6194c33, type: 3}
   icon: {fileID: 2800000, guid: 93ca91ad61fcb1b47a098e462a7872ed, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

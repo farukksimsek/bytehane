@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dd92bacdde9e3c74797c085cde2155c3, type: 3}
   m_Name: dev
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ExpansionDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ExpansionDef
   id: dev
   displayName: "B\xFCy\xFCk Teknoloji Ma\u011Fazas\u0131"
   description: "\u015Eehrin en b\xFCy\xFCk teknoloji ma\u011Fazas\u0131n\u0131n son par\xE7as\u0131."

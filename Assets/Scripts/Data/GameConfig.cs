@@ -1,9 +1,9 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Tasarımcı tarafından Inspector'dan ayarlanabilen denge değerleri.</summary>
-    [CreateAssetMenu(menuName = "Bytehane/Oyun Ayarları")]
+    [CreateAssetMenu(menuName = "RigRepair/Oyun Ayarları")]
     public class GameConfig : ScriptableObject
     {
         [Header("Kamera")]

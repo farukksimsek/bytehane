@@ -1,7 +1,7 @@
 using System;
 using UnityEngine.UIElements;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Bütün pencerelerin ortak çerçevesi: başlık, gövde, alt çubuk ve kapatma.</summary>
     public abstract class UiWindow : VisualElement

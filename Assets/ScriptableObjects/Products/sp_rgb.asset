@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: sp_rgb
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: sp_rgb
   displayName: "G\xFCmb\xFCr RGB"
   brand: "G\xFCmb\xFCr"
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 4362737876245349333, guid: f87aacaf6113d07409a6e4a930381939, type: 3}
   icon: {fileID: 2800000, guid: fb7e9cf3b90072b4eb174ab357774903, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

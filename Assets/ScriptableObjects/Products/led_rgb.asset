@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a39b2330e56fe274d8e6956e119f43ff, type: 3}
   m_Name: led_rgb
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.ProductDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.ProductDef
   id: led_rgb
   displayName: "RGB LED \u015Eerit"
   brand: Fener
@@ -31,5 +31,6 @@ MonoBehaviour:
   variant: 0
   prefab: {fileID: 9192831675426273317, guid: 0e46b1ea6c714f74c8f2843052dd25d3, type: 3}
   icon: {fileID: 2800000, guid: 3b1221cd5189b1841bfcdee666e1c8f0, type: 3}
+  icons: []
   genre: 0
   releaseDay: 0

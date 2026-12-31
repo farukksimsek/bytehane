@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: vitrin_pc
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: vitrin_pc
   displayName: "Vitrin Bilgisayar\u0131"
   kind: 6
@@ -29,3 +29,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 947662014818778110, guid: d18afe714e934764d9c6b7131c035fcf, type: 3}
   icon: {fileID: 2800000, guid: d62ef29ce270cc447be74cf6c2e7639b, type: 3}
+  icons: []

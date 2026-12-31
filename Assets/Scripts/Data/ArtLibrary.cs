@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Çalışma anında kurulan modellerin ortak materyalleri.</summary>
     public class ArtLibrary : ScriptableObject
@@ -13,6 +13,9 @@ namespace Bytehane
         public Material floorWood, floorTile, floorCarpet, floorConcrete;
         public Material wall;
         [Tooltip("Oyun kapakları, posterler ve tabela (5x5 atlas)")] public Material prints;
+        [Tooltip("Baskı atlasları, Loc.Codes sırasıyla: en, tr, es")] public Texture2D[] printsByLang;
+        /// <summary>Oyun kapakları, posterler ve tabelalar seçili dilde görünür.</summary>
+        public void ApplyLanguage() { if (printsByLang != null && Loc.Index < printsByLang.Length && printsByLang[Loc.Index]) prints.SetTexture("_BaseMap", printsByLang[Loc.Index]); }
 
         public const int PrintGrid = 5;
         public static Rect PrintRect(int i) => new((i % PrintGrid + .006f) / PrintGrid, (i / PrintGrid + .006f) / PrintGrid, .988f / PrintGrid, .988f / PrintGrid);

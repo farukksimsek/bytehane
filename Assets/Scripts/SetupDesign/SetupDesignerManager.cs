@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Gaming setup tasarım oturumu.</summary>
     public class SetupDesignerManager : GameSystem
@@ -19,7 +19,7 @@ namespace Bytehane
 
         public bool Finish()
         {
-            if (Job.items.Count == 0 || BuyCost > Game.State.money) { GameEvents.Notify(Job.items.Count == 0 ? "Önce setup'ı kur." : $"Ürünler için {Fmt.Money(BuyCost)} gerekiyor.", ToastKind.Bad); GameEvents.Play("hata"); return false; }
+            if (Job.items.Count == 0 || BuyCost > Game.State.money) { GameEvents.Notify(Job.items.Count == 0 ? Loc.T("Önce setup'ı kur.") : Loc.F($"Ürünler için {Fmt.Money(BuyCost)} gerekiyor."), ToastKind.Bad); GameEvents.Play("hata"); return false; }
             var j = Job; j.fee = Fee; j.partsCharge = Price; j.partsCost = 0; foreach (var i in j.items) j.partsCost += Mathf.Max(0, Game.Inventory.TakeForJob(Game.Db.Product(i.id))); int s = Score().total; if (Game.Jobs.Late(j)) s = Mathf.Max(0, s - 15); Close(); Game.Jobs.MarkReady(j, s); Game.Manager.Autosave(); return true;
         }
         public void Close() { Board = null; Job = null; Game.Manager.ExitStation(); }

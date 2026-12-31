@@ -2,26 +2,26 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Bytehane
+namespace RigRepair
 {
     /// <summary>Parça uyumluluk kuralları. Her kural tek başına test edilebilir; null = uyumlu.</summary>
     public static class Compatibility
     {
         public static string BoardCpu(PcPartDef mb, PcPartDef cpu) => mb == null || cpu == null || mb.socket == cpu.socket ? null
-            : $"Soket uyumsuz: işlemci {cpu.socket}, anakart {mb.socket}.";
+            : Loc.F($"Soket uyumsuz: işlemci {cpu.socket}, anakart {mb.socket}.");
         public static string BoardRam(PcPartDef mb, PcPartDef ram) => mb == null || ram == null || mb.ramType == ram.ramType ? null
-            : $"RAM türü uyumsuz: anakart {mb.ramType} istiyor, seçilen {ram.ramType}.";
+            : Loc.F($"RAM türü uyumsuz: anakart {mb.ramType} istiyor, seçilen {ram.ramType}.");
         public static string CaseBoard(PcPartDef cs, PcPartDef mb) => cs == null || mb == null || mb.formFactor <= cs.formFactor ? null
-            : $"{PcPartDef.FormName(mb.formFactor)} anakart bu kasaya sığmaz (en fazla {PcPartDef.FormName(cs.formFactor)}).";
+            : Loc.F($"{PcPartDef.FormName(mb.formFactor)} anakart bu kasaya sığmaz (en fazla {PcPartDef.FormName(cs.formFactor)}).");
         public static string CaseGpu(PcPartDef cs, PcPartDef gpu) => cs == null || gpu == null || gpu.sizeMm <= cs.maxGpuMm ? null
-            : $"Ekran kartı kasaya sığmıyor: {gpu.sizeMm} mm > {cs.maxGpuMm} mm.";
+            : Loc.F($"Ekran kartı kasaya sığmıyor: {gpu.sizeMm} mm > {cs.maxGpuMm} mm.");
         public static string CaseCooler(PcPartDef cs, PcPartDef cooler) => cs == null || cooler == null || cooler.sizeMm <= cs.maxCoolerMm ? null
-            : $"Soğutucu çok yüksek: {cooler.sizeMm} mm > {cs.maxCoolerMm} mm.";
+            : Loc.F($"Soğutucu çok yüksek: {cooler.sizeMm} mm > {cs.maxCoolerMm} mm.");
         public static string CpuCooler(PcPartDef cpu, PcPartDef cooler)
         {
             if (cpu == null || cooler == null) return null;
-            if (Array.IndexOf(cooler.supportedSockets, cpu.socket) < 0) return $"Soğutucu {cpu.socket} soketini desteklemiyor.";
-            return cooler.watts < cpu.watts ? $"Soğutucu yetersiz: {cpu.watts}W işlemci için {cooler.watts}W kapasite." : null;
+            if (Array.IndexOf(cooler.supportedSockets, cpu.socket) < 0) return Loc.F($"Soğutucu {cpu.socket} soketini desteklemiyor.");
+            return cooler.watts < cpu.watts ? Loc.F($"Soğutucu yetersiz: {cpu.watts}W işlemci için {cooler.watts}W kapasite.") : null;
         }
 
         public static int LoadWatts(IEnumerable<PcPartDef> parts)
@@ -45,16 +45,16 @@ namespace Bytehane
             Add(BoardCpu(mb, cpu));
             foreach (var ram in parts.Where(p => p != null && p.category == Category.Ram).Distinct()) Add(BoardRam(mb, ram));
             int sticks = parts.Count(p => p != null && p.category == Category.Ram);
-            if (mb != null && sticks > mb.ramSlots) r.Add($"Anakartta {mb.ramSlots} RAM yuvası var, {sticks} modül seçildi.");
+            if (mb != null && sticks > mb.ramSlots) r.Add(Loc.F($"Anakartta {mb.ramSlots} RAM yuvası var, {sticks} modül seçildi."));
             Add(CaseBoard(cs, mb)); Add(CaseGpu(cs, gpu)); Add(CaseCooler(cs, cooler)); Add(CpuCooler(cpu, cooler));
             int fans = parts.Count(p => p != null && p.category == Category.Fan);
-            if (cs != null && fans > Math.Min(2, cs.fanSlots)) r.Add($"Kasaya en fazla {Math.Min(2, cs.fanSlots)} ek fan takılabilir.");
+            if (cs != null && fans > Math.Min(2, cs.fanSlots)) r.Add(Loc.F($"Kasaya en fazla {Math.Min(2, cs.fanSlots)} ek fan takılabilir."));
             if (psu != null)
             {
                 int load = LoadWatts(parts);
-                if (psu.watts < load * 1.15f) r.Add($"Güç kaynağı yetersiz: yaklaşık {RecommendedPsu(load)}W gerekli, seçilen {psu.watts}W.");
+                if (psu.watts < load * 1.15f) r.Add(Loc.F($"Güç kaynağı yetersiz: yaklaşık {RecommendedPsu(load)}W gerekli, seçilen {psu.watts}W."));
             }
-            if (cpu != null && gpu == null && !cpu.integratedGraphics) r.Add("Bu işlemcide dahili grafik yok; ekran kartı gerekli.");
+            if (cpu != null && gpu == null && !cpu.integratedGraphics) r.Add(Loc.T("Bu işlemcide dahili grafik yok; ekran kartı gerekli."));
             return r;
         }
 

@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aa783b45447d2e449bca02012944f34a, type: 3}
   m_Name: lambader
-  m_EditorClassIdentifier: Bytehane.Runtime::Bytehane.FurnitureDef
+  m_EditorClassIdentifier: RigRepair.Runtime::RigRepair.FurnitureDef
   id: lambader
   displayName: Lambader
   kind: 6
@@ -29,3 +29,4 @@ MonoBehaviour:
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   prefab: {fileID: 8891537230415933636, guid: 3d391faaf36da574297e9cdc2b15660c, type: 3}
   icon: {fileID: 2800000, guid: 4bbaed1d632bbf0408286b1165a36158, type: 3}
+  icons: []
