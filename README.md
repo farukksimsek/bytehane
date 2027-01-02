@@ -8,7 +8,8 @@
 <p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.es.md">Español</a></p>
 
 <p align="center">
-  <a href="https://github.com/farukksimsek/rig-and-repair/releases/latest/download/RigAndRepair-Windows.zip"><img src="docs/download.svg" alt="Download for Windows" width="300"></a>
+  <a href="https://github.com/farukksimsek/rig-and-repair/releases/latest/download/RigAndRepair-Windows.zip"><img src="docs/download.svg" alt="Download for Windows" width="300" align="middle"></a>&nbsp;
+  <a href="https://github.com/farukksimsek/rig-and-repair/releases"><img src="https://img.shields.io/github/downloads/farukksimsek/rig-and-repair/total?style=for-the-badge&label=downloads&color=0f8a8a" alt="Total downloads" align="middle"></a>
 </p>
 
 <p align="center">
@@ -108,3 +109,7 @@ After building, this command plays the game from start to finish with a virtual 
 ```
 
 Add `-rigrepair-part` to run some parts only: `gez, satis, tamir1, tamir2, tamir3, topla, setup, dekor, personel, yazi, kayit` (comma-separated), and `-rigrepair-lang en|tr|es` to choose the language.
+
+## License
+
+All rights reserved. You are free to download and play the game, share videos of it and read the code, but not to copy, modify or republish it. Details: [LICENSE](LICENSE)

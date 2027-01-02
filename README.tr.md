@@ -30,3 +30,7 @@ Oyun imzalı olmadığı için Windows "bilinmeyen yayıncı" uyarısı göstere
 - **Gelişim:** 9 mağaza genişletmesi, ekipmanlar, yetenekler, çalışanlar, etkinlikler ve dekorasyon.
 
 Oyundaki bütün marka ve oyun adları hayalîdir. Projeyi Unity'de açmak için [İngilizce sayfadaki](README.md#for-developers) geliştirici bölümüne bak.
+
+## Lisans
+
+Tüm hakları saklıdır. Oyunu indirip oynayabilir, videosunu paylaşabilir ve kodunu okuyabilirsin; kopyalamak, değiştirmek ve yeniden yayınlamak için izin gerekir. Ayrıntı: [LICENSE](LICENSE)

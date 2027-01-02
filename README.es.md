@@ -30,3 +30,7 @@ El juego no está firmado, así que Windows puede avisar de "editor desconocido"
 - **Progreso:** 9 ampliaciones, equipamiento, habilidades, personal, eventos y decoración.
 
 Todas las marcas y juegos son ficticios. Para abrir el proyecto en Unity, consulta la sección para desarrolladores en la [página en inglés](README.md#for-developers).
+
+## Licencia
+
+Todos los derechos reservados. Puedes descargar y jugar el juego, compartir vídeos y leer el código, pero no copiarlo, modificarlo ni volver a publicarlo. Detalles: [LICENSE](LICENSE)
