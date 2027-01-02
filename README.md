@@ -1,25 +1,42 @@
-# RIG & REPAIR – PC Store & Tech Simulator
+<h1 align="center">RIG & REPAIR</h1>
 
-**English** · [Türkçe](README.tr.md) · [Español](README.es.md)
+<p align="center">
+  A cozy 3D PC store and repair shop simulator.<br>
+  Repair computers, build PCs from scratch, design gaming setups and grow a small shop into the biggest tech store in town.
+</p>
 
-A cozy 3D simulation game where you turn a small computer shop into the biggest tech store in town. Repair computers, build PCs from scratch, design gaming setups, sell products and grow your shop.
+<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.es.md">Español</a></p>
 
-[![Download for Windows](docs/download.svg)](https://github.com/farukksimsek/rig-and-repair/releases/latest/download/RigAndRepair-Windows.zip)
+<p align="center">
+  <a href="https://github.com/farukksimsek/rig-and-repair/releases/latest/download/RigAndRepair-Windows.zip"><img src="docs/download.svg" alt="Download for Windows" width="300"></a>
+</p>
 
-1. Download the zip and extract **all of it** into a folder.
-2. Open `RigRepair.exe` inside the `RigAndRepair` folder.
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Platform: Windows">
+  <img src="https://img.shields.io/badge/made%20with-Unity%206-222222?logo=unity" alt="Made with Unity 6">
+  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20TR%20%C2%B7%20ES-0f8a8a" alt="Languages: English, Turkish, Spanish">
+</p>
 
-The game isn't code-signed, so Windows may show an "unknown publisher" warning. No internet connection is needed, and your saves stay on your own computer. Requires 64-bit Windows 10 or 11.
-
-**Languages:** English, Turkish, Spanish. Switch any time on the main menu or in **Settings > Language**.
-
-![Shop](docs/magaza.jpg)
+<p align="center">
+  <img src="docs/magaza.jpg" alt="The shop" width="820">
+</p>
 
 | | |
 |---|---|
 | ![Computer repair](docs/tamir.jpg) | ![PC building](docs/montaj.jpg) |
 | ![Benchmark](docs/benchmark.jpg) | ![Gaming setup](docs/setup.jpg) |
 | ![Product catalog](docs/katalog.jpg) | ![Expanded shop](docs/buyuk.jpg) |
+
+## Play
+
+1. Download [the zip](https://github.com/farukksimsek/rig-and-repair/releases/latest/download/RigAndRepair-Windows.zip) and extract **all of it** into a folder.
+2. Open `RigRepair.exe` inside the `RigAndRepair` folder.
+
+Requires 64-bit Windows 10 or 11. No internet connection is needed, and your saves stay on your own computer.
+
+**Seeing a Windows warning?** The game isn't code-signed, so Windows may show an "unknown publisher" warning.
+
+**Languages:** English, Turkish, Spanish. Switch any time on the main menu or in **Settings > Language**.
 
 ## What's in the game
 
